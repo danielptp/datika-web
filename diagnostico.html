@@ -1,778 +1,100 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet>
+<title>Diagnóstico | Dátika</title>
+<meta name="description" content="Cinco preguntas, un minuto: descubrí si tu negocio necesita un sistema, ordenar sus números o las dos cosas.">
+<link rel="canonical" href="https://somosdatika.com/diagnostico.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_LA">
+<meta property="og:title" content="Diagnóstico | Dátika">
+<meta property="og:description" content="Cinco preguntas, un minuto: descubrí si tu negocio necesita un sistema, ordenar sus números o las dos cosas.">
+<meta property="og:url" content="https://somosdatika.com/diagnostico.html">
+<meta property="og:image" content="https://somosdatika.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://unpkg.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<title>DÁTIKA | Diagnóstico</title>
-<meta name="description" content="Hacé tu diagnóstico en 4 preguntas y 1 minuto. Descubrí qué consume la rentabilidad de tu negocio y agendá una conversación con DÁTIKA.">
-<link rel="icon" type="image/png" href="favicon.png">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="DÁTIKA">
-<meta property="og:title" content="DÁTIKA · Hacé tu diagnóstico">
-<meta property="og:description" content="4 preguntas, 1 minuto. Descubrí qué consume la rentabilidad de tu negocio.">
-<meta property="og:image" content="og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DÁTIKA — Inteligencia de Datos">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DÁTIKA · Hacé tu diagnóstico">
-<meta name="twitter:description" content="4 preguntas, 1 minuto. Descubrí qué consume la rentabilidad de tu negocio.">
-<meta name="twitter:image" content="og-image.jpg">
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'});
-  try{ if(localStorage.getItem('datika-consent')==='granted'){ gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'}); } }catch(e){}
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-11QB5ZGGHC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-11QB5ZGGHC');
-</script>
-<script>(function(){try{var t=localStorage.getItem('datika-theme')||'light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
-<style>
-  :root{
-    --page:#F4EFE6; --surface:#FBF8F1; --text:#1E1A2E; --text-soft:#3D3550; --muted:#6f687d;
-    --rule:#D9D2C4; --ink-block:#1E1A2E; --on-ink:#F4EFE6; --sage:#8FA988; --sage-d:#6B8869;
-    --sage-l:#B5C9B0; --rust:#C2462B; --eyebrow:#56744f; --brand-sq:#1E1A2E;
-    --header-bg:rgba(244,239,230,0.82); --chip-bg:rgba(255,255,255,0.42); --tool-bg:rgba(143,169,136,0.10);
-    --cta-bg:#1E1A2E; --cta-fg:#F4EFE6; --cta-hover:#6B8869; --sage-tint:rgba(143,169,136,0.14); --field:#fff;
-  }
-  [data-theme="dark"]{
-    --page:#131019; --surface:#1f1b2b; --text:#ECE7DC; --text-soft:#B9B2C6; --muted:#8b8499;
-    --rule:#2f2942; --ink-block:#211c2e; --on-ink:#F4EFE6; --eyebrow:#B5C9B0; --brand-sq:#6B8869;
-    --header-bg:rgba(19,16,25,0.84); --chip-bg:rgba(255,255,255,0.05); --tool-bg:rgba(143,169,136,0.12);
-    --cta-bg:#ECE7DC; --cta-fg:#1E1A2E; --cta-hover:#B5C9B0; --sage-tint:rgba(143,169,136,0.16); --field:#15121d;
-  }
-  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
-  html{-webkit-text-size-adjust:100%;}
-  body{background:var(--page);color:var(--text);font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:background .4s ease,color .4s ease;}
-  ::selection{background:var(--sage);color:#1E1A2E;}
-  a{color:inherit;text-decoration:none;}
-  input,select,textarea,button{font-family:inherit;}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sage-d)!important;}
-  input::placeholder,textarea::placeholder{color:var(--muted);}
-  @keyframes dk-blink{0%,100%{opacity:1;}50%{opacity:.25;}}
-  @keyframes dk-pop{0%{opacity:0;transform:translateY(10px);}100%{opacity:1;transform:translateY(0);}}
-  [data-sun]{display:none;}
-  [data-theme="dark"] [data-sun]{display:block;}
-  [data-theme="dark"] [data-moon]{display:none;}
-  @media (prefers-reduced-motion: reduce){*{animation:none!important;}}
-  /* A11y — visible keyboard-focus rings (audit add) */
-  a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--sage-d);outline-offset:3px;border-radius:8px;}
-  input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--sage-d);outline-offset:2px;}
-  [data-theme="dark"] a:focus-visible,[data-theme="dark"] button:focus-visible,[data-theme="dark"] [tabindex]:focus-visible,[data-theme="dark"] input:focus-visible{outline-color:var(--sage-l);}
-</style>
-</helmet>
-
-<div id="bg-layer" style="position:fixed;inset:0;z-index:-1;background:#F4EFE6;transition:background .4s ease;"></div>
-<canvas id="datika-motif" style="position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;"></canvas>
-
-<div style="position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;">
-
-  <!-- HEADER -->
-  <header style="display:flex;align-items:center;justify-content:space-between;gap:0.8rem;padding:0.85rem clamp(1rem,4vw,3.2rem);">
-    <a href="index.html" style="display:flex;align-items:center;gap:0.55rem;">
-      <span style="width:34px;height:34px;border-radius:9px;background:var(--brand-sq);color:var(--on-ink);display:flex;align-items:center;justify-content:center;transition:background .4s ease;">
-        <svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="1" y="9" width="4" height="8" rx="1"></rect><rect x="7" y="5" width="4" height="12" rx="1"></rect><rect x="13" y="1" width="4" height="16" rx="1"></rect></svg>
-      </span>
-      <span style="font-family:'Archivo Black',sans-serif;font-size:1.2rem;letter-spacing:-0.04em;color:var(--text);">DÁTIKA</span>
-    </a>
-    <div style="display:flex;align-items:center;gap:0.5rem;">
-      <a href="index.html" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 0.85rem;background:var(--tool-bg);border:1px solid var(--rule);border-radius:8px;font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-soft);transition:color .25s;" style-hover="color:var(--text);">
-        <svg width="11" height="11" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 7H2M6 3L2 7l4 4"></path></svg>
-        <span data-i18n="nav.home">Inicio</span>
-      </a>
-      <button id="themeToggle" type="button" aria-label="Cambiar tema" style="appearance:none;background:var(--tool-bg);border:1px solid var(--rule);width:34px;height:34px;border-radius:9px;cursor:pointer;color:var(--text-soft);display:inline-flex;align-items:center;justify-content:center;transition:color .25s;">
-        <svg data-sun width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
-        <svg data-moon width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 109.8 9.8z"></path></svg>
-      </button>
-      <div id="langSwitch" role="group" aria-label="Idioma" style="display:inline-flex;align-items:center;background:var(--tool-bg);border:1px solid var(--rule);border-radius:100px;padding:3px;font-family:'JetBrains Mono',monospace;font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;">
-        <button data-lang="es" type="button" style="appearance:none;background:var(--ink-block);color:var(--on-ink);border:none;padding:0.32rem 0.6rem;cursor:pointer;border-radius:100px;font:inherit;letter-spacing:inherit;transition:color .25s,background .25s;">ES</button>
-        <button data-lang="en" type="button" style="appearance:none;background:transparent;color:var(--text-soft);border:none;padding:0.32rem 0.6rem;cursor:pointer;border-radius:100px;font:inherit;letter-spacing:inherit;transition:color .25s,background .25s;">EN</button>
-      </div>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="consent" hidden><p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p><span><button class="btn btn--small" data-consent="si">Sí</button> <button class="btn btn--small btn--ink" data-consent="no">No</button></span></div>
+<header class="bar">
+  <a class="logo" href="./"><img src="assets/logo.png" alt="Dátika, inicio" width="56" height="56"></a>
+  <nav class="links" aria-label="Principal">
+    <a href="index.html#sistemas">Sistemas</a>
+    <a href="caso-turbomatic.html">Caso Turbomatic</a>
+    <a href="index.html#como">Cómo trabajamos</a>
+    <a href="acerca-de.html">Acerca de</a>
+  </nav>
+  <a class="btn btn--small bar__cta" href="diagnostico.html">Hacé tu diagnóstico</a>
+  <nav aria-label="Menú"><details class="menu">
+    <summary>Menú</summary>
+    <div class="menu__panel">
+      <a href="index.html#sistemas">Sistemas</a>
+      <a href="caso-turbomatic.html">Caso Turbomatic</a>
+      <a href="index.html#como">Cómo trabajamos</a>
+      <a href="acerca-de.html">Acerca de</a>
+      <a href="trabaja-con-nosotros.html">Trabajá con nosotros</a>
     </div>
-  </header>
-
-  <!-- WIZARD -->
-  <main style="flex:1;display:flex;align-items:center;justify-content:center;padding:clamp(1.5rem,4vh,3rem) clamp(1.2rem,5vw,2rem) clamp(3rem,6vh,5rem);">
-    <div style="width:100%;max-width:680px;">
-
-      <!-- STEP: INTRO -->
-      <section data-step="intro" style="animation:dk-pop .5s ease both;">
-        <div style="display:inline-flex;align-items:center;gap:0.55rem;font-family:'JetBrains Mono',monospace;font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--eyebrow);font-weight:500;margin-bottom:1.5rem;">
-          <span style="width:6px;height:6px;border-radius:50%;background:currentColor;animation:dk-blink 2s ease infinite;box-shadow:0 0 0 4px rgba(143,169,136,.2);"></span>
-          <span data-i18n="intro.eyebrow">Diagnóstico · 4 preguntas · 1 minuto</span>
-        </div>
-        <h1 data-i18n="intro.h1" style="font-family:'Archivo Black',sans-serif;font-size:clamp(2.1rem,6vw,3.7rem);line-height:0.98;letter-spacing:-0.03em;text-transform:uppercase;color:var(--text);text-wrap:balance;margin-bottom:1.3rem;">
-          ¿Vendés más cada año pero sentís que te queda <span style="color:var(--sage-d);">menos dinero?</span>
-        </h1>
-        <p data-i18n="intro.sub" style="font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.4;color:var(--text-soft);max-width:42ch;margin-bottom:2rem;">
-          El problema no es vender más, sino no saber qué consume tu rentabilidad.
-        </p>
-        <div style="display:flex;flex-direction:column;gap:0.1rem;margin-bottom:2.2rem;">
-          <div style="display:flex;gap:0.8rem;align-items:center;padding:0.8rem 0;border-top:1px dashed var(--rule);font-size:0.98rem;color:var(--text);"><span style="width:7px;height:7px;border-radius:50%;background:var(--rust);flex-shrink:0;"></span><span data-i18n="intro.m1">La cuenta siempre ajustada a fin de mes</span></div>
-          <div style="display:flex;gap:0.8rem;align-items:center;padding:0.8rem 0;border-top:1px dashed var(--rule);font-size:0.98rem;color:var(--text);"><span style="width:7px;height:7px;border-radius:50%;background:var(--rust);flex-shrink:0;"></span><span data-i18n="intro.m2">La agencia reporta bien, pero no ves el dinero</span></div>
-          <div style="display:flex;gap:0.8rem;align-items:center;padding:0.8rem 0;border-top:1px dashed var(--rule);font-size:0.98rem;color:var(--text);"><span style="width:7px;height:7px;border-radius:50%;background:var(--rust);flex-shrink:0;"></span><span data-i18n="intro.m3">El contador te dice cuánto pagar, no qué es rentable</span></div>
-          <div style="display:flex;gap:0.8rem;align-items:center;padding:0.8rem 0;border-top:1px dashed var(--rule);border-bottom:1px dashed var(--rule);font-size:0.98rem;color:var(--text);"><span style="width:7px;height:7px;border-radius:50%;background:var(--rust);flex-shrink:0;"></span><span data-i18n="intro.m4">Horas en Excel los domingos</span></div>
-        </div>
-        <button id="startBtn" type="button" style="appearance:none;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:0.6rem;background:var(--cta-bg);color:var(--cta-fg);padding:1.05rem 1.7rem;border-radius:11px;font-size:0.82rem;font-weight:600;text-transform:uppercase;letter-spacing:0.13em;transition:background .25s,transform .25s;" style-hover="background:var(--cta-hover);transform:translateY(-2px);">
-          <span data-i18n="intro.btn">Hacé tu diagnóstico</span>
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"></path></svg>
-        </button>
-      </section>
-
-      <!-- STEP: QUESTION -->
-      <section data-step="q" style="display:none;">
-        <div style="display:flex;align-items:center;gap:0.7rem;margin-bottom:1.8rem;">
-          <div id="qProgress" style="display:flex;gap:5px;flex:1;"></div>
-          <div id="qCount" style="font-family:'JetBrains Mono',monospace;font-size:0.66rem;letter-spacing:0.12em;color:var(--muted);white-space:nowrap;">1 / 4</div>
-        </div>
-        <div id="qLabel" style="display:inline-flex;align-items:center;gap:0.5rem;font-family:'JetBrains Mono',monospace;font-size:0.66rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--eyebrow);font-weight:500;margin-bottom:1rem;"></div>
-        <h2 id="qPrompt" style="font-family:'Archivo Black',sans-serif;font-size:clamp(1.5rem,3.6vw,2.3rem);line-height:1.05;letter-spacing:-0.02em;color:var(--text);text-wrap:balance;margin-bottom:1.8rem;"></h2>
-        <div id="qOptions" style="display:flex;flex-direction:column;gap:0.7rem;margin-bottom:1.8rem;"></div>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
-          <button id="backBtn" type="button" style="appearance:none;border:none;background:none;cursor:pointer;display:inline-flex;align-items:center;gap:0.45rem;font-family:'JetBrains Mono',monospace;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);padding:0.6rem 0;transition:color .25s;" style-hover="color:var(--text);">
-            <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 7H2M6 3L2 7l4 4"></path></svg>
-            <span data-i18n="q.back">Atrás</span>
-          </button>
-          <button id="nextBtn" type="button" disabled style="appearance:none;border:none;cursor:not-allowed;display:inline-flex;align-items:center;gap:0.55rem;background:var(--cta-bg);color:var(--cta-fg);padding:0.9rem 1.5rem;border-radius:10px;font-size:0.76rem;font-weight:600;text-transform:uppercase;letter-spacing:0.13em;opacity:0.4;transition:opacity .25s,background .25s,transform .25s;">
-            <span id="nextLabel" data-i18n="q.next">Siguiente</span>
-            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"></path></svg>
-          </button>
-        </div>
-      </section>
-
-      <!-- STEP: FORM -->
-      <section data-step="form" style="display:none;">
-        <div style="display:flex;align-items:center;gap:0.7rem;margin-bottom:1.6rem;">
-          <div style="display:flex;gap:5px;flex:1;">
-            <span style="flex:1;height:4px;border-radius:2px;background:var(--sage-d);"></span>
-            <span style="flex:1;height:4px;border-radius:2px;background:var(--sage-d);"></span>
-            <span style="flex:1;height:4px;border-radius:2px;background:var(--sage-d);"></span>
-            <span style="flex:1;height:4px;border-radius:2px;background:var(--sage-d);"></span>
-          </div>
-          <div style="font-family:'JetBrains Mono',monospace;font-size:0.66rem;letter-spacing:0.12em;color:var(--sage-d);white-space:nowrap;" data-i18n="form.step">Último paso</div>
-        </div>
-        <h2 data-i18n="form.h2" style="font-family:'Archivo Black',sans-serif;font-size:clamp(1.6rem,3.8vw,2.4rem);line-height:1.04;letter-spacing:-0.02em;text-transform:uppercase;color:var(--text);text-wrap:balance;margin-bottom:0.9rem;">
-          Detectamos posibles puntos ciegos en tu rentabilidad.
-        </h2>
-        <p data-i18n="form.sub" style="font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(1rem,1.7vw,1.2rem);line-height:1.4;color:var(--text-soft);max-width:46ch;margin-bottom:1.8rem;">
-          No es una venta — es una conversación de diagnóstico de 30 minutos. Dejanos tu contexto y te contactamos.
-        </p>
-
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.9rem;margin-bottom:1rem;">
-          <label style="display:flex;flex-direction:column;gap:0.4rem;">
-            <span data-i18n="form.nombre" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);">Nombre *</span>
-            <input id="f_nombre" type="text" data-ph="form.ph.nombre" placeholder="Tu nombre" style="background:var(--field);border:1px solid var(--rule);border-radius:10px;padding:0.8rem 0.9rem;font-size:0.95rem;color:var(--text);transition:border-color .2s;">
-          </label>
-          <label style="display:flex;flex-direction:column;gap:0.4rem;">
-            <span data-i18n="form.empresa" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);">Empresa *</span>
-            <input id="f_empresa" type="text" data-ph="form.ph.empresa" placeholder="Nombre del negocio" style="background:var(--field);border:1px solid var(--rule);border-radius:10px;padding:0.8rem 0.9rem;font-size:0.95rem;color:var(--text);transition:border-color .2s;">
-          </label>
-          <label style="display:flex;flex-direction:column;gap:0.4rem;">
-            <span data-i18n="form.sector" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);">Sector *</span>
-            <input id="f_sector" type="text" data-ph="form.ph.sector" placeholder="Ej: restaurante, retail, servicios" style="background:var(--field);border:1px solid var(--rule);border-radius:10px;padding:0.8rem 0.9rem;font-size:0.95rem;color:var(--text);transition:border-color .2s;">
-          </label>
-          <label style="display:flex;flex-direction:column;gap:0.4rem;">
-            <span data-i18n="form.factura" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);">Facturación anual (aprox) *</span>
-            <select id="f_factura" style="background:var(--field);border:1px solid var(--rule);border-radius:10px;padding:0.8rem 0.9rem;font-size:0.95rem;color:var(--text);cursor:pointer;transition:border-color .2s;">
-              <option value="" data-i18n="form.opt.sel">Elegí un rango…</option>
-              <option value="Menos de US$20K">Menos de US$20K</option>
-              <option value="US$20K – 50K">US$20K – 50K</option>
-              <option value="US$50K – 100K">US$50K – 100K</option>
-              <option value="US$100K – 150K">US$100K – 150K</option>
-              <option value="Más de US$150K">Más de US$150K</option>
-            </select>
-          </label>
-          <label style="display:flex;flex-direction:column;gap:0.4rem;">
-            <span data-i18n="form.empleados" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);">Nº de empleados *</span>
-            <select id="f_empleados" style="background:var(--field);border:1px solid var(--rule);border-radius:10px;padding:0.8rem 0.9rem;font-size:0.95rem;color:var(--text);cursor:pointer;transition:border-color .2s;">
-              <option value="" data-i18n="form.opt.sel">Elegí un rango…</option>
-              <option value="1 – 5">1 – 5</option>
-              <option value="6 – 20">6 – 20</option>
-              <option value="21 – 50">21 – 50</option>
-              <option value="Más de 50">Más de 50</option>
-            </select>
-          </label>
-          <div style="display:flex;flex-direction:column;gap:0.4rem;">
-            <span data-i18n="form.ads" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);">¿Invertís en publicidad digital? *</span>
-            <div id="adsGroup" style="display:flex;gap:0.6rem;">
-              <button type="button" data-ads="Sí" style="flex:1;appearance:none;cursor:pointer;background:var(--field);border:1px solid var(--rule);border-radius:10px;padding:0.8rem;font-size:0.95rem;font-weight:500;color:var(--text);transition:all .2s;" data-i18n="form.ads.yes">Sí</button>
-              <button type="button" data-ads="No" style="flex:1;appearance:none;cursor:pointer;background:var(--field);border:1px solid var(--rule);border-radius:10px;padding:0.8rem;font-size:0.95rem;font-weight:500;color:var(--text);transition:all .2s;" data-i18n="form.ads.no">No</button>
-            </div>
-          </div>
-        </div>
-        <label style="display:flex;flex-direction:column;gap:0.4rem;margin-bottom:1.4rem;">
-          <span data-i18n="form.dif" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);">Tu principal dificultad hoy</span>
-          <textarea id="f_dif" rows="2" data-ph="form.ph.dif" placeholder="En una línea, ¿qué te cuesta más?" style="background:var(--field);border:1px solid var(--rule);border-radius:10px;padding:0.8rem 0.9rem;font-size:0.95rem;color:var(--text);resize:vertical;transition:border-color .2s;"></textarea>
-        </label>
-
-        <div id="formError" style="display:none;align-items:center;gap:0.5rem;background:rgba(194,70,43,0.1);border:1px solid rgba(194,70,43,0.35);border-radius:10px;padding:0.7rem 0.9rem;font-size:0.85rem;color:var(--rust);margin-bottom:1.2rem;">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.01"></path></svg>
-          <span id="formErrorTxt" data-i18n="form.err">Completá los campos marcados para continuar.</span>
-        </div>
-
-        <div data-i18n="form.send.label" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);margin-bottom:0.7rem;">Enviá tus respuestas por:</div>
-        <div style="display:flex;flex-wrap:wrap;gap:0.7rem;margin-bottom:1.1rem;">
-          <button id="sendWa" type="button" style="flex:1;min-width:180px;appearance:none;border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;background:#1FA855;color:#fff;padding:1rem 1.4rem;border-radius:11px;font-size:0.8rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;transition:transform .25s,filter .25s;" style-hover="transform:translateY(-2px);filter:brightness(1.05);">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.95 1.16-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35zM12 2a10 10 0 00-8.6 15.05L2 22l5.05-1.32A10 10 0 1012 2z"></path></svg>
-            <span data-i18n="form.send.wa">WhatsApp</span>
-          </button>
-          <button id="sendMail" type="button" style="flex:1;min-width:180px;appearance:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;background:var(--cta-bg);color:var(--cta-fg);border:none;padding:1rem 1.4rem;border-radius:11px;font-size:0.8rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;transition:transform .25s,background .25s;" style-hover="transform:translateY(-2px);background:var(--cta-hover);">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
-            <span data-i18n="form.send.mail">Correo</span>
-          </button>
-        </div>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
-          <button id="backBtn2" type="button" style="appearance:none;border:none;background:none;cursor:pointer;display:inline-flex;align-items:center;gap:0.45rem;font-family:'JetBrains Mono',monospace;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);padding:0.5rem 0;transition:color .25s;" style-hover="color:var(--text);">
-            <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 7H2M6 3L2 7l4 4"></path></svg>
-            <span data-i18n="q.back">Atrás</span>
-          </button>
-          <div data-i18n="form.priv" style="font-family:'JetBrains Mono',monospace;font-size:0.56rem;letter-spacing:0.06em;color:var(--muted);text-align:right;max-width:30ch;">Usamos esto solo para coordinar la entrevista.</div>
-        </div>
-      </section>
-
-      <!-- STEP: SENT -->
-      <section data-step="sent" style="display:none;text-align:left;">
-        <div style="display:flex;align-items:flex-end;gap:7px;margin-bottom:1.8rem;">
-          <span style="width:16px;height:26px;background:var(--sage-d);border-radius:4px;animation:dk-pop .5s ease both;"></span>
-          <span style="width:16px;height:44px;background:var(--sage);border-radius:4px;animation:dk-pop .5s ease .1s both;"></span>
-          <span style="width:16px;height:64px;background:var(--sage-l);border-radius:4px;animation:dk-pop .5s ease .2s both;"></span>
-          <svg width="34" height="34" viewBox="0 0 22 22" fill="none" stroke="var(--sage-d)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-left:6px;animation:dk-pop .5s ease .3s both;"><path d="M4 12l5 5 9-11"></path></svg>
-        </div>
-        <h2 data-i18n="sent.h2" style="font-family:'Archivo Black',sans-serif;font-size:clamp(2.4rem,7vw,4.4rem);line-height:0.92;letter-spacing:-0.035em;text-transform:uppercase;color:var(--text);margin-bottom:1.2rem;">Listo. Quedamos en contacto.</h2>
-        <p data-i18n="sent.sub" style="font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(1.1rem,2vw,1.4rem);line-height:1.4;color:var(--text-soft);max-width:40ch;margin-bottom:2.2rem;">
-          Si tu mensaje no se abrió solo, tocá de nuevo el botón. Te contactamos en 48 h para coordinar la llamada.
-        </p>
-        <div style="display:flex;flex-wrap:wrap;gap:0.7rem;">
-          <a href="index.html" style="display:inline-flex;align-items:center;gap:0.6rem;background:var(--cta-bg);color:var(--cta-fg);padding:1rem 1.6rem;border-radius:11px;font-size:0.8rem;font-weight:600;text-transform:uppercase;letter-spacing:0.12em;transition:background .25s,transform .25s;" style-hover="background:var(--cta-hover);transform:translateY(-2px);">
-            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 7H2M6 3L2 7l4 4"></path></svg>
-            <span data-i18n="sent.home">Volver al inicio</span>
-          </a>
-          <button id="resendBtn" type="button" style="appearance:none;cursor:pointer;display:inline-flex;align-items:center;gap:0.6rem;background:var(--tool-bg);color:var(--text);border:1px solid var(--rule);padding:1rem 1.6rem;border-radius:11px;font-size:0.8rem;font-weight:600;text-transform:uppercase;letter-spacing:0.12em;transition:background .25s;" style-hover="background:var(--sage-tint);">
-            <span data-i18n="sent.resend">Reenviar mensaje</span>
-          </button>
-        </div>
-      </section>
-
-    </div>
-  </main>
-</div>
-
-<!-- ADMIN (solo ?admin=1) -->
-<div id="adminPanel" style="display:none;position:fixed;inset:0;z-index:100;background:var(--page);overflow:auto;padding:2rem clamp(1.2rem,5vw,3rem);">
-  <div style="max-width:1000px;margin:0 auto;">
-    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;gap:1rem;flex-wrap:wrap;">
-      <h2 style="font-family:'Archivo Black',sans-serif;font-size:1.6rem;text-transform:uppercase;letter-spacing:-0.02em;color:var(--text);">Leads · Admin</h2>
-      <div style="display:flex;gap:0.6rem;">
-        <button id="adminExport" type="button" style="appearance:none;cursor:pointer;background:var(--cta-bg);color:var(--cta-fg);border:none;padding:0.6rem 1rem;border-radius:8px;font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;">Exportar JSON</button>
-        <a href="diagnostico.html" style="display:inline-flex;align-items:center;background:var(--tool-bg);border:1px solid var(--rule);color:var(--text);padding:0.6rem 1rem;border-radius:8px;font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;">Cerrar</a>
-      </div>
-    </div>
-    <div id="adminBody" style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;color:var(--text-soft);"></div>
+  </details></nav>
+</header>
+<main>
+<section class="wiz">
+  <div data-step="intro">
+    <h1>Tu diagnóstico.</h1>
+    <p class="lede">Un minuto, cinco preguntas: ¿lo tuyo es un sistema, ordenar tus números o las dos cosas?</p>
+    <button id="start" class="btn" type="button">Empezar</button>
+    <p class="reveal" style="margin-top:32px;max-width:60ch">No es una venta. Al final te decimos por dónde empezaríamos y, si querés, coordinamos una llamada de 30 minutos para ver tus números.</p>
+    <ul class="strip reveal"><li><img src="assets/pupuseria-interior-in-el-salvador.jpg" width="1600" height="911" alt="Pupusería en El Salvador con rótulo verde y menú escrito a mano" loading="lazy"></li><li><img src="assets/turbomatic/04-cierre-de-caja.webp" width="1366" height="920" alt="Cierre de caja de Turbomatic" loading="lazy"></li><li><img src="assets/typical-pupuseria-setup-in-el-salvador.jpg" width="1600" height="1200" alt="Plancha y mesa de una pupusería en El Salvador" loading="lazy"></li><li><img src="assets/turbomatic/03-dashboard-ventas.webp" width="1366" height="940" alt="Dashboard de ventas de Turbomatic" loading="lazy"></li></ul>
+    <noscript><p class="lede">Para hacerlo aquí hace falta JavaScript. También podés escribirnos por <a href="https://wa.me/50371461498">WhatsApp</a> o a <a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a>.</p></noscript>
   </div>
-</div>
-
-<div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink-block);color:var(--on-ink);padding:0.7rem 1.15rem;border-radius:10px;font-size:0.8rem;font-weight:500;opacity:0;visibility:hidden;z-index:200;box-shadow:0 14px 34px -12px rgba(0,0,0,.45);transition:opacity .3s,transform .3s,visibility .3s;"></div>
-
-  <!-- WhatsApp flotante -->
-  <a href="https://wa.me/50371461498" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp" style="position:fixed;left:18px;bottom:18px;z-index:150;width:54px;height:54px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px -6px rgba(37,211,102,.55);transition:transform .25s ease,box-shadow .25s ease;" style-hover="transform:translateY(-3px) scale(1.05);box-shadow:0 16px 32px -8px rgba(37,211,102,.7);"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.595 5.34l-.999 3.648 3.743-.987zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
-
-<template id="__bundler_thumbnail"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="#1E1A2E"/><g fill="#8FA988"><rect x="34" y="58" width="9" height="13" rx="2"/><rect x="46" y="43" width="9" height="28" rx="2"/><rect x="58" y="29" width="9" height="42" rx="2"/></g></svg></template></x-dc>
-<script type="text/x-dc" data-dc-script>
-class Component extends DCLogic {
-  renderVals() { return {}; }
-
-  componentDidMount() {
-    // ── Config ──
-    this.EMAIL = 'datika.sv@gmail.com';
-    this.WHATSAPP_NUM = '50371461498'; // +503 7146 1498 (sin + ni espacios)
-
-    this.QUESTIONS = [
-      { labelEs:'Visibilidad', labelEn:'Visibility',
-        qEs:'Si te preguntara cuál de tus productos te deja más dinero (utilidad real, no ventas), ¿qué tan rápido lo responderías?',
-        qEn:'If I asked which of your products makes you the most money (real profit, not sales), how fast could you answer?',
-        optsEs:['Al toque, lo tengo clarísimo','Tendría que sentarme un rato con mis números','La verdad, no sabría por dónde empezar'],
-        optsEn:['Instantly, crystal clear','I\u2019d have to sit with my numbers a while','Honestly, I wouldn\u2019t know where to start'] },
-      { labelEs:'Tus datos', labelEn:'Your data',
-        qEs:'¿Dónde están hoy los números de tu negocio?',
-        qEn:'Where do your business numbers live today?',
-        optsEs:['En un sistema (POS, facturación o contabilidad digital)','Repartidos entre Excels, el banco y el contador','En mi cabeza, WhatsApp y papelitos'],
-        optsEn:['In a system (POS, invoicing or digital accounting)','Spread across Excels, the bank and my accountant','In my head, WhatsApp and scraps of paper'] },
-      { labelEs:'Urgencia', labelEn:'Urgency',
-        qEs:'¿Cada cuánto tomás una decisión de plata —precios, campañas, inventario— sin los números claros enfrente?',
-        qEn:'How often do you make a money decision —pricing, campaigns, inventory— without clear numbers in front of you?',
-        optsEs:['Casi nunca, decido con datos','Más seguido de lo que me gustaría','Básicamente siempre, a puro instinto'],
-        optsEn:['Almost never, I decide with data','More often than I\u2019d like','Basically always, on gut feel'] },
-      { labelEs:'Historial', labelEn:'History',
-        qEs:'En el último año, para entender o mejorar tus números, ¿qué hiciste?',
-        qEn:'In the last year, to understand or improve your numbers, what did you do?',
-        optsEs:['Contraté contador/agencia/consultor o pago software','Lo resuelvo yo a mano con Excel','Nada todavía, pero ya me está pesando'],
-        optsEn:['Hired an accountant/agency/consultant or pay for software','I handle it by hand in Excel','Nothing yet, but it\u2019s weighing on me'] }
-    ];
-
-    this.EN = {
-      'nav.home':'Home',
-      'intro.eyebrow':'Diagnostic · 4 questions · 1 minute',
-      'intro.h1':'You sell more every year but feel like <span style="color:var(--sage-d);">less money is left?</span>',
-      'intro.sub':'The problem isn\u2019t selling more — it\u2019s not knowing what eats your profit.',
-      'intro.m1':'The account always tight at month-end',
-      'intro.m2':'The agency reports well, but you don\u2019t see the money',
-      'intro.m3':'Your accountant says how much to pay, not what\u2019s profitable',
-      'intro.m4':'Hours in Excel on Sundays',
-      'intro.btn':'Take the diagnostic',
-      'q.back':'Back','q.next':'Next',
-      'form.step':'Last step',
-      'form.h2':'We spotted possible blind spots in your profitability.',
-      'form.sub':'It\u2019s not a sale — it\u2019s a 30-minute diagnostic conversation. Leave your context and we\u2019ll reach out.',
-      'form.nombre':'Name *','form.empresa':'Company *','form.sector':'Industry *',
-      'form.factura':'Annual revenue (approx) *','form.empleados':'Employees *','form.ads':'Do you invest in digital ads? *',
-      'form.ads.yes':'Yes','form.ads.no':'No','form.dif':'Your main difficulty today',
-      'form.opt.sel':'Pick a range…',
-      'form.ph.nombre':'Your name','form.ph.empresa':'Business name','form.ph.sector':'E.g. restaurant, retail, services','form.ph.dif':'In one line, what\u2019s hardest?',
-      'form.err':'Fill the marked fields to continue.',
-      'form.send.label':'Send your answers via:','form.send.wa':'WhatsApp','form.send.mail':'Email',
-      'form.priv':'We use this only to coordinate the interview.',
-      'sent.h2':'Done. We\u2019re in touch.',
-      'sent.sub':'If your message didn\u2019t open on its own, tap the button again. We\u2019ll contact you within 48 h to set the call.',
-      'sent.home':'Back to home','sent.resend':'Resend message'
-    };
-    this.ES_FACT = ['Menos de US$20K','US$20K – 50K','US$50K – 100K','US$100K – 150K','Más de US$150K'];
-    this.EN_FACT = ['Under US$20K','US$20K – 50K','US$50K – 100K','US$100K – 150K','Over US$150K'];
-    this.ES_EMP = ['1 – 5','6 – 20','21 – 50','Más de 50'];
-    this.EN_EMP = ['1 – 5','6 – 20','21 – 50','Over 50'];
-
-    this.answers = [null, null, null, null];
-    this.adsValue = '';
-    this.lang = 'es';
-    this.qIndex = 0;
-    this.wizProgress = 0; this.wizTarget = 0.05;
-
-    this.setupI18n();
-    this.setupTheme();
-    this.setupCookies();
-    this.setupWizard();
-    this.setupMotif();
-    this.setupAdmin();
-  }
-
-  componentWillUnmount() {
-    if (this.raf) cancelAnimationFrame(this.raf);
-    if (this._onResize) window.removeEventListener('resize', this._onResize);
-  }
-
-  t(key, esText) { return (this.lang === 'en' && this.EN[key] !== undefined) ? this.EN[key] : esText; }
-
-  /* ── i18n ── */
-  setupI18n() {
-    const nodes = document.querySelectorAll('[data-i18n]');
-    nodes.forEach(el => { el.dataset.es = el.innerHTML; });
-    const phNodes = document.querySelectorAll('[data-ph]');
-    phNodes.forEach(el => { el.dataset.phEs = el.getAttribute('placeholder') || ''; });
-    const sw = document.getElementById('langSwitch');
-    const btns = sw ? sw.querySelectorAll('button') : [];
-    const styleBtn = (b, active) => { b.style.background = active ? 'var(--ink-block)' : 'transparent'; b.style.color = active ? 'var(--on-ink)' : 'var(--text-soft)'; };
-    this.setLang = (lang) => {
-      this.lang = lang;
-      document.documentElement.lang = lang;
-      nodes.forEach(el => { const k = el.dataset.i18n; el.innerHTML = (lang === 'en' && this.EN[k] !== undefined) ? this.EN[k] : el.dataset.es; });
-      phNodes.forEach(el => { const k = el.dataset.ph; el.setAttribute('placeholder', (lang === 'en' && this.EN[k] !== undefined) ? this.EN[k] : el.dataset.phEs); });
-      this.localizeSelects();
-      document.title = lang === 'en' ? 'DÁTIKA | Diagnostic' : 'DÁTIKA | Diagnóstico';
-      btns.forEach(b => styleBtn(b, b.dataset.lang === lang));
-      const qPanel = document.querySelector('[data-step="q"]');
-      if (qPanel && qPanel.style.display !== 'none') this.renderQuestion();
-      try { localStorage.setItem('datika-lang', lang); } catch (e) {}
-    };
-    btns.forEach(b => b.addEventListener('click', () => this.setLang(b.dataset.lang)));
-    let lang = 'es';
-    try { const s = localStorage.getItem('datika-lang'); if (s === 'en' || s === 'es') lang = s; } catch (e) {}
-    try { const u = new URLSearchParams(location.search).get('lang'); if (u === 'en' || u === 'es') lang = u; } catch (e) {}
-    if (lang === 'en') this.setLang('en'); else { btns.forEach(b => styleBtn(b, b.dataset.lang === 'es')); this.localizeSelects(); }
-  }
-
-  localizeSelects() {
-    const fact = document.getElementById('f_factura');
-    const emp = document.getElementById('f_empleados');
-    const factLabels = this.lang === 'en' ? this.EN_FACT : this.ES_FACT;
-    const empLabels = this.lang === 'en' ? this.EN_EMP : this.ES_EMP;
-    if (fact) [...fact.options].forEach((o, i) => { if (i > 0) o.textContent = factLabels[i - 1]; });
-    if (emp) [...emp.options].forEach((o, i) => { if (i > 0) o.textContent = empLabels[i - 1]; });
-  }
-
-  /* ── Tema ── */
-  applyBg() {
-    const layer = document.getElementById('bg-layer');
-    if (layer) layer.style.background = document.documentElement.getAttribute('data-theme') === 'dark' ? '#131019' : '#F4EFE6';
-  }
-  setupTheme() {
-    this.applyBg();
-    const btn = document.getElementById('themeToggle');
-    if (!btn) return;
-    btn.addEventListener('click', () => {
-      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      try { localStorage.setItem('datika-theme', next); } catch (e) {}
-      this.dark = next === 'dark';
-      this.applyBg();
-    });
-  }
-
-  setupCookies() {
-    let choice = null;
-    try { choice = localStorage.getItem('datika-consent'); } catch (e) {}
-    const apply = (state) => {
-      try { localStorage.setItem('datika-consent', state); } catch (e) {}
-      if (state === 'granted' && typeof window.gtag === 'function') {
-        window.gtag('consent', 'update', { ad_storage:'granted', ad_user_data:'granted', ad_personalization:'granted', analytics_storage:'granted' });
-      }
-      const b = document.getElementById('ccBanner');
-      if (b) { b.style.opacity = '0'; b.style.transform = 'translateY(20px)'; setTimeout(() => b.remove(), 350); }
-    };
-    const show = () => {
-      if (document.getElementById('ccBanner')) return;
-      const lang = document.documentElement.lang === 'en' ? 'en' : 'es';
-      const T = { es:{title:'Privacidad y cookies',text:'Usamos cookies de Google Analytics solo para entender cómo se usa el sitio. Vos decidís.',ok:'Aceptar medición',no:'Solo lo esencial'}, en:{title:'Privacy & cookies',text:'We use Google Analytics cookies only to understand how the site is used. You decide.',ok:'Accept measurement',no:'Essentials only'} }[lang];
-      const el = document.createElement('div');
-      el.id = 'ccBanner';
-      el.setAttribute('role', 'dialog');
-      el.setAttribute('aria-label', T.title);
-      el.style.cssText = "position:fixed;right:18px;bottom:18px;z-index:300;width:330px;max-width:calc(100vw - 36px);background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.1rem 1.2rem;box-shadow:0 18px 44px -16px rgba(30,26,46,.3);opacity:0;transform:translateY(20px);transition:opacity .35s ease,transform .35s cubic-bezier(.6,.05,.2,1);";
-      const btnOk = "flex:1;white-space:nowrap;appearance:none;cursor:pointer;border-radius:8px;font-family:'Archivo',sans-serif;font-weight:600;font-size:.78rem;padding:.6rem .9rem;background:var(--cta-bg);color:var(--cta-fg);border:1.5px solid var(--cta-bg);transition:transform .2s;";
-      const btnNo = "flex:1;white-space:nowrap;appearance:none;cursor:pointer;border-radius:8px;font-family:'Archivo',sans-serif;font-weight:600;font-size:.78rem;padding:.6rem .9rem;background:transparent;color:var(--text);border:1.5px solid var(--rule);transition:border-color .2s;";
-      el.innerHTML = '<div style="font-family:\'JetBrains Mono\',monospace;font-size:.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--sage-d);margin-bottom:.45rem;font-weight:500;">' + T.title + '</div><p style="font-size:.78rem;color:var(--text-soft);line-height:1.5;margin:0 0 .85rem;">' + T.text + '</p><div style="display:flex;gap:.5rem;flex-wrap:wrap;"><button id="ccOk" style="' + btnOk + '">' + T.ok + '</button><button id="ccNo" style="' + btnNo + '">' + T.no + '</button></div>';
-      document.body.appendChild(el);
-      requestAnimationFrame(() => { el.style.opacity = '1'; el.style.transform = 'translateY(0)'; });
-      el.querySelector('#ccOk').addEventListener('click', () => apply('granted'));
-      el.querySelector('#ccNo').addEventListener('click', () => apply('denied'));
-    };
-    if (!choice) setTimeout(show, 900);
-    const manage = document.getElementById('ccManage');
-    if (manage) manage.addEventListener('click', (e) => { e.preventDefault(); try { localStorage.removeItem('datika-consent'); } catch (err) {} show(); });
-  }
-
-  /* ── Wizard ── */
-  goStep(name) {
-    document.querySelectorAll('[data-step]').forEach(s => {
-      s.style.display = s.getAttribute('data-step') === name ? '' : 'none';
-    });
-    const panel = document.querySelector('[data-step="' + name + '"]');
-    if (panel) { panel.style.animation = 'none'; void panel.offsetWidth; panel.style.animation = 'dk-pop .45s ease both'; }
-    if (name === 'intro') this.wizTarget = 0.05;
-    else if (name === 'form') this.wizTarget = 0.85;
-    else if (name === 'sent') this.wizTarget = 1;
-  }
-
-  setupWizard() {
-    document.getElementById('startBtn').addEventListener('click', () => { this.qIndex = 0; this.goStep('q'); this.renderQuestion(); });
-    document.getElementById('nextBtn').addEventListener('click', () => {
-      if (this.answers[this.qIndex] === null) return;
-      if (this.qIndex < 3) { this.qIndex++; this.renderQuestion(); }
-      else { this.goStep('form'); }
-    });
-    document.getElementById('backBtn').addEventListener('click', () => {
-      if (this.qIndex > 0) { this.qIndex--; this.renderQuestion(); }
-      else { this.goStep('intro'); }
-    });
-    document.getElementById('backBtn2').addEventListener('click', () => { this.qIndex = 3; this.goStep('q'); this.renderQuestion(); });
-
-    // ads toggle
-    document.querySelectorAll('#adsGroup [data-ads]').forEach(b => {
-      b.addEventListener('click', () => {
-        this.adsValue = b.getAttribute('data-ads');
-        document.querySelectorAll('#adsGroup [data-ads]').forEach(x => {
-          const on = x === b;
-          x.style.background = on ? 'var(--sage-d)' : 'var(--field)';
-          x.style.color = on ? '#fff' : 'var(--text)';
-          x.style.borderColor = on ? 'var(--sage-d)' : 'var(--rule)';
-        });
-      });
-    });
-
-    document.getElementById('sendWa').addEventListener('click', () => this.handleSend('whatsapp'));
-    document.getElementById('sendMail').addEventListener('click', () => this.handleSend('email'));
-    document.getElementById('resendBtn').addEventListener('click', () => { if (this._lastChannel) this.openChannel(this._lastChannel, this._lastMsg); });
-  }
-
-  renderQuestion() {
-    const i = this.qIndex;
-    const q = this.QUESTIONS[i];
-    document.getElementById('qCount').textContent = (i + 1) + ' / 4';
-    // progress segments
-    const prog = document.getElementById('qProgress');
-    prog.innerHTML = '';
-    for (let k = 0; k < 4; k++) {
-      const seg = document.createElement('span');
-      seg.style.cssText = 'flex:1;height:4px;border-radius:2px;transition:background .3s;background:' + (k <= i ? 'var(--sage-d)' : 'var(--rule)') + ';';
-      prog.appendChild(seg);
-    }
-    document.getElementById('qLabel').innerHTML = '<svg width="12" height="12" viewBox="0 0 18 18" fill="currentColor"><rect x="1" y="9" width="4" height="8" rx="1"></rect><rect x="7" y="5" width="4" height="12" rx="1"></rect><rect x="13" y="1" width="4" height="16" rx="1"></rect></svg>' + (this.lang === 'en' ? q.labelEn : q.labelEs);
-    document.getElementById('qPrompt').textContent = this.lang === 'en' ? q.qEn : q.qEs;
-    const opts = this.lang === 'en' ? q.optsEn : q.optsEs;
-    const wrap = document.getElementById('qOptions');
-    wrap.innerHTML = '';
-    opts.forEach((txt, oi) => {
-      const sel = this.answers[i] === oi;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.style.cssText = 'appearance:none;cursor:pointer;text-align:left;width:100%;display:flex;align-items:center;gap:0.9rem;border-radius:14px;padding:1rem 1.15rem;font-size:1rem;line-height:1.3;color:var(--text);transition:border-color .2s,background .2s,transform .15s;border:1.5px solid ' + (sel ? 'var(--sage-d)' : 'var(--rule)') + ';background:' + (sel ? 'var(--sage-tint)' : 'var(--surface)') + ';';
-      const dot = '<span style="width:22px;height:22px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;border:2px solid ' + (sel ? 'var(--sage-d)' : 'var(--rule)') + ';background:' + (sel ? 'var(--sage-d)' : 'transparent') + ';">' + (sel ? '<svg width="12" height="12" viewBox="0 0 22 22" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5 9-11"></path></svg>' : '') + '</span>';
-      btn.innerHTML = '<span style="flex:1;">' + txt + '</span>' + dot;
-      btn.addEventListener('click', () => { this.answers[i] = oi; this.renderQuestion(); this.refreshNext(); });
-      btn.addEventListener('mouseenter', () => { if (this.answers[i] !== oi) btn.style.borderColor = 'var(--sage)'; });
-      btn.addEventListener('mouseleave', () => { if (this.answers[i] !== oi) btn.style.borderColor = 'var(--rule)'; });
-      wrap.appendChild(btn);
-    });
-    // next label on last
-    document.getElementById('nextLabel').textContent = (i === 3) ? (this.lang === 'en' ? 'Continue' : 'Continuar') : (this.lang === 'en' ? 'Next' : 'Siguiente');
-    this.refreshNext();
-    // motif target per question
-    this.wizTarget = 0.2 + i * 0.16;
-  }
-
-  refreshNext() {
-    const btn = document.getElementById('nextBtn');
-    const ready = this.answers[this.qIndex] !== null;
-    btn.disabled = !ready;
-    btn.style.opacity = ready ? '1' : '0.4';
-    btn.style.cursor = ready ? 'pointer' : 'not-allowed';
-  }
-
-  /* ── Envío ── */
-  computeLabel() {
-    const [q1, q2, q3, q4] = this.answers;
-    const dolor = (q1 >= 1) && (q3 >= 1);
-    if (dolor && q2 === 0 && q4 === 0) return 'CALIFICADO';
-    if (dolor && q2 === 2) return 'CALIFICADO_CON_ALERTA';
-    if ((q1 === 0 && q3 === 0) || (q4 === 2)) return 'DESCALIFICADO';
-    return 'REVISAR';
-  }
-
-  validateForm() {
-    const fields = [
-      ['f_nombre', () => document.getElementById('f_nombre').value.trim()],
-      ['f_empresa', () => document.getElementById('f_empresa').value.trim()],
-      ['f_sector', () => document.getElementById('f_sector').value.trim()],
-      ['f_factura', () => document.getElementById('f_factura').value],
-      ['f_empleados', () => document.getElementById('f_empleados').value]
-    ];
-    let ok = true;
-    fields.forEach(([id, getter]) => {
-      const el = document.getElementById(id);
-      if (!getter()) { el.style.borderColor = 'var(--rust)'; ok = false; }
-      else el.style.borderColor = 'var(--rule)';
-    });
-    const adsGroup = document.getElementById('adsGroup');
-    if (!this.adsValue) { adsGroup.querySelectorAll('[data-ads]').forEach(b => b.style.borderColor = 'var(--rust)'); ok = false; }
-    else adsGroup.querySelectorAll('[data-ads]').forEach(b => { if (b.getAttribute('data-ads') !== this.adsValue) b.style.borderColor = 'var(--rule)'; });
-    const err = document.getElementById('formError');
-    err.style.display = ok ? 'none' : 'flex';
-    return ok;
-  }
-
-  collectForm() {
-    return {
-      nombre: document.getElementById('f_nombre').value.trim(),
-      empresa: document.getElementById('f_empresa').value.trim(),
-      sector: document.getElementById('f_sector').value.trim(),
-      facturacion: document.getElementById('f_factura').value,
-      empleados: document.getElementById('f_empleados').value,
-      ads: this.adsValue,
-      dificultad: document.getElementById('f_dif').value.trim()
-    };
-  }
-
-  buildMessage(f) {
-    const Q = this.QUESTIONS, a = this.answers;
-    let m = 'Hola DÁTIKA 👋 Acabo de hacer el diagnóstico en la web.\n\n';
-    m += '— MI DIAGNÓSTICO —\n';
-    m += '1) Rentabilidad: ' + Q[0].optsEs[a[0]] + '\n';
-    m += '2) Mis datos: ' + Q[1].optsEs[a[1]] + '\n';
-    m += '3) Decisiones sin números: ' + Q[2].optsEs[a[2]] + '\n';
-    m += '4) En el último año: ' + Q[3].optsEs[a[3]] + '\n\n';
-    m += '— MI NEGOCIO —\n';
-    m += 'Nombre: ' + f.nombre + '\n';
-    m += 'Empresa: ' + f.empresa + '\n';
-    m += 'Sector: ' + f.sector + '\n';
-    m += 'Facturación: ' + f.facturacion + '\n';
-    m += 'Empleados: ' + f.empleados + '\n';
-    m += 'Invierte en ads: ' + f.ads + '\n';
-    if (f.dificultad) m += 'Principal dificultad: ' + f.dificultad + '\n';
-    m += '\nRef: ' + (a[0] + 1) + '-' + (a[1] + 1) + '-' + (a[2] + 1) + '-' + (a[3] + 1);
-    return m;
-  }
-
-  persistLead(f, channel) {
-    const lead = {
-      ts: new Date().toISOString(),
-      etiqueta: this.computeLabel(),
-      canal: channel,
-      respuestas: { Q1: this.answers[0] + 1, Q2: this.answers[1] + 1, Q3: this.answers[2] + 1, Q4: this.answers[3] + 1 },
-      nombre: f.nombre, empresa: f.empresa, sector: f.sector,
-      facturacion: f.facturacion, empleados: f.empleados, invierte_ads: f.ads, dificultad: f.dificultad
-    };
-    try {
-      const arr = JSON.parse(localStorage.getItem('datika-leads') || '[]');
-      arr.push(lead);
-      localStorage.setItem('datika-leads', JSON.stringify(arr));
-    } catch (e) {}
-  }
-
-  openChannel(channel, msg) {
-    if (channel === 'whatsapp') {
-      const base = this.WHATSAPP_NUM ? 'https://wa.me/' + this.WHATSAPP_NUM + '?text=' : 'https://wa.me/?text=';
-      window.open(base + encodeURIComponent(msg), '_blank');
-    } else {
-      const subject = 'Diagnóstico web — ' + (this._lastForm ? this._lastForm.empresa : 'DÁTIKA');
-      window.location.href = 'mailto:' + this.EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(msg);
-    }
-  }
-
-  handleSend(channel) {
-    if (!this.validateForm()) {
-      this.toast(this.lang === 'en' ? 'Complete the marked fields' : 'Completá los campos marcados');
-      const err = document.getElementById('formError');
-      err.style.animation = 'none'; void err.offsetWidth; err.style.animation = 'dk-pop .3s ease both';
-      return;
-    }
-    const f = this.collectForm();
-    const msg = this.buildMessage(f);
-    this._lastForm = f; this._lastChannel = channel; this._lastMsg = msg;
-    this.persistLead(f, channel);
-    this.openChannel(channel, msg);
-    this.goStep('sent');
-  }
-
-  toast(text) {
-    const el = document.getElementById('toast');
-    if (!el) return;
-    el.textContent = text;
-    el.style.opacity = '1'; el.style.visibility = 'visible'; el.style.transform = 'translateX(-50%) translateY(0)';
-    clearTimeout(this._tT);
-    this._tT = setTimeout(() => { el.style.opacity = '0'; el.style.visibility = 'hidden'; el.style.transform = 'translateX(-50%) translateY(20px)'; }, 2200);
-  }
-
-  /* ── Admin ?admin=1 ── */
-  setupAdmin() {
-    const isAdmin = /[?&]admin=1/.test(location.search);
-    if (!isAdmin) return;
-    const panel = document.getElementById('adminPanel');
-    panel.style.display = 'block';
-    const body = document.getElementById('adminBody');
-    let leads = [];
-    try { leads = JSON.parse(localStorage.getItem('datika-leads') || '[]'); } catch (e) {}
-    if (!leads.length) { body.innerHTML = '<div style="color:var(--muted);">Sin leads aún.</div>'; }
-    else {
-      const colors = { CALIFICADO: 'var(--sage-d)', CALIFICADO_CON_ALERTA: '#C28A2B', DESCALIFICADO: 'var(--rust)', REVISAR: 'var(--muted)' };
-      body.innerHTML = leads.slice().reverse().map(l => {
-        const c = colors[l.etiqueta] || 'var(--muted)';
-        return '<div style="border:1px solid var(--rule);border-radius:12px;padding:1rem 1.2rem;margin-bottom:0.8rem;background:var(--surface);">'
-          + '<div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:0.5rem;">'
-          + '<strong style="color:var(--text);font-size:0.95rem;">' + (l.empresa || '—') + ' · ' + (l.nombre || '—') + '</strong>'
-          + '<span style="color:' + c + ';font-weight:600;letter-spacing:0.08em;">' + l.etiqueta + '</span></div>'
-          + '<div style="color:var(--text-soft);line-height:1.6;">'
-          + 'Sector: ' + (l.sector || '—') + ' · Fact: ' + (l.facturacion || '—') + ' · Emp: ' + (l.empleados || '—') + ' · Ads: ' + (l.invierte_ads || '—') + '<br>'
-          + 'Respuestas: ' + l.respuestas.Q1 + '-' + l.respuestas.Q2 + '-' + l.respuestas.Q3 + '-' + l.respuestas.Q4 + ' · Canal: ' + l.canal + ' · ' + new Date(l.ts).toLocaleString()
-          + (l.dificultad ? '<br>Dificultad: ' + l.dificultad : '') + '</div></div>';
-      }).join('');
-    }
-    document.getElementById('adminExport').addEventListener('click', () => {
-      const blob = new Blob([JSON.stringify(leads, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a'); a.href = url; a.download = 'datika-leads.json'; a.click();
-      URL.revokeObjectURL(url);
-    });
-  }
-
-  /* ── Motivo caos → claridad (atado al avance del wizard) ── */
-  setupMotif() {
-    const canvas = document.getElementById('datika-motif');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const animate = !reduce;
-    const lerp = (a, b, t) => a + (b - a) * t;
-    const smooth = t => t * t * (3 - 2 * t);
-    this.dark = document.documentElement.getAttribute('data-theme') === 'dark';
-    let W = 0, H = 0, dpr = 1, parts = [], links = [];
-    const buildOrder = () => {
-      const pts = [];
-      const marginX = W * 0.09, usableW = W - marginX * 2;
-      const cols = Math.max(10, Math.round(usableW / Math.max(46, W / 26)));
-      const colW = usableW / cols;
-      const dotGap = Math.max(14, Math.min(22, H / 40));
-      const baseY = H * 0.82;
-      const maxDots = Math.min(15, Math.floor((H * 0.5) / dotGap));
-      for (let i = 0; i < cols; i++) {
-        const t = cols > 1 ? i / (cols - 1) : 0;
-        const wave = Math.sin(t * Math.PI * 2.2) * 0.18;
-        const hN = Math.max(0.12, 0.25 + t * 0.6 + wave);
-        const h = Math.max(2, Math.round(2 + hN * maxDots));
-        const x = marginX + colW * i + colW / 2;
-        for (let j = 0; j < h; j++) pts.push({ x, y: baseY - j * dotGap, top: j === h - 1 });
-      }
-      return pts;
-    };
-    const setup = () => {
-      dpr = Math.min(2, window.devicePixelRatio || 1);
-      W = window.innerWidth; H = window.innerHeight;
-      canvas.width = W * dpr; canvas.height = H * dpr;
-      canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const order = buildOrder();
-      const keep = Math.max(40, Math.round(order.length * 0.55));
-      const step = order.length / keep;
-      const chosen = [];
-      for (let k = 0; k < keep; k++) chosen.push(order[Math.floor(k * step)]);
-      parts = chosen.map(o => ({ ox: o.x, oy: o.y, top: o.top, cx: Math.random() * W, cy: Math.random() * H, ph: Math.random() * Math.PI * 2, sp: 0.6 + Math.random() * 0.9, amp: 8 + Math.random() * 16 }));
-      links = [];
-      for (let i = 0; i < parts.length; i++) links.push([i, (i + 1 + Math.floor(Math.random() * 3)) % parts.length]);
-    };
-    const t0 = performance.now();
-    const px = (pa, tt, p) => lerp(pa.cx, pa.ox, p) + (animate ? Math.sin(tt * pa.sp + pa.ph) * pa.amp * (1 - p) : 0);
-    const py = (pa, tt, p) => lerp(pa.cy, pa.oy, p) + (animate ? Math.cos(tt * pa.sp + pa.ph) * pa.amp * (1 - p) : 0);
-    const draw = (now) => {
-      const tt = (now - t0) / 1000;
-      this.wizProgress += (this.wizTarget - this.wizProgress) * 0.06;
-      const p = smooth(Math.min(1, Math.max(0, this.wizProgress)));
-      const baseRGB = this.dark ? '236,231,220' : '30,26,46';
-      const sageRGB = this.dark ? '143,169,136' : '107,136,105';
-      ctx.clearRect(0, 0, W, H);
-      const linkA = (1 - p) * (this.dark ? 0.07 : 0.10);
-      if (linkA > 0.004) {
-        ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(' + baseRGB + ',' + linkA + ')';
-        const maxLen = Math.min(W, H) * 0.55;
-        for (const [a, b] of links) { const pa = parts[a], pb = parts[b]; const ax = px(pa, tt, p), ay = py(pa, tt, p), bx = px(pb, tt, p), by = py(pb, tt, p); if ((bx - ax) * (bx - ax) + (by - ay) * (by - ay) > maxLen * maxLen) continue; ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke(); }
-      }
-      for (const pa of parts) {
-        const x = px(pa, tt, p), y = py(pa, tt, p);
-        const sageDot = pa.top;
-        const a = sageDot ? lerp(0.14, 0.5, p) : lerp(this.dark ? 0.07 : 0.09, this.dark ? 0.16 : 0.2, p);
-        ctx.fillStyle = 'rgba(' + (sageDot ? sageRGB : baseRGB) + ',' + a + ')';
-        const r = sageDot ? lerp(2, 2.8, p) : 2.1;
-        ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
-      }
-      this.raf = requestAnimationFrame(draw);
-    };
-    setup();
-    this._onResize = () => setup();
-    window.addEventListener('resize', this._onResize);
-    this.raf = requestAnimationFrame(draw);
-  }
-}
-</script>
+  <div data-step="q" hidden>
+    <p class="progress" id="q-progress">Pregunta 1 de 5</p>
+    <h2 id="q-title">Pregunta</h2>
+    <p class="lede" id="q-text"></p>
+    <div class="opts" id="q-opts"></div>
+    <div class="nav-row"><button class="link-btn" id="q-back" type="button">Atrás</button></div>
+  </div>
+  <div data-step="form" hidden>
+    <h2>Ya vemos por dónde empezar.</h2>
+    <div class="result" id="r-a" hidden><h3>Lo tuyo empieza por un sistema</h3><p>Tus números nacen en cuaderno, WhatsApp o papel. Antes de analizar, hay que ordenar cómo entra el dato: caja por turno, ventas e inventario en un sistema hecho para tu negocio.</p></div>
+    <div class="result" id="r-b" hidden><h3>Lo tuyo empieza por tus números</h3><p>Ya tenés datos en un sistema o en Excel. El siguiente paso es saber qué te deja ganancia: un diagnóstico de rentabilidad de 2 a 3 semanas.</p></div>
+    <p class="lede">Dejanos tu contexto y te escribimos en 48 horas para una llamada de 30 minutos.</p>
+    <form id="lead" class="form" onsubmit="return false">
+      <div><label for="f-nombre">Nombre *</label><input id="f-nombre" name="nombre" required maxlength="80" autocomplete="name"></div>
+      <div><label for="f-negocio">Negocio *</label><input id="f-negocio" name="negocio" required maxlength="120" autocomplete="organization"></div>
+      <div><label for="f-rubro">Rubro *</label><input id="f-rubro" name="rubro" required maxlength="80" placeholder="Comedor, tienda, taller, servicios…"></div>
+      <div><label for="f-fact">Ventas al año (aproximado) *</label><select id="f-fact" name="facturacion" required><option value="">Elegí un rango…</option><option>Menos de US$20K</option><option>US$20K – 50K</option><option>US$50K – 100K</option><option>US$100K – 150K</option><option>Más de US$150K</option></select></div>
+      <div><label for="f-emp">Empleados *</label><select id="f-emp" name="empleados" required><option value="">Elegí un rango…</option><option>1 – 5</option><option>6 – 20</option><option>21 – 50</option><option>Más de 50</option></select></div>
+      <div><span class="label" id="pub-l" style="display:block;font-size:var(--step-small);font-weight:500;margin-bottom:6px">¿Invertís en publicidad digital? *</span><div class="radios" role="radiogroup" aria-labelledby="pub-l"><label><input type="radio" name="publicidad" value="Sí" required> Sí</label><label><input type="radio" name="publicidad" value="No"> No</label></div></div>
+      <div class="full"><label for="f-dif">Lo más difícil hoy</label><textarea id="f-dif" name="dificultad" maxlength="300" placeholder="En una línea"></textarea></div>
+    </form>
+    <p class="err" id="form-err" hidden>Completá los campos marcados con * para seguir.</p>
+    <div class="nav-row"><button class="btn" id="send-wa" type="button">Enviar por WhatsApp</button><button class="btn btn--ink" id="send-mail" type="button">Enviar por correo</button><button class="link-btn" id="form-back" type="button">Atrás</button></div>
+    <p style="margin-top:20px;font-size:var(--step-small)">Usamos tus datos solo para coordinar la llamada.</p>
+  </div>
+  <div data-step="done" hidden>
+    <h2>Listo. Quedamos en contacto.</h2>
+    <p class="lede">Si el mensaje no se abrió solo, tocá «Reenviar». Te escribimos en 48 horas para coordinar la llamada.</p>
+    <div class="nav-row"><button class="btn" id="resend" type="button">Reenviar</button><a class="btn btn--ink" href="./">Volver al inicio</a></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="mark" aria-label="Dátika"><span aria-hidden="true">D</span><span aria-hidden="true">Á</span><span aria-hidden="true">T</span><span aria-hidden="true">I</span><span aria-hidden="true">K</span><span aria-hidden="true">A</span></div>
+  <div class="foot__cols">
+    <div><h3>Sitio</h3><ul><li><a href="index.html#sistemas">Sistemas</a></li><li><a href="caso-turbomatic.html">Caso Turbomatic</a></li><li><a href="index.html#como">Cómo trabajamos</a></li><li><a href="index.html#preguntas">Preguntas</a></li></ul></div>
+    <div><h3>Dátika</h3><ul><li><a href="acerca-de.html">Acerca de</a></li><li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li><li><a href="diagnostico.html">Diagnóstico</a></li></ul></div>
+    <div><h3>Redes</h3><ul><li><a href="https://www.instagram.com/somosdatika/" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/somosdatika" rel="noopener">LinkedIn</a></li></ul></div>
+    <div class="contact"><h3>Contacto</h3><ul><li><a href="https://wa.me/50371461498" data-track="whatsapp">WhatsApp +503 7146 1498</a></li><li><a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a></li><li>San Salvador, El Salvador</li></ul></div>
+  </div>
+  <p class="foot__credits">Pantallas: sistema de Turbomatic, con datos de demostración y su autorización.</p>
+  <div class="foot__last"><span>© 2026 Dátika · El Salvador</span><a class="btn btn--small" href="diagnostico.html">Hacé tu diagnóstico</a></div>
+</footer>
+<script src="site.js" defer></script>
+<script src="diagnostico.js" defer></script>
 </body>
 </html>

@@ -1,436 +1,80 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet>
+<title>Acerca de | Dátika</title>
+<meta name="description" content="Dátika es Daniel Pineda, ingeniero industrial con máster en ciencia de datos: sistemas y números para emprendedores de El Salvador.">
+<link rel="canonical" href="https://somosdatika.com/acerca-de.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_LA">
+<meta property="og:title" content="Acerca de | Dátika">
+<meta property="og:description" content="Dátika es Daniel Pineda, ingeniero industrial con máster en ciencia de datos: sistemas y números para emprendedores de El Salvador.">
+<meta property="og:url" content="https://somosdatika.com/acerca-de.html">
+<meta property="og:image" content="https://somosdatika.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://unpkg.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<title>DÁTIKA | Acerca de</title>
-<meta name="description" content="Dos cabezas, una meta: convertir el desorden de tus datos en decisiones claras. Conocé a los fundadores de DÁTIKA y nuestra forma de trabajar.">
-<link rel="icon" type="image/png" href="favicon.png">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="DÁTIKA">
-<meta property="og:title" content="DÁTIKA · Acerca de">
-<meta property="og:description" content="Lógica + creatividad = claridad. Quiénes están detrás de DÁTIKA.">
-<meta property="og:image" content="og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DÁTIKA — Inteligencia de Datos">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DÁTIKA · Acerca de">
-<meta name="twitter:description" content="Lógica + creatividad = claridad. Quiénes están detrás de DÁTIKA.">
-<meta name="twitter:image" content="og-image.jpg">
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'});
-  try{ if(localStorage.getItem('datika-consent')==='granted'){ gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'}); } }catch(e){}
-</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-11QB5ZGGHC"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-11QB5ZGGHC');
-</script>
-<script>(function(){try{var t=localStorage.getItem('datika-theme')||'light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
-<style>
-  :root{
-    --page:#F4EFE6; --surface:#FBF8F1; --text:#1E1A2E; --text-soft:#3D3550; --muted:#6f687d;
-    --rule:#D9D2C4; --ink-block:#1E1A2E; --on-ink:#F4EFE6; --sage:#8FA988; --sage-d:#6B8869;
-    --sage-l:#B5C9B0; --rust:#C2462B; --eyebrow:#56744f; --brand-sq:#1E1A2E;
-    --header-bg:rgba(244,239,230,0.82); --chip-bg:rgba(255,255,255,0.42); --tool-bg:rgba(143,169,136,0.10);
-    --cta-bg:#1E1A2E; --cta-fg:#F4EFE6; --cta-hover:#6B8869;
-  }
-  [data-theme="dark"]{
-    --page:#131019; --surface:#1f1b2b; --text:#ECE7DC; --text-soft:#B9B2C6; --muted:#8b8499;
-    --rule:#2f2942; --ink-block:#211c2e; --on-ink:#F4EFE6; --eyebrow:#B5C9B0; --brand-sq:#6B8869;
-    --header-bg:rgba(19,16,25,0.84); --chip-bg:rgba(255,255,255,0.05); --tool-bg:rgba(143,169,136,0.12);
-    --cta-bg:#ECE7DC; --cta-fg:#1E1A2E; --cta-hover:#B5C9B0;
-  }
-  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
-  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
-  body{background:var(--page);color:var(--text);font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden;transition:background .4s ease,color .4s ease;}
-  ::selection{background:var(--sage);color:#1E1A2E;}
-  a{color:inherit;text-decoration:none;}
-  @keyframes dk-blink{0%,100%{opacity:1;}50%{opacity:.25;}}
-  [data-sun]{display:none;}
-  [data-theme="dark"] [data-sun]{display:block;}
-  [data-theme="dark"] [data-moon]{display:none;}
-  [data-show-sm]{display:none;}
-  @media (max-width:640px){[data-hide-sm]{display:none!important;}[data-show-sm]{display:inline!important;}}
-  @media (prefers-reduced-motion: reduce){*{animation:none!important;}}
-  /* A11y — visible keyboard-focus rings (audit add) */
-  a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--sage-d);outline-offset:3px;border-radius:8px;}
-  [data-theme="dark"] a:focus-visible,[data-theme="dark"] button:focus-visible,[data-theme="dark"] [tabindex]:focus-visible{outline-color:var(--sage-l);}
-</style>
-</helmet>
-
-<div id="bg-layer" style="position:fixed;inset:0;z-index:-1;background:#F4EFE6;transition:background .4s ease;"></div>
-<canvas id="datika-motif" style="position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;"></canvas>
-
-<div style="position:relative;z-index:1;">
-
-  <!-- HEADER -->
-  <header style="position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:0.8rem;padding:0.85rem clamp(1rem,4vw,3.2rem);background:var(--header-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);transition:background .4s ease,border-color .4s ease;">
-    <a href="index.html" style="display:flex;align-items:center;gap:0.55rem;">
-      <span style="width:34px;height:34px;border-radius:9px;background:var(--brand-sq);color:var(--on-ink);display:flex;align-items:center;justify-content:center;transition:background .4s ease;">
-        <svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="1" y="9" width="4" height="8" rx="1"></rect><rect x="7" y="5" width="4" height="12" rx="1"></rect><rect x="13" y="1" width="4" height="16" rx="1"></rect></svg>
-      </span>
-      <span style="font-family:'Archivo Black',sans-serif;font-size:1.2rem;letter-spacing:-0.04em;color:var(--text);">DÁTIKA</span>
-    </a>
-    <div style="display:flex;align-items:center;gap:0.5rem;">
-      <a href="index.html" style="display:inline-flex;align-items:center;gap:0.4rem;padding:0.5rem 0.85rem;background:var(--tool-bg);border:1px solid var(--rule);border-radius:8px;font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-soft);transition:color .25s,background .25s;white-space:nowrap;" style-hover="color:var(--text);background:var(--tool-bg);">
-        <svg width="11" height="11" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 7H2M6 3L2 7l4 4"></path></svg>
-        <span data-i18n="nav.home" data-hide-sm>Inicio</span>
-      </a>
-      <button id="themeToggle" type="button" aria-label="Cambiar tema" style="appearance:none;background:var(--tool-bg);border:1px solid var(--rule);width:34px;height:34px;border-radius:9px;cursor:pointer;color:var(--text-soft);display:inline-flex;align-items:center;justify-content:center;transition:color .25s,background .25s;">
-        <svg data-sun width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
-        <svg data-moon width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 109.8 9.8z"></path></svg>
-      </button>
-      <div id="langSwitch" role="group" aria-label="Idioma" style="display:inline-flex;align-items:center;background:var(--tool-bg);border:1px solid var(--rule);border-radius:100px;padding:3px;font-family:'JetBrains Mono',monospace;font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:600;">
-        <button data-lang="es" type="button" style="appearance:none;background:var(--ink-block);color:var(--on-ink);border:none;padding:0.32rem 0.6rem;cursor:pointer;border-radius:100px;font:inherit;letter-spacing:inherit;transition:color .25s,background .25s;">ES</button>
-        <button data-lang="en" type="button" style="appearance:none;background:transparent;color:var(--text-soft);border:none;padding:0.32rem 0.6rem;cursor:pointer;border-radius:100px;font:inherit;letter-spacing:inherit;transition:color .25s,background .25s;">EN</button>
-      </div>
-      <a href="mailto:datika.sv@gmail.com?subject=Quiero%20un%20diagn%C3%B3stico%20%E2%80%94%20D%C3%81TIKA" style="display:inline-flex;align-items:center;gap:0.5rem;background:var(--cta-bg);color:var(--cta-fg);padding:0.6rem 1.05rem;border-radius:8px;font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.12em;transition:background .25s,transform .25s;white-space:nowrap;" style-hover="background:var(--cta-hover);transform:translateY(-1px);">
-        <span data-i18n="cta.full" data-hide-sm>Agendá tu diagnóstico</span><span data-i18n="cta.short" data-show-sm>Agendá</span>
-        <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"></path></svg>
-      </a>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="consent" hidden><p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p><span><button class="btn btn--small" data-consent="si">Sí</button> <button class="btn btn--small btn--ink" data-consent="no">No</button></span></div>
+<header class="bar">
+  <a class="logo" href="./"><img src="assets/logo.png" alt="Dátika, inicio" width="56" height="56"></a>
+  <nav class="links" aria-label="Principal">
+    <a href="index.html#sistemas">Sistemas</a>
+    <a href="caso-turbomatic.html">Caso Turbomatic</a>
+    <a href="index.html#como">Cómo trabajamos</a>
+    <a href="acerca-de.html" aria-current="page">Acerca de</a>
+  </nav>
+  <a class="btn btn--small bar__cta" href="diagnostico.html">Hacé tu diagnóstico</a>
+  <nav aria-label="Menú"><details class="menu">
+    <summary>Menú</summary>
+    <div class="menu__panel">
+      <a href="index.html#sistemas">Sistemas</a>
+      <a href="caso-turbomatic.html">Caso Turbomatic</a>
+      <a href="index.html#como">Cómo trabajamos</a>
+      <a href="acerca-de.html">Acerca de</a>
+      <a href="trabaja-con-nosotros.html">Trabajá con nosotros</a>
     </div>
-  </header>
-
-  <!-- HERO -->
-  <section data-screen-label="Acerca · Hero" style="min-height:78vh;display:flex;flex-direction:column;justify-content:center;padding:clamp(3rem,7vh,6rem) clamp(1.5rem,5vw,5rem) clamp(2rem,5vh,4rem);">
-    <div style="max-width:1240px;margin:0 auto;width:100%;">
-      <div style="display:inline-flex;align-items:center;gap:0.55rem;font-family:'JetBrains Mono',monospace;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--eyebrow);font-weight:500;margin-bottom:1.6rem;">
-        <span style="width:6px;height:6px;border-radius:50%;background:currentColor;animation:dk-blink 2s ease infinite;box-shadow:0 0 0 4px rgba(143,169,136,.2);"></span>
-        <span data-i18n="ab.pill">Acerca de · DÁTIKA</span>
-      </div>
-      <h1 data-i18n="ab.h1" style="font-family:'Archivo Black',sans-serif;font-size:clamp(2.9rem,8.8vw,7.6rem);line-height:0.88;letter-spacing:-0.035em;text-transform:uppercase;color:var(--text);text-wrap:balance;margin-bottom:1.6rem;">
-        Dos cabezas,<br><span style="color:var(--sage-d);">una meta.</span>
-      </h1>
-      <p data-i18n="ab.lede" style="font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(1.15rem,2vw,1.7rem);line-height:1.4;color:var(--text-soft);max-width:36ch;">
-        Nacimos viendo a emprendedores trabajar sin descanso — pero a ciegas. Existimos para que veás claro.
-      </p>
-    </div>
-  </section>
-
-  <!-- FUNDADORES -->
-  <section data-screen-label="Acerca · Fundadores" style="padding:clamp(4rem,9vh,7rem) clamp(1.5rem,5vw,5rem);">
-    <div style="max-width:1240px;margin:0 auto;width:100%;">
-      <div style="display:inline-flex;align-items:center;gap:0.55rem;font-family:'JetBrains Mono',monospace;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--eyebrow);font-weight:500;margin-bottom:2.4rem;">
-        <svg width="13" height="13" viewBox="0 0 18 18" fill="currentColor"><rect x="1" y="9" width="4" height="8" rx="1"></rect><rect x="7" y="5" width="4" height="12" rx="1"></rect><rect x="13" y="1" width="4" height="16" rx="1"></rect></svg>
-        <span data-i18n="ab.team.eyebrow">Quiénes están detrás</span>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;">
-        <div style="background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:2rem 1.8rem;transition:background .4s;">
-          <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.4rem;">
-            <div style="width:58px;height:58px;border-radius:15px;background:var(--ink-block);color:var(--on-ink);display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:1.15rem;flex-shrink:0;">DP</div>
-            <div>
-              <div data-i18n="ab.d.name" style="font-family:'Archivo Black',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:-0.02em;color:var(--text);line-height:1.05;">Daniel Pineda</div>
-              <div data-i18n="ab.d.role" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--eyebrow);margin-top:0.4rem;">Cofundador · Datos</div>
-            </div>
-          </div>
-          <p data-i18n="ab.d.line" style="font-size:1.02rem;line-height:1.5;color:var(--text-soft);margin-bottom:1.3rem;">Vuelve simple una base de datos compleja.</p>
-          <div style="display:flex;flex-wrap:wrap;gap:0.45rem;">
-            <span data-i18n="ab.d.c1" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);border:1px solid var(--rule);border-radius:100px;padding:0.4rem 0.8rem;background:var(--chip-bg);">Power BI · Looker</span>
-            <span data-i18n="ab.d.c2" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);border:1px solid var(--rule);border-radius:100px;padding:0.4rem 0.8rem;background:var(--chip-bg);">Modelos predictivos</span>
-            <span data-i18n="ab.d.c3" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);border:1px solid var(--rule);border-radius:100px;padding:0.4rem 0.8rem;background:var(--chip-bg);">Modelado financiero</span>
-          </div>
-        </div>
-        <div style="background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:2rem 1.8rem;transition:background .4s;">
-          <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.4rem;">
-            <div style="width:58px;height:58px;border-radius:15px;background:var(--sage-d);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Archivo Black',sans-serif;font-size:1.15rem;flex-shrink:0;">GL</div>
-            <div>
-              <div data-i18n="ab.g.name" style="font-family:'Archivo Black',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:-0.02em;color:var(--text);line-height:1.05;">Gabriela Lazo</div>
-              <div data-i18n="ab.g.role" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.13em;text-transform:uppercase;color:var(--eyebrow);margin-top:0.4rem;">Cofundadora · Marketing</div>
-            </div>
-          </div>
-          <p data-i18n="ab.g.line" style="font-size:1.02rem;line-height:1.5;color:var(--text-soft);margin-bottom:1.3rem;">Traduce los números en decisiones de mercado.</p>
-          <div style="display:flex;flex-wrap:wrap;gap:0.45rem;">
-            <span data-i18n="ab.g.c1" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);border:1px solid var(--rule);border-radius:100px;padding:0.4rem 0.8rem;background:var(--chip-bg);">Precios · Posicionamiento</span>
-            <span data-i18n="ab.g.c2" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);border:1px solid var(--rule);border-radius:100px;padding:0.4rem 0.8rem;background:var(--chip-bg);">Competencia</span>
-            <span data-i18n="ab.g.c3" style="font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);border:1px solid var(--rule);border-radius:100px;padding:0.4rem 0.8rem;background:var(--chip-bg);">Narrativa de datos</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ECUACIÓN: LÓGICA + CREATIVIDAD -->
-  <section data-screen-label="Acerca · Lógica + Creatividad" style="padding:clamp(4rem,9vh,7rem) clamp(1.5rem,5vw,5rem);">
-    <div style="max-width:1240px;margin:0 auto;width:100%;">
-      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:clamp(1rem,3vw,2.4rem);">
-        <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(1.8rem,4.4vw,3.4rem);line-height:1;letter-spacing:-0.03em;text-transform:uppercase;color:var(--text);">
-          <span data-i18n="ab.eq.1">Lógica</span>
-        </div>
-        <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(1.8rem,4.4vw,3.4rem);line-height:1;color:var(--sage-d);">+</div>
-        <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(1.8rem,4.4vw,3.4rem);line-height:1;letter-spacing:-0.03em;text-transform:uppercase;color:var(--text);">
-          <span data-i18n="ab.eq.2">Creatividad</span>
-        </div>
-        <div style="font-family:'Archivo Black',sans-serif;font-size:clamp(1.8rem,4.4vw,3.4rem);line-height:1;color:var(--sage-d);">=</div>
-        <div style="display:flex;align-items:center;gap:0.6rem;font-family:'Archivo Black',sans-serif;font-size:clamp(1.8rem,4.4vw,3.4rem);line-height:1;letter-spacing:-0.03em;text-transform:uppercase;color:var(--sage-d);">
-          <svg width="0.85em" height="0.85em" viewBox="0 0 18 18" fill="currentColor" style="flex-shrink:0;"><rect x="1" y="9" width="4" height="8" rx="1"></rect><rect x="7" y="5" width="4" height="12" rx="1"></rect><rect x="13" y="1" width="4" height="16" rx="1"></rect></svg>
-          <span data-i18n="ab.eq.3">Claridad</span>
-        </div>
-      </div>
-      <p data-i18n="ab.eq.line" style="font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(1.05rem,1.7vw,1.4rem);line-height:1.4;color:var(--text-soft);max-width:40ch;margin-top:2rem;">
-        Cada análisis lleva las dos miradas. No proveedores: socios de tu negocio.
-      </p>
-    </div>
-  </section>
-
-  <!-- MISIÓN / VISIÓN -->
-  <section data-screen-label="Acerca · Misión y visión" style="padding:clamp(4rem,9vh,7rem) clamp(1.5rem,5vw,5rem);">
-    <div style="max-width:1240px;margin:0 auto;width:100%;">
-      <div style="display:inline-flex;align-items:center;gap:0.55rem;font-family:'JetBrains Mono',monospace;font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--eyebrow);font-weight:500;margin-bottom:2.4rem;">
-        <svg width="13" height="13" viewBox="0 0 18 18" fill="currentColor"><rect x="1" y="9" width="4" height="8" rx="1"></rect><rect x="7" y="5" width="4" height="12" rx="1"></rect><rect x="13" y="1" width="4" height="16" rx="1"></rect></svg>
-        <span data-i18n="ab.mv.eyebrow">Nuestro norte</span>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;">
-        <div style="background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:2rem 1.8rem;transition:background .4s;">
-          <div data-i18n="ab.mv.1t" style="font-family:'JetBrains Mono',monospace;font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--eyebrow);margin-bottom:0.9rem;">Misión</div>
-          <p data-i18n="ab.mv.1d" style="font-family:'Archivo Black',sans-serif;font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.08;letter-spacing:-0.02em;text-transform:uppercase;color:var(--text);">Que decidás con evidencia, no con intuición.</p>
-        </div>
-        <div style="background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:2rem 1.8rem;transition:background .4s;">
-          <div data-i18n="ab.mv.2t" style="font-family:'JetBrains Mono',monospace;font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--eyebrow);margin-bottom:0.9rem;">Visión</div>
-          <p data-i18n="ab.mv.2d" style="font-family:'Archivo Black',sans-serif;font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.08;letter-spacing:-0.02em;text-transform:uppercase;color:var(--text);">El estándar de datos para las PYMEs de la región.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section data-screen-label="Acerca · CTA" style="position:relative;background:var(--ink-block);color:var(--on-ink);padding:clamp(5rem,13vh,8rem) clamp(1.5rem,5vw,5rem);overflow:hidden;transition:background .4s;">
-    <div style="position:absolute;top:50%;right:clamp(1rem,5vw,4rem);transform:translateY(-50%);display:flex;align-items:flex-end;gap:clamp(10px,1.4vw,20px);opacity:0.9;pointer-events:none;">
-      <span style="width:clamp(20px,3vw,42px);height:clamp(60px,10vw,130px);background:var(--sage-d);border-radius:10px;"></span>
-      <span style="width:clamp(20px,3vw,42px);height:clamp(100px,16vw,210px);background:var(--sage);border-radius:10px;"></span>
-      <span style="width:clamp(20px,3vw,42px);height:clamp(150px,22vw,300px);background:var(--sage-l);border-radius:10px;"></span>
-    </div>
-    <div style="max-width:1240px;margin:0 auto;width:100%;position:relative;z-index:1;">
-      <h2 data-i18n="ab.cta.h2" style="font-family:'Archivo Black',sans-serif;font-size:clamp(2.6rem,8vw,6rem);line-height:0.9;letter-spacing:-0.035em;text-transform:uppercase;color:var(--on-ink);margin-bottom:1.4rem;">¿Hablamos?</h2>
-      <p data-i18n="ab.cta.sub" style="font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(1.1rem,1.9vw,1.5rem);line-height:1.4;color:var(--sage-l);max-width:34ch;margin-bottom:2.4rem;">Tu negocio ya genera los datos. Falta verlos claro.</p>
-      <a href="mailto:datika.sv@gmail.com?subject=Quiero%20un%20diagn%C3%B3stico%20%E2%80%94%20D%C3%81TIKA" data-i18n="ab.cta.btn" style="display:inline-flex;align-items:center;gap:0.6rem;background:#F4EFE6;color:#1E1A2E;padding:1.05rem 1.7rem;border-radius:11px;font-size:0.82rem;font-weight:600;text-transform:uppercase;letter-spacing:0.13em;transition:background .25s,transform .25s;" style-hover="background:var(--sage-l);transform:translateY(-2px);">
-        Agendá tu diagnóstico
-        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"></path></svg>
-      </a>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer style="background:var(--page);padding:1.8rem clamp(1.5rem,5vw,5rem);display:flex;flex-wrap:wrap;gap:0.8rem 1.4rem;align-items:center;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--rule);transition:background .4s,border-color .4s;">
-    <div style="display:flex;flex-wrap:wrap;gap:0.5rem 0.9rem;align-items:center;">
-      <span>© 2026 DÁTIKA</span><span style="color:var(--rule);">·</span><span data-i18n="foot.region">El Salvador</span><span style="color:var(--rule);">·</span><span>Daniel Pineda &amp; Gabriela Lazo</span>
-    </div>
-    <div style="display:flex;gap:1.1rem;align-items:center;">
-      <a href="trabaja-con-nosotros.html" data-i18n="foot.careers" style="transition:color .25s;" style-hover="color:var(--sage-d);">Trabajá con nosotros</a>
-      <a href="https://wa.me/50371461498" target="_blank" rel="noopener" style="transition:color .25s;" style-hover="color:var(--sage-d);">WhatsApp</a>
-      <a href="https://www.instagram.com/somosdatika/" style="transition:color .25s;" style-hover="color:var(--sage-d);">Instagram</a>
-      <a href="https://www.linkedin.com/company/somosdatika" style="transition:color .25s;" style-hover="color:var(--sage-d);">LinkedIn</a>
-      <a href="#" id="ccManage" style="transition:color .25s;" style-hover="color:var(--sage-d);">Cookies</a>
-    </div>
-  </footer>
-
-  <!-- WhatsApp flotante -->
-  <a href="https://wa.me/50371461498" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp" style="position:fixed;left:18px;bottom:18px;z-index:150;width:54px;height:54px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px -6px rgba(37,211,102,.55);transition:transform .25s ease,box-shadow .25s ease;" style-hover="transform:translateY(-3px) scale(1.05);box-shadow:0 16px 32px -8px rgba(37,211,102,.7);"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.595 5.34l-.999 3.648 3.743-.987zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
-
-</div>
-
-<template id="__bundler_thumbnail"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="#1E1A2E"/><g fill="#8FA988"><rect x="34" y="58" width="9" height="13" rx="2"/><rect x="46" y="43" width="9" height="28" rx="2"/><rect x="58" y="29" width="9" height="42" rx="2"/></g></svg></template></x-dc>
-<script type="text/x-dc" data-dc-script>
-class Component extends DCLogic {
-  renderVals() { return {}; }
-
-  componentDidMount() {
-    this.EN = {
-      'nav.home': 'Home', 'cta.full': 'Book your diagnostic', 'cta.short': 'Book',
-      'ab.pill': 'About · DÁTIKA',
-      'ab.h1': 'Two heads,<br><span style="color:var(--sage-d);">one goal.</span>',
-      'ab.lede': 'We were born watching entrepreneurs work tirelessly — but in the dark. We exist so you see clearly.',
-      'ab.team.eyebrow': 'Who\u2019s behind it',
-      'ab.d.name': 'Daniel Pineda', 'ab.d.role': 'Co-founder · Data',
-      'ab.d.line': 'Makes a complex database simple.',
-      'ab.d.c1': 'Power BI · Looker', 'ab.d.c2': 'Predictive models', 'ab.d.c3': 'Financial modeling',
-      'ab.g.name': 'Gabriela Lazo', 'ab.g.role': 'Co-founder · Marketing',
-      'ab.g.line': 'Turns the numbers into market decisions.',
-      'ab.g.c1': 'Pricing · Positioning', 'ab.g.c2': 'Competition', 'ab.g.c3': 'Data storytelling',
-      'ab.eq.1': 'Logic', 'ab.eq.2': 'Creativity', 'ab.eq.3': 'Clarity',
-      'ab.eq.line': 'Every analysis carries both perspectives. Not vendors: partners in your business.',
-      'ab.mv.eyebrow': 'Our north star',
-      'ab.mv.1t': 'Mission', 'ab.mv.1d': 'That you decide with evidence, not gut feeling.',
-      'ab.mv.2t': 'Vision', 'ab.mv.2d': 'The data standard for the region\u2019s SMBs.',
-      'ab.cta.h2': 'Shall we talk?', 'ab.cta.sub': 'Your business already generates the data. It just needs to be seen clearly.',
-      'ab.cta.btn': 'Book your diagnostic',
-      'foot.region': 'El Salvador', 'foot.careers': 'Work with us'
-    };
-    this.META = { es: { title: 'DÁTIKA | Acerca de' }, en: { title: 'DÁTIKA | About us' } };
-    this.setupI18n();
-    this.setupTheme();
-    this.setupCookies();
-    this.setupMotif();
-  }
-  componentWillUnmount() {
-    if (this.raf) cancelAnimationFrame(this.raf);
-    if (this._onResize) window.removeEventListener('resize', this._onResize);
-  }
-
-  setupI18n() {
-    const nodes = document.querySelectorAll('[data-i18n]');
-    nodes.forEach(el => { el.dataset.es = el.innerHTML; });
-    const sw = document.getElementById('langSwitch');
-    const btns = sw ? sw.querySelectorAll('button') : [];
-    const styleBtn = (b, active) => { b.style.background = active ? 'var(--ink-block)' : 'transparent'; b.style.color = active ? 'var(--on-ink)' : 'var(--text-soft)'; };
-    this.setLang = (lang) => {
-      document.documentElement.lang = lang;
-      nodes.forEach(el => { const k = el.dataset.i18n; el.innerHTML = (lang === 'en' && this.EN[k] !== undefined) ? this.EN[k] : el.dataset.es; });
-      const m = this.META[lang]; if (m && m.title) document.title = m.title;
-      btns.forEach(b => styleBtn(b, b.dataset.lang === lang));
-      try { localStorage.setItem('datika-lang', lang); } catch (e) {}
-    };
-    btns.forEach(b => b.addEventListener('click', () => this.setLang(b.dataset.lang)));
-    let lang = 'es';
-    try { const s = localStorage.getItem('datika-lang'); if (s === 'en' || s === 'es') lang = s; } catch (e) {}
-    try { const u = new URLSearchParams(location.search).get('lang'); if (u === 'en' || u === 'es') lang = u; } catch (e) {}
-    if (lang === 'en') this.setLang('en'); else btns.forEach(b => styleBtn(b, b.dataset.lang === 'es'));
-  }
-
-  applyBg() {
-    const layer = document.getElementById('bg-layer');
-    if (layer) layer.style.background = document.documentElement.getAttribute('data-theme') === 'dark' ? '#131019' : '#F4EFE6';
-  }
-  setupTheme() {
-    this.applyBg();
-    const btn = document.getElementById('themeToggle');
-    if (!btn) return;
-    btn.addEventListener('click', () => {
-      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      try { localStorage.setItem('datika-theme', next); } catch (e) {}
-      this.dark = next === 'dark';
-      this.applyBg();
-    });
-  }
-
-  setupCookies() {
-    let choice = null;
-    try { choice = localStorage.getItem('datika-consent'); } catch (e) {}
-    const apply = (state) => {
-      try { localStorage.setItem('datika-consent', state); } catch (e) {}
-      if (state === 'granted' && typeof window.gtag === 'function') {
-        window.gtag('consent', 'update', { ad_storage:'granted', ad_user_data:'granted', ad_personalization:'granted', analytics_storage:'granted' });
-      }
-      const b = document.getElementById('ccBanner');
-      if (b) { b.style.opacity = '0'; b.style.transform = 'translateY(20px)'; setTimeout(() => b.remove(), 350); }
-    };
-    const show = () => {
-      if (document.getElementById('ccBanner')) return;
-      const lang = document.documentElement.lang === 'en' ? 'en' : 'es';
-      const T = { es:{title:'Privacidad y cookies',text:'Usamos cookies de Google Analytics solo para entender cómo se usa el sitio. Vos decidís.',ok:'Aceptar medición',no:'Solo lo esencial'}, en:{title:'Privacy & cookies',text:'We use Google Analytics cookies only to understand how the site is used. You decide.',ok:'Accept measurement',no:'Essentials only'} }[lang];
-      const el = document.createElement('div');
-      el.id = 'ccBanner';
-      el.setAttribute('role', 'dialog');
-      el.setAttribute('aria-label', T.title);
-      el.style.cssText = "position:fixed;right:18px;bottom:18px;z-index:300;width:330px;max-width:calc(100vw - 36px);background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.1rem 1.2rem;box-shadow:0 18px 44px -16px rgba(30,26,46,.3);opacity:0;transform:translateY(20px);transition:opacity .35s ease,transform .35s cubic-bezier(.6,.05,.2,1);";
-      const btnOk = "flex:1;white-space:nowrap;appearance:none;cursor:pointer;border-radius:8px;font-family:'Archivo',sans-serif;font-weight:600;font-size:.78rem;padding:.6rem .9rem;background:var(--cta-bg);color:var(--cta-fg);border:1.5px solid var(--cta-bg);transition:transform .2s;";
-      const btnNo = "flex:1;white-space:nowrap;appearance:none;cursor:pointer;border-radius:8px;font-family:'Archivo',sans-serif;font-weight:600;font-size:.78rem;padding:.6rem .9rem;background:transparent;color:var(--text);border:1.5px solid var(--rule);transition:border-color .2s;";
-      el.innerHTML = '<div style="font-family:\'JetBrains Mono\',monospace;font-size:.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--sage-d);margin-bottom:.45rem;font-weight:500;">' + T.title + '</div><p style="font-size:.78rem;color:var(--text-soft);line-height:1.5;margin:0 0 .85rem;">' + T.text + '</p><div style="display:flex;gap:.5rem;flex-wrap:wrap;"><button id="ccOk" style="' + btnOk + '">' + T.ok + '</button><button id="ccNo" style="' + btnNo + '">' + T.no + '</button></div>';
-      document.body.appendChild(el);
-      requestAnimationFrame(() => { el.style.opacity = '1'; el.style.transform = 'translateY(0)'; });
-      el.querySelector('#ccOk').addEventListener('click', () => apply('granted'));
-      el.querySelector('#ccNo').addEventListener('click', () => apply('denied'));
-    };
-    if (!choice) setTimeout(show, 900);
-    const manage = document.getElementById('ccManage');
-    if (manage) manage.addEventListener('click', (e) => { e.preventDefault(); try { localStorage.removeItem('datika-consent'); } catch (err) {} show(); });
-  }
-
-  setupMotif() {
-    const canvas = document.getElementById('datika-motif');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const animate = !reduce;
-    const lerp = (a, b, t) => a + (b - a) * t;
-    const smooth = t => t * t * (3 - 2 * t);
-    this.dark = document.documentElement.getAttribute('data-theme') === 'dark';
-    let W = 0, H = 0, dpr = 1, parts = [], links = [];
-    const buildOrder = () => {
-      const pts = [];
-      const marginX = W * 0.09, usableW = W - marginX * 2;
-      const cols = Math.max(10, Math.round(usableW / Math.max(46, W / 26)));
-      const colW = usableW / cols;
-      const dotGap = Math.max(14, Math.min(22, H / 40));
-      const baseY = H * 0.8;
-      const maxDots = Math.min(15, Math.floor((H * 0.5) / dotGap));
-      for (let i = 0; i < cols; i++) {
-        const t = cols > 1 ? i / (cols - 1) : 0;
-        const wave = Math.sin(t * Math.PI * 2.2) * 0.18;
-        const hN = Math.max(0.12, 0.25 + t * 0.6 + wave);
-        const h = Math.max(2, Math.round(2 + hN * maxDots));
-        const x = marginX + colW * i + colW / 2;
-        for (let j = 0; j < h; j++) pts.push({ x, y: baseY - j * dotGap, top: j === h - 1 });
-      }
-      return pts;
-    };
-    const setup = () => {
-      dpr = Math.min(2, window.devicePixelRatio || 1);
-      W = window.innerWidth; H = window.innerHeight;
-      canvas.width = W * dpr; canvas.height = H * dpr;
-      canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const order = buildOrder();
-      const keep = Math.max(40, Math.round(order.length * 0.6));
-      const step = order.length / keep;
-      const chosen = [];
-      for (let k = 0; k < keep; k++) chosen.push(order[Math.floor(k * step)]);
-      parts = chosen.map(o => ({ ox: o.x, oy: o.y, top: o.top, cx: Math.random() * W, cy: Math.random() * H, ph: Math.random() * Math.PI * 2, sp: 0.6 + Math.random() * 0.9, amp: 8 + Math.random() * 16 }));
-      links = [];
-      for (let i = 0; i < parts.length; i++) links.push([i, (i + 1 + Math.floor(Math.random() * 3)) % parts.length]);
-    };
-    const progress = () => {
-      const de = document.documentElement;
-      const max = (de.scrollHeight - de.clientHeight) || 1;
-      return Math.min(1, Math.max(0, (window.scrollY || de.scrollTop) / max));
-    };
-    const t0 = performance.now();
-    const px = (pa, tt, p) => lerp(pa.cx, pa.ox, p) + (animate ? Math.sin(tt * pa.sp + pa.ph) * pa.amp * (1 - p) : 0);
-    const py = (pa, tt, p) => lerp(pa.cy, pa.oy, p) + (animate ? Math.cos(tt * pa.sp + pa.ph) * pa.amp * (1 - p) : 0);
-    const draw = (now) => {
-      const tt = (now - t0) / 1000;
-      const p = smooth(progress());
-      const baseRGB = this.dark ? '236,231,220' : '30,26,46';
-      const sageRGB = this.dark ? '143,169,136' : '107,136,105';
-      ctx.clearRect(0, 0, W, H);
-      const linkA = (1 - p) * (this.dark ? 0.07 : 0.10);
-      if (linkA > 0.004) {
-        ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(' + baseRGB + ',' + linkA + ')';
-        const maxLen = Math.min(W, H) * 0.55;
-        for (const [a, b] of links) { const pa = parts[a], pb = parts[b]; const ax = px(pa, tt, p), ay = py(pa, tt, p), bx = px(pb, tt, p), by = py(pb, tt, p); if ((bx - ax) * (bx - ax) + (by - ay) * (by - ay) > maxLen * maxLen) continue; ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke(); }
-      }
-      for (const pa of parts) {
-        const x = px(pa, tt, p), y = py(pa, tt, p);
-        const sageDot = pa.top;
-        const a = sageDot ? lerp(0.14, 0.5, p) : lerp(this.dark ? 0.07 : 0.09, this.dark ? 0.16 : 0.2, p);
-        ctx.fillStyle = 'rgba(' + (sageDot ? sageRGB : baseRGB) + ',' + a + ')';
-        const r = sageDot ? lerp(2, 2.8, p) : 2.1;
-        ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
-      }
-      this.raf = requestAnimationFrame(draw);
-    };
-    setup();
-    this._onResize = () => setup();
-    window.addEventListener('resize', this._onResize);
-    this.raf = requestAnimationFrame(draw);
-  }
-}
-</script>
+  </details></nav>
+</header>
+<main>
+<section class="page-hero">
+  <h1>Quién está<br>detrás.</h1>
+  <p class="lede">Dátika es Daniel Pineda: ingeniero industrial con máster en ciencia de datos. Construye tu sistema y lee tus números con vos.</p>
+</section>
+<section class="panel">
+  <div class="person reveal">
+    <img src="assets/mercado-san-miguelito.jpg" width="1600" height="1198" alt="Mercado San Miguelito en San Salvador, de noche, con el volcán detrás" loading="lazy">
+    <div><h2>Por qué existe</h2><p>Dátika nació viendo a emprendedores trabajar sin descanso, pero a ciegas: venden todo el día y a fin de mes no saben cuánto les quedó.</p><p>Primero ordenamos cómo entra el dato, con un sistema hecho para tu negocio. Después lo convertimos en decisiones, cada semana, con vos.</p></div>
+  </div>
+</section>
+<section class="panel panel--cyan">
+  <h2 class="reveal">Lo que no se negocia</h2>
+  <ul class="plain two reveal" style="list-style:none">
+    <li><strong>Tu data es tuya</strong>No se comparte, no se vende, no se usa con terceros. Firmamos NDA antes de tocar nada.</li>
+    <li><strong>Claridad y verdad</strong>Hablamos español, no código, y decimos lo que muestran los números aunque incomode.</li>
+    <li><strong>Hecho para tu negocio</strong>El sistema se adapta a tu negocio, no tu negocio al sistema.</li>
+    <li><strong>No desaparecemos</strong>Auditoría semanal de 40 minutos y soporte en horario fijo.</li>
+  </ul>
+</section>
+<section class="panel"><h2 class="reveal">Para negocios como estos</h2><ul class="strip reveal"><li><img src="assets/pupuseria-interior-in-el-salvador.jpg" width="1600" height="911" alt="Pupusería en El Salvador con rótulo verde y menú escrito a mano" loading="lazy"></li><li><img src="assets/typical-pupuseria-setup-in-el-salvador.jpg" width="1600" height="1200" alt="Plancha y mesa de una pupusería en El Salvador" loading="lazy"></li><li><img src="assets/el-salvador-pupuseria-en-la-noche.jpg" width="1600" height="1200" alt="Pupusería de noche en El Salvador" loading="lazy"></li><li><img src="assets/turbomatic/04-cierre-de-caja.webp" width="1366" height="920" alt="Cierre de caja de Turbomatic" loading="lazy"></li></ul></section>
+<section class="panel panel--black"><div class="two reveal"><h2>¿Tu negocio necesita uno?</h2><div><p>Respondés cinco preguntas en un minuto y te escribimos en 48 horas para una llamada de 30 minutos.</p><a class="btn" href="diagnostico.html">Hacé tu diagnóstico</a></div></div></section>
+</main>
+<footer class="foot">
+  <div class="mark" aria-label="Dátika"><span aria-hidden="true">D</span><span aria-hidden="true">Á</span><span aria-hidden="true">T</span><span aria-hidden="true">I</span><span aria-hidden="true">K</span><span aria-hidden="true">A</span></div>
+  <div class="foot__cols">
+    <div><h3>Sitio</h3><ul><li><a href="index.html#sistemas">Sistemas</a></li><li><a href="caso-turbomatic.html">Caso Turbomatic</a></li><li><a href="index.html#como">Cómo trabajamos</a></li><li><a href="index.html#preguntas">Preguntas</a></li></ul></div>
+    <div><h3>Dátika</h3><ul><li><a href="acerca-de.html">Acerca de</a></li><li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li><li><a href="diagnostico.html">Diagnóstico</a></li></ul></div>
+    <div><h3>Redes</h3><ul><li><a href="https://www.instagram.com/somosdatika/" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/somosdatika" rel="noopener">LinkedIn</a></li></ul></div>
+    <div class="contact"><h3>Contacto</h3><ul><li><a href="https://wa.me/50371461498" data-track="whatsapp">WhatsApp +503 7146 1498</a></li><li><a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a></li><li>San Salvador, El Salvador</li></ul></div>
+  </div>
+  <p class="foot__credits">«Mercado San Miguelito», Casa Presidencial de El Salvador, Wikimedia Commons, CC0. «Pupuseria interior in El Salvador», «Typical Pupuseria setup in El Salvador» y «El Salvador Pupuseria en la noche», Wikimedia Commons, CC0. Pantallas: sistema de Turbomatic, con datos de demostración y su autorización.</p>
+  <div class="foot__last"><span>© 2026 Dátika · El Salvador</span><a class="btn btn--small" href="diagnostico.html">Hacé tu diagnóstico</a></div>
+</footer>
+<script src="site.js" defer></script>
 </body>
 </html>
