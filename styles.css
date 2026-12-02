@@ -378,7 +378,7 @@ h1, h2, h3 { margin: 0; font-weight: 900; letter-spacing: -0.04em; line-height: 
   .plain.two { grid-template-columns: 1fr; }
   .case-shot img { transform: none; }
 }
-.strip { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
+.strip { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--gap); }
 .strip img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: left top; }
 @media (max-width: 820px) { .strip { grid-template-columns: 1fr 1fr; gap: 8px; } }
 .page-hero h1, .wiz [data-step="intro"] h1 { animation: fadeup 800ms var(--ease) both; }
@@ -386,3 +386,43 @@ h1, h2, h3 { margin: 0; font-weight: 900; letter-spacing: -0.04em; line-height: 
 .page-hero .case-shot, .wiz [data-step="intro"] .btn { animation: fadeup 700ms var(--ease) 300ms both; }
 .wiz [data-step="intro"] > p:not(.lede), .page-hero > p:not(.lede) { animation: fadeup 700ms var(--ease) 420ms both; }
 [tabindex="-1"]:focus { outline: none; }
+.sheet figure img.photo, .strip img { object-position: center; }
+
+/* Piezas dibujadas en las hojas de "Lo que hacemos" */
+.sheet > .art-words, .sheet > [data-ui] { grid-column: 7 / 13; grid-row: 2; align-self: center; justify-self: center; }
+.art-words { list-style: none; margin: 0; padding: 0; font-size: var(--step-head); font-weight: 900; letter-spacing: -0.04em; line-height: 1.02; }
+.art-words li:nth-child(odd) { color: var(--accent); }
+.art-ticket { width: 300px; background: var(--f-white); padding: 22px 22px 26px; transform: rotate(3deg); font-variant-numeric: tabular-nums; font-size: var(--step-small); line-height: 1.4; }
+.art-ticket b { display: block; font-size: var(--step-body); text-align: center; }
+.art-ticket > span { display: block; text-align: center; color: #555; }
+.art-ticket dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin: 14px 0; padding: 12px 0; border-top: 2px dashed #bbb; border-bottom: 2px dashed #bbb; }
+.art-ticket dt, .art-ticket dd { margin: 0; }
+.art-ticket .t { font-weight: 900; font-size: var(--step-body); }
+.art-bars { width: min(100%, 520px); background: var(--f-white); padding: 24px; font-size: var(--step-small); }
+.art-bars b { display: block; font-size: var(--step-body); margin-bottom: 16px; }
+.art-bars div { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin-bottom: 14px; }
+.art-bars i { grid-column: 1 / -1; grid-row: 2; height: 14px; width: var(--w); background: var(--accent); }
+.art-bars em { font-style: normal; font-weight: 500; font-variant-numeric: tabular-nums; }
+.art-bars small { display: block; color: #555; font-size: var(--step-small); }
+.art-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; width: min(100%, 560px); }
+.art-week span { aspect-ratio: 1 / 1.5; background: rgb(255 255 255 / 0.55); padding: 10px; font-weight: 500; font-size: var(--step-small); }
+.art-week span.on { background: var(--accent); color: var(--accent-ink); }
+.art-week span.on b, .art-week span.on small { display: block; margin-top: 8px; font-size: var(--step-small); }
+.work__list { margin-bottom: 0; }
+@media (max-width: 820px) {
+  .sheet > .art-words, .sheet > [data-ui] { grid-column: 1; grid-row: 2; justify-self: start; margin: 8px 20px 16px; }
+  .art-words { font-size: var(--step-lead); }
+  .art-ticket { transform: rotate(2deg); }
+  .art-week { width: auto; margin-right: 20px; }
+  .art-week span { padding: 6px 4px; font-size: 13px; overflow-wrap: anywhere; }
+}
+/* Hojas una tras otra (sin apilarse) para que nada tape las palabras grandes */
+.sheet { position: relative; top: auto !important; margin-top: -28px; }
+.sheet:first-of-type { margin-top: 0; }
+.art-week { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+@media (max-width: 820px) {
+  .sheet { grid-template-columns: minmax(0, 1fr); }
+  .sheet > .art-words, .sheet > [data-ui] { justify-self: stretch; width: auto; max-width: calc(100% - 40px); }
+  .art-ticket { justify-self: start !important; width: min(300px, calc(100% - 40px)); }
+  .art-week span { aspect-ratio: auto; min-height: 72px; }
+}
