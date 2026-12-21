@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="no-js">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,73 +11,89 @@
 <meta property="og:title" content="Acerca de | Dátika">
 <meta property="og:description" content="Dátika es Daniel Pineda, ingeniero industrial con máster en ciencia de datos: sistemas y números para emprendedores de El Salvador.">
 <meta property="og:url" content="https://somosdatika.com/acerca-de.html">
-<meta property="og:image" content="https://somosdatika.com/og-image.jpg">
+<meta property="og:image" content="https://somosdatika.com/og-cuanto-te-quedo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
 </head>
 <body>
-<div class="consent" hidden><p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p><span><button class="btn btn--small" data-consent="si">Sí</button> <button class="btn btn--small btn--ink" data-consent="no">No</button></span></div>
-<header class="bar">
-  <a class="logo" href="./"><img src="assets/logo.png" alt="Dátika, inicio" width="56" height="56"></a>
-  <nav class="links" aria-label="Principal">
-    <a href="index.html#sistemas">Sistemas</a>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<div class="permiso" hidden>
+  <p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p>
+  <button data-permiso="si">Sí</button>
+  <button data-permiso="no">No</button>
+</div>
+
+<header class="barra">
+  <a href="./"><img src="assets/logo.png" width="52" height="52" alt="Dátika, inicio"></a>
+  <button popovertarget="menu">Menú</button>
+  <nav id="menu" popover aria-label="Principal">
+    <button class="menu-cerrar" popovertarget="menu" popovertargetaction="hide">Cerrar</button>
+    <a href="./#sistemas">Lo que hacemos</a>
     <a href="caso-turbomatic.html">Caso Turbomatic</a>
-    <a href="index.html#como">Cómo trabajamos</a>
+    <a href="./#como">Cómo trabajamos</a>
+    <a href="./#preguntas">Preguntas</a>
     <a href="acerca-de.html" aria-current="page">Acerca de</a>
+    <a class="menu-wa" href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp_menu">Escribinos por WhatsApp</a>
   </nav>
-  <a class="btn btn--small bar__cta" href="diagnostico.html">Hacé tu diagnóstico</a>
-  <nav aria-label="Menú"><details class="menu">
-    <summary>Menú</summary>
-    <div class="menu__panel">
-      <a href="index.html#sistemas">Sistemas</a>
-      <a href="caso-turbomatic.html">Caso Turbomatic</a>
-      <a href="index.html#como">Cómo trabajamos</a>
-      <a href="acerca-de.html">Acerca de</a>
-      <a href="trabaja-con-nosotros.html">Trabajá con nosotros</a>
-    </div>
-  </details></nav>
 </header>
-<main>
-<section class="page-hero">
-  <h1>Quién está<br>detrás.</h1>
-  <p class="lede">Dátika es Daniel Pineda: ingeniero industrial con máster en ciencia de datos. Construye tu sistema y lee tus números con vos.</p>
-</section>
-<section class="panel">
-  <div class="person reveal">
-    <img src="assets/mercado-san-miguelito.jpg" width="1600" height="1198" alt="Mercado San Miguelito en San Salvador, de noche, con el volcán detrás" loading="lazy">
-    <div><h2>Por qué existe</h2><p>Dátika nació viendo a emprendedores trabajar sin descanso, pero a ciegas: venden todo el día y a fin de mes no saben cuánto les quedó.</p><p>Primero ordenamos cómo entra el dato, con un sistema hecho para tu negocio. Después lo convertimos en decisiones, cada semana, con vos.</p></div>
+
+<main id="contenido">
+
+<section class="titular titular-pagina tercios">
+  <h1>¿Quién está detrás?</h1>
+  <div class="apoyo">
+    <p>Daniel Pineda, ingeniero industrial con máster en ciencia de datos. Construye tu sistema y lee tus números con vos.</p>
+    <a class="boton" href="diagnostico.html" data-track="cta_hero">Hacé tu diagnóstico</a>
   </div>
 </section>
-<section class="panel panel--cyan">
-  <h2 class="reveal">Lo que no se negocia</h2>
-  <ul class="plain two reveal" style="list-style:none">
-    <li><strong>Tu data es tuya</strong>No se comparte, no se vende, no se usa con terceros. Firmamos NDA antes de tocar nada.</li>
-    <li><strong>Claridad y verdad</strong>Hablamos español, no código, y decimos lo que muestran los números aunque incomode.</li>
-    <li><strong>Hecho para tu negocio</strong>El sistema se adapta a tu negocio, no tu negocio al sistema.</li>
-    <li><strong>No desaparecemos</strong>Auditoría semanal de 40 minutos y soporte en horario fijo.</li>
-  </ul>
+
+<section class="origen" aria-labelledby="origen-t">
+  <div>
+    <h2 id="origen-t">Por qué existe</h2>
+    <p>Dátika nació viendo a emprendedores trabajar sin descanso, pero a ciegas: venden todo el día y a fin de mes no saben cuánto les quedó.</p>
+    <p>Primero ordenamos cómo entra el dato, con un sistema hecho para tu negocio. Después lo convertimos en decisiones, cada semana, con vos.</p>
+    <small>Foto: Mercado San Miguelito, San Salvador. Casa Presidencial de El Salvador, CC0, Wikimedia Commons.</small>
+  </div>
+  <img src="assets/mercado-san-miguelito.jpg" width="1600" height="1198" alt="Mercado San Miguelito de San Salvador, de noche y encendido por dentro, con el volcán al fondo.">
 </section>
-<section class="panel panel--black"><div class="two reveal"><h2>¿Tu negocio necesita uno?</h2><div><p>Respondés cinco preguntas en un minuto y te escribimos en 48 horas para una llamada de 30 minutos.</p><a class="btn" href="diagnostico.html">Hacé tu diagnóstico</a></div></div></section>
+
+<section aria-labelledby="promesas-t">
+  <div class="tercios cabeza"><h2 id="promesas-t">Lo que no se negocia</h2></div>
+  <dl class="promesas">
+    <div class="tercios"><dt>Tus datos son tuyos</dt><dd>No se comparten, no se venden, no se usan con terceros. Firmamos un acuerdo de confidencialidad antes de tocar nada.</dd></div>
+    <div class="tercios"><dt>Claridad y verdad</dt><dd>Hablamos español, no código, y decimos lo que muestran los números aunque incomode.</dd></div>
+    <div class="tercios"><dt>Hecho para tu negocio</dt><dd>El sistema se adapta a tu negocio, no tu negocio al sistema.</dd></div>
+    <div class="tercios"><dt>No desaparecemos</dt><dd>Revisión de 40 minutos cada semana y soporte en horario fijo.</dd></div>
+  </dl>
+  <p class="firma tercios"><span>Lo firma</span> <strong>Daniel Pineda, Dátika</strong></p>
+</section>
+
+<section class="cierre cierre-corto tercios" aria-labelledby="cierre-t">
+  <h2 id="cierre-t">Veamos tus números.</h2>
+  <p>Respondés cinco preguntas en un minuto y te escribimos en 48 horas para una llamada de 30&nbsp;minutos.</p>
+  <a class="boton boton-papel" href="diagnostico.html" data-track="cta_cierre">Hacé tu diagnóstico</a>
+</section>
+
 </main>
-<footer class="foot">
-  <div class="foot__top">
-    <p class="foot__ask">¿Hablamos de tu negocio?</p>
-    <div class="foot__actions"><a class="btn" href="https://wa.me/50371461498" data-track="whatsapp_pie">Escribinos por WhatsApp</a><a class="btn btn--ink" href="diagnostico.html">Hacé tu diagnóstico</a></div>
-  </div>
-  <div class="foot__cols">
-    <div><h3>Sitio</h3><ul><li><a href="index.html#sistemas">Sistemas</a></li><li><a href="caso-turbomatic.html">Caso Turbomatic</a></li><li><a href="index.html#como">Cómo trabajamos</a></li><li><a href="index.html#preguntas">Preguntas</a></li></ul></div>
-    <div><h3>Dátika</h3><ul><li><a href="acerca-de.html">Acerca de</a></li><li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li><li><a href="diagnostico.html">Diagnóstico</a></li></ul></div>
-    <div><h3>Redes</h3><ul><li><a href="https://www.instagram.com/somosdatika/" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/somosdatika" rel="noopener">LinkedIn</a></li></ul></div>
-    <div class="contact"><h3>Contacto</h3><ul><li><a href="https://wa.me/50371461498" data-track="whatsapp">WhatsApp +503 7146 1498</a></li><li><a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a></li><li>San Salvador, El Salvador</li></ul></div>
-  </div>
-  <p class="foot__credits">«Mercado San Miguelito», Casa Presidencial de El Salvador, Wikimedia Commons, CC0.</p>
-  <div class="foot__last"><span>© 2026 Dátika</span><span>Hecho en El Salvador</span></div>
-  <p class="mark" aria-hidden="true">D<span>á</span>tika</p>
+
+<footer class="pie tercios">
+  <p class="despedida">Nos vemos el jueves. Traé el cuaderno.</p>
+  <p class="contacto"><a href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp">WhatsApp +503&nbsp;7146&nbsp;1498</a> <a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a> San Salvador, El Salvador</p>
+  <ul>
+    <li><a href="acerca-de.html" aria-current="page">Acerca de Dátika</a></li>
+    <li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li>
+    <li><a href="https://www.instagram.com/somosdatika/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.linkedin.com/company/somosdatika" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li>Hecho en El Salvador. © 2026 Dátika</li>
+  </ul>
 </footer>
-<script src="site.js" defer></script>
 </body>
 </html>

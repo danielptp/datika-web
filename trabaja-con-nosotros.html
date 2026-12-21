@@ -1,83 +1,115 @@
 <!DOCTYPE html>
-<html lang="es" class="no-js">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trabajá con nosotros | Dátika</title>
-<meta name="description" content="Red de colaboradores de Dátika: datos, automatización, marketing science y desarrollo web, por proyecto y remoto.">
+<meta name="description" content="Red de colaboradores de Dátika: datos, automatización, medición de publicidad y desarrollo web, por proyecto y remoto.">
 <link rel="canonical" href="https://somosdatika.com/trabaja-con-nosotros.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_LA">
 <meta property="og:title" content="Trabajá con nosotros | Dátika">
-<meta property="og:description" content="Red de colaboradores de Dátika: datos, automatización, marketing science y desarrollo web, por proyecto y remoto.">
+<meta property="og:description" content="Red de colaboradores de Dátika: datos, automatización, medición de publicidad y desarrollo web, por proyecto y remoto.">
 <meta property="og:url" content="https://somosdatika.com/trabaja-con-nosotros.html">
-<meta property="og:image" content="https://somosdatika.com/og-image.jpg">
+<meta property="og:image" content="https://somosdatika.com/og-cuanto-te-quedo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
 </head>
 <body>
-<div class="consent" hidden><p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p><span><button class="btn btn--small" data-consent="si">Sí</button> <button class="btn btn--small btn--ink" data-consent="no">No</button></span></div>
-<header class="bar">
-  <a class="logo" href="./"><img src="assets/logo.png" alt="Dátika, inicio" width="56" height="56"></a>
-  <nav class="links" aria-label="Principal">
-    <a href="index.html#sistemas">Sistemas</a>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<div class="permiso" hidden>
+  <p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p>
+  <button data-permiso="si">Sí</button>
+  <button data-permiso="no">No</button>
+</div>
+
+<header class="barra">
+  <a href="./"><img src="assets/logo.png" width="52" height="52" alt="Dátika, inicio"></a>
+  <button popovertarget="menu">Menú</button>
+  <nav id="menu" popover aria-label="Principal">
+    <button class="menu-cerrar" popovertarget="menu" popovertargetaction="hide">Cerrar</button>
+    <a href="./#sistemas">Lo que hacemos</a>
     <a href="caso-turbomatic.html">Caso Turbomatic</a>
-    <a href="index.html#como">Cómo trabajamos</a>
+    <a href="./#como">Cómo trabajamos</a>
+    <a href="./#preguntas">Preguntas</a>
     <a href="acerca-de.html">Acerca de</a>
+    <a class="menu-wa" href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp_menu">Escribinos por WhatsApp</a>
   </nav>
-  <a class="btn btn--small bar__cta" href="diagnostico.html">Hacé tu diagnóstico</a>
-  <nav aria-label="Menú"><details class="menu">
-    <summary>Menú</summary>
-    <div class="menu__panel">
-      <a href="index.html#sistemas">Sistemas</a>
-      <a href="caso-turbomatic.html">Caso Turbomatic</a>
-      <a href="index.html#como">Cómo trabajamos</a>
-      <a href="acerca-de.html">Acerca de</a>
-      <a href="trabaja-con-nosotros.html">Trabajá con nosotros</a>
-    </div>
-  </details></nav>
 </header>
-<main>
-<section class="page-hero">
-  <h1>Sumate por<br>proyecto.</h1>
-  <p class="lede">Cuando un proyecto crece, llamamos a especialistas de confianza: remoto, con NDA y alcance por escrito.</p>
+
+<main id="contenido">
+
+<section class="titular titular-pagina tercios">
+  <h1>Sumate por proyecto</h1>
+  <div class="apoyo">
+    <p>Cuando un proyecto crece, llamamos a especialistas de confianza: remoto, con acuerdo de confidencialidad y alcance por escrito.</p>
+    <a class="boton" href="mailto:datika.sv@gmail.com?subject=Quiero%20colaborar%20con%20D%C3%A1tika" data-track="colaborar">Quiero colaborar</a>
+  </div>
 </section>
-<section class="panel panel--white">
-  <h2 class="reveal">A quién buscamos</h2>
-  <ul class="plain two reveal">
-    <li><strong>Datos y BI</strong>Data cruda en tableros claros: Power BI, Looker Studio, SQL, Power Query.</li>
-    <li><strong>Automatización</strong>Adiós al copiar y pegar: Python, APIs, reportes programados.</li>
-    <li><strong>Marketing science</strong>Medir retorno, no likes: atribución, costo por cliente, valor de vida.</li>
-    <li><strong>Desarrollo web</strong>Sistemas que corren en tablet y PC: Firebase, apps web instalables, impresión de tickets.</li>
-  </ul>
+
+<section aria-labelledby="oficios-t">
+  <div class="tercios cabeza">
+    <h2 id="oficios-t">A quién buscamos</h2>
+    <p>Lo verde es lo tuyo.</p>
+  </div>
+  <div class="tercios columnas" aria-hidden="true"><span>Especialidad</span><span>Para qué</span><span>Lo tuyo</span></div>
+  <article class="tercios asiento oficio">
+    <h3>Datos y reportes</h3>
+    <p>Que los datos crudos se vuelvan tableros claros.</p>
+    <p class="te-queda"><span>Lo tuyo:</span> Power BI, Looker Studio, SQL, Power Query</p>
+  </article>
+  <article class="tercios asiento oficio">
+    <h3>Automatización</h3>
+    <p>Que nadie tenga que volver a copiar y pegar.</p>
+    <p class="te-queda"><span>Lo tuyo:</span> Python, APIs, reportes programados</p>
+  </article>
+  <article class="tercios asiento oficio">
+    <h3>Medición de publicidad</h3>
+    <p>Medir retorno, no likes.</p>
+    <p class="te-queda"><span>Lo tuyo:</span> Atribución, costo por cliente, valor de vida</p>
+  </article>
+  <article class="tercios asiento oficio">
+    <h3>Desarrollo web</h3>
+    <p>Sistemas que corren en tablet y PC.</p>
+    <p class="te-queda"><span>Lo tuyo:</span> Firebase, apps web instalables, impresión de tickets</p>
+  </article>
 </section>
-<section class="panel panel--orange">
-  <div class="two reveal"><h2>Cómo funciona</h2><ul class="plain">
-    <li><strong>Escribinos</strong>Tu especialidad y algo que hayás hecho.</li>
-    <li><strong>Conversamos</strong>Una llamada corta para conocernos.</li>
-    <li><strong>Colaboramos</strong>Alcance, plazos y pago por escrito, proyecto por proyecto.</li>
-  </ul></div>
+
+<section aria-labelledby="funciona-t">
+  <div class="tercios cabeza"><h2 id="funciona-t">Cómo funciona</h2></div>
+  <ol class="tercios pasos">
+    <li><h3>Escribinos</h3><p>Tu especialidad y algo que hayás hecho.</p></li>
+    <li><h3>Conversamos</h3><p>Una llamada corta para conocernos.</p></li>
+    <li><h3>Colaboramos</h3><p>Alcance, plazos y pago por escrito, proyecto por proyecto.</p></li>
+  </ol>
 </section>
-<section class="panel panel--black"><div class="two reveal"><h2>¿Te suena?</h2><div><p>Mandanos tu especialidad y tu portafolio. Leemos todo.</p><a class="btn" href="mailto:datika.sv@gmail.com?subject=Quiero%20colaborar%20con%20D%C3%A1tika">Quiero colaborar</a></div></div></section>
+
+<section class="cierre cierre-corto tercios" aria-labelledby="cierre-t">
+  <h2 id="cierre-t">¿Te suena?</h2>
+  <p>Mandanos tu especialidad y tu portafolio a datika.sv@gmail.com. Leemos todo.</p>
+  <a class="boton boton-papel" href="mailto:datika.sv@gmail.com?subject=Quiero%20colaborar%20con%20D%C3%A1tika" data-track="colaborar">Quiero colaborar</a>
+</section>
+
 </main>
-<footer class="foot">
-  <div class="foot__top">
-    <p class="foot__ask">¿Hablamos de tu negocio?</p>
-    <div class="foot__actions"><a class="btn" href="https://wa.me/50371461498" data-track="whatsapp_pie">Escribinos por WhatsApp</a><a class="btn btn--ink" href="diagnostico.html">Hacé tu diagnóstico</a></div>
-  </div>
-  <div class="foot__cols">
-    <div><h3>Sitio</h3><ul><li><a href="index.html#sistemas">Sistemas</a></li><li><a href="caso-turbomatic.html">Caso Turbomatic</a></li><li><a href="index.html#como">Cómo trabajamos</a></li><li><a href="index.html#preguntas">Preguntas</a></li></ul></div>
-    <div><h3>Dátika</h3><ul><li><a href="acerca-de.html">Acerca de</a></li><li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li><li><a href="diagnostico.html">Diagnóstico</a></li></ul></div>
-    <div><h3>Redes</h3><ul><li><a href="https://www.instagram.com/somosdatika/" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/somosdatika" rel="noopener">LinkedIn</a></li></ul></div>
-    <div class="contact"><h3>Contacto</h3><ul><li><a href="https://wa.me/50371461498" data-track="whatsapp">WhatsApp +503 7146 1498</a></li><li><a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a></li><li>San Salvador, El Salvador</li></ul></div>
-  </div>
-    <div class="foot__last"><span>© 2026 Dátika</span><span>Hecho en El Salvador</span></div>
-  <p class="mark" aria-hidden="true">D<span>á</span>tika</p>
+
+<footer class="pie tercios">
+  <p class="despedida">Nos vemos el jueves. Traé el cuaderno.</p>
+  <p class="contacto"><a href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp">WhatsApp +503&nbsp;7146&nbsp;1498</a> <a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a> San Salvador, El Salvador</p>
+  <ul>
+    <li><a href="acerca-de.html">Acerca de Dátika</a></li>
+    <li><a href="trabaja-con-nosotros.html" aria-current="page">Trabajá con nosotros</a></li>
+    <li><a href="https://www.instagram.com/somosdatika/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.linkedin.com/company/somosdatika" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li>Hecho en El Salvador. © 2026 Dátika</li>
+  </ul>
 </footer>
-<script src="site.js" defer></script>
 </body>
 </html>

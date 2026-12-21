@@ -1,108 +1,153 @@
-// Diagnóstico de Dátika: 5 preguntas, un resultado por perfil y el envío del lead.
+// Diagnóstico de Dátika: cinco preguntas que van llenando una hoja, un resultado por perfil y el envío del contacto.
 const EMAIL = 'datika.sv@gmail.com';
 const WHATSAPP = '50371461498';
-// Dirección de la Web App de Apps Script que guarda cada lead en la hoja (apps-script/leads.gs).
-// Vacía = el lead solo viaja por WhatsApp o correo.
+// Dirección de la Web App de Apps Script que guarda cada contacto en la hoja de cálculo (apps-script/leads.gs).
+// Vacía = el contacto solo viaja por WhatsApp o correo.
 const LEADS_URL = '';
 
-const QUESTIONS = [
-  { title: '¿Qué producto te deja más?', q: 'Si te preguntara cuál de tus productos te deja más dinero (ganancia, no ventas), ¿qué tan rápido lo responderías?',
-    opts: ['Al toque, lo tengo clarísimo', 'Tendría que sentarme un rato con mis números', 'La verdad, no sabría por dónde empezar'] },
-  { title: '¿Dónde están tus números?', q: 'Hoy, ¿dónde viven los números de tu negocio?',
-    opts: ['En un sistema (punto de venta, facturación o contabilidad digital)', 'Repartidos entre Excel, el banco y el contador', 'En mi cabeza, WhatsApp y papelitos'] },
-  { title: '¿Cómo cobrás hoy?', q: 'Cuando un cliente te paga, ¿dónde queda anotado?',
-    opts: ['En un cuaderno o en papel', 'En una caja registradora o una hoja de Excel', 'En un sistema o punto de venta'] },
-  { title: '¿Cada cuánto decidís a ciegas?', q: '¿Cada cuánto tomás una decisión de dinero (precios, compras, publicidad) sin los números claros enfrente?',
-    opts: ['Casi nunca, decido con datos', 'Más seguido de lo que me gustaría', 'Básicamente siempre, a puro instinto'] },
-  { title: '¿Qué hiciste el último año?', q: 'En el último año, para entender o mejorar tus números, ¿qué hiciste?',
-    opts: ['Contraté contador, agencia o consultor, o pago un software', 'Lo resuelvo yo a mano con Excel', 'Nada todavía, pero ya me está pesando'] },
+// titulo, detalle y opciones se leen al responder; anotado es lo que queda escrito en la hoja.
+const PREGUNTAS = [
+  { titulo: '¿Qué producto te deja más?', detalle: 'Si te preguntara cuál de tus productos te deja más dinero (ganancia, no ventas), ¿qué tan rápido lo responderías?',
+    opciones: ['Al toque, lo tengo clarísimo', 'Tendría que sentarme un rato con mis números', 'La verdad, no sabría por dónde empezar'],
+    anotado: ['Lo tengo claro', 'Habría que ver', 'No sabría decir'] },
+  { titulo: '¿Dónde están tus números?', detalle: 'Hoy, ¿dónde viven los números de tu negocio?',
+    opciones: ['En un sistema (punto de venta, facturación o contabilidad digital)', 'Repartidos entre Excel, el banco y el contador', 'En mi cabeza, WhatsApp y papelitos'],
+    anotado: ['En un sistema', 'Repartidos', 'En papelitos'] },
+  { titulo: '¿Cómo cobrás hoy?', detalle: 'Cuando un cliente te paga, ¿dónde queda anotado?',
+    opciones: ['En un cuaderno o en papel', 'En una caja registradora o una hoja de Excel', 'En un sistema o punto de venta'],
+    anotado: ['En cuaderno', 'Caja o Excel', 'Con un sistema'] },
+  { titulo: '¿Cada cuánto decidís a ciegas?', detalle: '¿Cada cuánto tomás una decisión de dinero (precios, compras, publicidad) sin los números claros enfrente?',
+    opciones: ['Casi nunca, decido con datos', 'Más seguido de lo que me gustaría', 'Básicamente siempre, a puro instinto'],
+    anotado: ['Casi nunca', 'Seguido', 'Casi siempre'] },
+  { titulo: '¿Qué hiciste el último año?', detalle: 'En el último año, para entender o mejorar tus números, ¿qué hiciste?',
+    opciones: ['Contraté contador, agencia o consultor, o pago un software', 'Lo resuelvo yo a mano con Excel', 'Nada todavía, pero ya me está pesando'],
+    anotado: ['Pagué ayuda', 'A mano, en Excel', 'Nada todavía'] },
 ];
 
-// Perfil A (sistema) si los números viven en papel o se cobra en cuaderno; si no, perfil B (diagnóstico).
-function perfil(ans) { return (ans[1] === 2 || ans[2] === 0) ? 'A' : 'B'; }
+// Perfil A (sistema) si los números viven en papel o se cobra en cuaderno; si no, perfil B (diagnóstico de rentabilidad).
+const perfil = (r) => (r[1] === 2 || r[2] === 0 ? 'A' : 'B');
 console.assert(perfil([0, 2, 2, 0, 0]) === 'A' && perfil([0, 0, 0, 0, 0]) === 'A' && perfil([0, 0, 2, 0, 0]) === 'B', 'perfil');
 
-const $ = s => document.querySelector(s);
-const steps = [...document.querySelectorAll('[data-step]')];
-const answers = Array(QUESTIONS.length).fill(null);
-let qi = 0;
+const $ = (s) => document.querySelector(s);
+const pasos = [...document.querySelectorAll('[data-paso]')];
+const filas = [...document.querySelectorAll('#hoja tr')];
+const respuestas = Array(PREGUNTAS.length).fill(null);
+let actual = 0;
+let empezo = false;
 
-function show(name, focus = true) {
-  steps.forEach(s => { s.hidden = s.dataset.step !== name; });
-  if (!focus) return;
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-  const h = document.querySelector(`[data-step="${name}"] h1, [data-step="${name}"] h2`);
-  if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
-}
-
-function renderQ() {
-  const q = QUESTIONS[qi];
-  $('#q-progress').textContent = `Pregunta ${qi + 1} de ${QUESTIONS.length}`;
-  $('#q-title').textContent = q.title;
-  $('#q-text').textContent = q.q;
-  const box = $('#q-opts'); box.innerHTML = '';
-  q.opts.forEach((o, i) => {
-    const b = document.createElement('button');
-    b.type = 'button'; b.textContent = o; b.setAttribute('aria-pressed', String(answers[qi] === i));
-    b.addEventListener('click', () => { answers[qi] = i; track('diag_question', { n: qi + 1, respuesta: i }); next(); });
-    box.appendChild(b);
+/* ---------- La hoja ---------- */
+function anotar(preguntando) {
+  filas.forEach((fila, i) => {
+    const celda = fila.lastElementChild;
+    const texto = respuestas[i] === null ? '' : PREGUNTAS[i].anotado[respuestas[i]];
+    if (preguntando && i === actual) fila.setAttribute('aria-current', 'step'); else fila.removeAttribute('aria-current');
+    if (celda.textContent === texto) return;
+    celda.replaceChildren();
+    if (!texto) return;
+    const boton = document.createElement('button'); // tocar una respuesta anotada vuelve a esa pregunta
+    boton.type = 'button';
+    boton.textContent = texto;
+    boton.setAttribute('aria-label', `${texto}. Cambiar`);
+    boton.addEventListener('click', () => preguntar(i));
+    celda.append(boton);
   });
-  $('#q-back').textContent = qi === 0 ? 'Volver al inicio' : 'Atrás';
-  show('q');
+  const faltan = respuestas.filter((r) => r === null).length;
+  const total = faltan ? String(faltan) : perfil(respuestas) === 'A' ? 'un sistema' : 'tus números';
+  $('#resumen-que').textContent = faltan > 1 ? 'Te faltan' : faltan ? 'Te falta' : 'Empezás por';
+  $('#resumen').textContent = total;
+  $('#resumen').style.setProperty('--largo', total.length);
+  $('#sigue').hidden = faltan > 0;
+  $('#resumen-frase').textContent = faltan ? 'No es una venta. Al final te decimos por dónde empezaríamos.' : 'Tocá una respuesta de la hoja si querés cambiarla.';
 }
 
-function next() {
-  if (qi < QUESTIONS.length - 1) { qi++; renderQ(); return; }
-  const p = perfil(answers);
-  $('#r-a').hidden = p !== 'A'; $('#r-b').hidden = p !== 'B';
+/* ---------- Los pasos ---------- */
+function mostrar(nombre, enfocar = true) {
+  pasos.forEach((p) => { p.hidden = p.dataset.paso !== nombre; });
+  if (!enfocar) return;
+  $(`[data-paso="${nombre}"] h2`).focus({ preventScroll: true });
+  if ($('#paso').getBoundingClientRect().top < 0) $('#paso').scrollIntoView();
+}
+
+function preguntar(i, enfocar = true) {
+  actual = i;
+  const p = PREGUNTAS[i];
+  $('#cuenta').textContent = `Pregunta ${i + 1} de ${PREGUNTAS.length}`;
+  $('#pregunta').textContent = p.titulo;
+  $('#detalle').textContent = p.detalle;
+  $('#opciones').replaceChildren(...p.opciones.map((texto, n) => {
+    const boton = document.createElement('button');
+    boton.type = 'button';
+    boton.textContent = texto;
+    boton.setAttribute('aria-pressed', respuestas[i] === n);
+    boton.addEventListener('click', () => responder(n));
+    return boton;
+  }));
+  $('#atras').hidden = i === 0;
+  anotar(true);
+  mostrar('pregunta', enfocar);
+}
+
+function responder(n) {
+  if (!empezo) { empezo = true; track('diag_start'); }
+  respuestas[actual] = n;
+  track('diag_question', { n: actual + 1, respuesta: n });
+  const siguiente = respuestas.indexOf(null); // salta lo que ya venía contestado desde la portada
+  if (siguiente >= 0) { preguntar(siguiente); return; }
+  const p = perfil(respuestas);
+  $('#perfil-a').hidden = p !== 'A';
+  $('#perfil-b').hidden = p !== 'B';
   track('diag_result', { perfil: p });
-  show('form');
+  anotar(false);
+  mostrar('datos');
 }
 
-function lead() {
-  const f = $('#lead');
-  const v = n => (f.elements[n].value || '').trim().slice(0, 300);
+/* ---------- El envío ---------- */
+const formulario = $('#datos');
+
+function contacto() {
+  const v = (n) => (formulario.elements[n].value || '').trim().slice(0, 300);
   return {
-    fecha: new Date().toISOString(), perfil: perfil(answers),
+    fecha: new Date().toISOString(), perfil: perfil(respuestas),
     nombre: v('nombre'), negocio: v('negocio'), rubro: v('rubro'), facturacion: v('facturacion'),
     empleados: v('empleados'), publicidad: v('publicidad'), dificultad: v('dificultad'),
-    respuestas: answers.map((a, i) => QUESTIONS[i].opts[a] || '').join(' | '),
+    respuestas: respuestas.map((r, i) => PREGUNTAS[i].opciones[r] || '').join(' | '),
     origen: new URLSearchParams(location.search).get('utm_source') || document.referrer || 'directo',
   };
 }
 
-function message(l) {
-  return [`Hola, soy ${l.nombre} de ${l.negocio} (${l.rubro}).`, 'Hice el diagnóstico en somosdatika.com:',
-    ...QUESTIONS.map((q, i) => `• ${q.title} ${q.opts[answers[i]] || '-'}`),
-    `Facturación: ${l.facturacion} · Empleados: ${l.empleados} · Publicidad digital: ${l.publicidad}`,
-    l.dificultad ? `Lo más difícil hoy: ${l.dificultad}` : '', 'Quisiera coordinar la llamada de 30 minutos.'].filter(Boolean).join('\n');
+function mensaje(c) {
+  return [`Hola, soy ${c.nombre} de ${c.negocio} (${c.rubro}).`, 'Hice el diagnóstico en somosdatika.com:',
+    ...PREGUNTAS.map((p, i) => `• ${p.titulo} ${p.opciones[respuestas[i]] || '-'}`),
+    `Ventas al año: ${c.facturacion} · Empleados: ${c.empleados} · Publicidad en redes: ${c.publicidad}`,
+    c.dificultad ? `Lo más difícil hoy: ${c.dificultad}` : '', 'Quisiera coordinar la llamada de 30 minutos.'].filter(Boolean).join('\n');
 }
 
-let lastUrl = '';
-function send(canal) {
-  const f = $('#lead');
-  if (!f.reportValidity()) { $('#form-err').hidden = false; return; }
-  $('#form-err').hidden = true;
-  const l = lead(); const msg = message(l);
-  if (LEADS_URL) fetch(LEADS_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify({ ...l, canal }) }).catch(() => {});
-  lastUrl = canal === 'whatsapp'
-    ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`
-    : `mailto:${EMAIL}?subject=${encodeURIComponent('Diagnóstico de ' + l.negocio)}&body=${encodeURIComponent(msg)}`;
-  track('diag_send', { canal, perfil: l.perfil });
-  window.open(lastUrl, canal === 'whatsapp' ? '_blank' : '_self');
-  show('done');
+let ultimo = '';
+function enviar(canal) {
+  const completo = formulario.reportValidity();
+  $('#falta').hidden = completo;
+  if (!completo) return;
+  const c = contacto();
+  const texto = mensaje(c);
+  if (LEADS_URL) fetch(LEADS_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify({ ...c, canal }) }).catch(() => {});
+  ultimo = canal === 'whatsapp'
+    ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`
+    : `mailto:${EMAIL}?subject=${encodeURIComponent('Diagnóstico de ' + c.negocio)}&body=${encodeURIComponent(texto)}`;
+  track('diag_send', { canal, perfil: c.perfil });
+  window.open(ultimo, canal === 'whatsapp' ? '_blank' : '_self');
+  mostrar('listo');
 }
 
-// Arranque
+/* ---------- Arranque: la portada puede mandar el nombre del negocio y dónde están los números ---------- */
 const params = new URLSearchParams(location.search);
-if (params.get('negocio')) $('#lead').elements.negocio.value = params.get('negocio').slice(0, 120);
-if (params.get('numeros') === 'papel') answers[1] = 2;
-if (params.get('numeros') === 'sistema') answers[1] = 0;
-$('#start').addEventListener('click', () => { qi = 0; track('diag_start'); renderQ(); });
-$('#q-back').addEventListener('click', () => { if (qi === 0) show('intro'); else { qi--; renderQ(); } });
-$('#form-back').addEventListener('click', () => { qi = QUESTIONS.length - 1; renderQ(); });
-$('#send-wa').addEventListener('click', () => send('whatsapp'));
-$('#send-mail').addEventListener('click', () => send('correo'));
-$('#resend').addEventListener('click', () => { if (lastUrl) window.open(lastUrl, '_blank'); });
-document.documentElement.classList.add('diag-ready');
-show('intro', false);
+if (params.get('negocio')) formulario.elements.negocio.value = params.get('negocio').slice(0, 120);
+if (params.get('numeros') === 'papel') respuestas[1] = 2;
+if (params.get('numeros') === 'sistema') respuestas[1] = 0;
+
+$('#atras').addEventListener('click', () => preguntar(actual - 1));
+$('#volver').addEventListener('click', () => preguntar(PREGUNTAS.length - 1));
+$('#por-whatsapp').addEventListener('click', () => enviar('whatsapp'));
+$('#por-correo').addEventListener('click', () => enviar('correo'));
+$('#reenviar').addEventListener('click', () => window.open(ultimo, '_blank'));
+formulario.addEventListener('submit', (e) => { e.preventDefault(); enviar('whatsapp'); });
+preguntar(0, false);

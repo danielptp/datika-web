@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="no-js">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,92 +11,125 @@
 <meta property="og:title" content="Diagnóstico | Dátika">
 <meta property="og:description" content="Cinco preguntas, un minuto: descubrí si tu negocio necesita un sistema, ordenar sus números o las dos cosas.">
 <meta property="og:url" content="https://somosdatika.com/diagnostico.html">
-<meta property="og:image" content="https://somosdatika.com/og-image.jpg">
+<meta property="og:image" content="https://somosdatika.com/og-cuanto-te-quedo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<div class="consent" hidden><p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p><span><button class="btn btn--small" data-consent="si">Sí</button> <button class="btn btn--small btn--ink" data-consent="no">No</button></span></div>
-<header class="bar">
-  <a class="logo" href="./"><img src="assets/logo.png" alt="Dátika, inicio" width="56" height="56"></a>
-  <nav class="links" aria-label="Principal">
-    <a href="index.html#sistemas">Sistemas</a>
-    <a href="caso-turbomatic.html">Caso Turbomatic</a>
-    <a href="index.html#como">Cómo trabajamos</a>
-    <a href="acerca-de.html">Acerca de</a>
-  </nav>
-  <a class="btn btn--small bar__cta" href="diagnostico.html">Hacé tu diagnóstico</a>
-  <nav aria-label="Menú"><details class="menu">
-    <summary>Menú</summary>
-    <div class="menu__panel">
-      <a href="index.html#sistemas">Sistemas</a>
-      <a href="caso-turbomatic.html">Caso Turbomatic</a>
-      <a href="index.html#como">Cómo trabajamos</a>
-      <a href="acerca-de.html">Acerca de</a>
-      <a href="trabaja-con-nosotros.html">Trabajá con nosotros</a>
-    </div>
-  </details></nav>
-</header>
-<main>
-<section class="wiz">
-  <div data-step="intro">
-    <h1>Tu diagnóstico.</h1>
-    <p class="lede">Un minuto, cinco preguntas: ¿lo tuyo es un sistema, ordenar tus números o las dos cosas?</p>
-    <button id="start" class="btn" type="button">Empezar</button>
-    <p class="reveal" style="margin-top:32px;max-width:60ch">No es una venta. Al final te decimos por dónde empezaríamos y, si querés, coordinamos una llamada de 30 minutos para ver tus números.</p>
-    <noscript><p class="lede">Para hacerlo aquí hace falta JavaScript. También podés escribirnos por <a href="https://wa.me/50371461498">WhatsApp</a> o a <a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a>.</p></noscript>
-  </div>
-  <div data-step="q" hidden>
-    <p class="progress" id="q-progress">Pregunta 1 de 5</p>
-    <h2 id="q-title">Pregunta</h2>
-    <p class="lede" id="q-text"></p>
-    <div class="opts" id="q-opts"></div>
-    <div class="nav-row"><button class="link-btn" id="q-back" type="button">Atrás</button></div>
-  </div>
-  <div data-step="form" hidden>
-    <h2>Ya vemos por dónde empezar.</h2>
-    <div class="result" id="r-a" hidden><h3>Lo tuyo empieza por un sistema</h3><p>Tus números nacen en cuaderno, WhatsApp o papel. Antes de analizar, hay que ordenar cómo entra el dato: caja por turno, ventas e inventario en un sistema hecho para tu negocio.</p></div>
-    <div class="result" id="r-b" hidden><h3>Lo tuyo empieza por tus números</h3><p>Ya tenés datos en un sistema o en Excel. El siguiente paso es saber qué te deja ganancia: un diagnóstico de rentabilidad de 2 a 3 semanas.</p></div>
-    <p class="lede">Dejanos tu contexto y te escribimos en 48 horas para una llamada de 30 minutos.</p>
-    <form id="lead" class="form" onsubmit="return false">
-      <div><label for="f-nombre">Nombre *</label><input id="f-nombre" name="nombre" required maxlength="80" autocomplete="name"></div>
-      <div><label for="f-negocio">Negocio *</label><input id="f-negocio" name="negocio" required maxlength="120" autocomplete="organization"></div>
-      <div><label for="f-rubro">Rubro *</label><input id="f-rubro" name="rubro" required maxlength="80" placeholder="Comedor, tienda, taller, servicios…"></div>
-      <div><label for="f-fact">Ventas al año (aproximado) *</label><select id="f-fact" name="facturacion" required><option value="">Elegí un rango…</option><option>Menos de US$20K</option><option>US$20K – 50K</option><option>US$50K – 100K</option><option>US$100K – 150K</option><option>Más de US$150K</option></select></div>
-      <div><label for="f-emp">Empleados *</label><select id="f-emp" name="empleados" required><option value="">Elegí un rango…</option><option>1 – 5</option><option>6 – 20</option><option>21 – 50</option><option>Más de 50</option></select></div>
-      <div><span class="label" id="pub-l" style="display:block;font-size:var(--step-small);font-weight:500;margin-bottom:6px">¿Invertís en publicidad digital? *</span><div class="radios" role="radiogroup" aria-labelledby="pub-l"><label><input type="radio" name="publicidad" value="Sí" required> Sí</label><label><input type="radio" name="publicidad" value="No"> No</label></div></div>
-      <div class="full"><label for="f-dif">Lo más difícil hoy</label><textarea id="f-dif" name="dificultad" maxlength="300" placeholder="En una línea"></textarea></div>
-    </form>
-    <p class="err" id="form-err" hidden>Completá los campos marcados con * para seguir.</p>
-    <div class="nav-row"><button class="btn" id="send-wa" type="button">Enviar por WhatsApp</button><button class="btn btn--ink" id="send-mail" type="button">Enviar por correo</button><button class="link-btn" id="form-back" type="button">Atrás</button></div>
-    <p style="margin-top:20px;font-size:var(--step-small)">Usamos tus datos solo para coordinar la llamada.</p>
-  </div>
-  <div data-step="done" hidden>
-    <h2>Listo. Quedamos en contacto.</h2>
-    <p class="lede">Si el mensaje no se abrió solo, tocá «Reenviar». Te escribimos en 48 horas para coordinar la llamada.</p>
-    <div class="nav-row"><button class="btn" id="resend" type="button">Reenviar</button><a class="btn btn--ink" href="./">Volver al inicio</a></div>
-  </div>
-</section>
-</main>
-<footer class="foot">
-  <div class="foot__top">
-    <p class="foot__ask">¿Hablamos de tu negocio?</p>
-    <div class="foot__actions"><a class="btn" href="https://wa.me/50371461498" data-track="whatsapp_pie">Escribinos por WhatsApp</a><a class="btn btn--ink" href="diagnostico.html">Hacé tu diagnóstico</a></div>
-  </div>
-  <div class="foot__cols">
-    <div><h3>Sitio</h3><ul><li><a href="index.html#sistemas">Sistemas</a></li><li><a href="caso-turbomatic.html">Caso Turbomatic</a></li><li><a href="index.html#como">Cómo trabajamos</a></li><li><a href="index.html#preguntas">Preguntas</a></li></ul></div>
-    <div><h3>Dátika</h3><ul><li><a href="acerca-de.html">Acerca de</a></li><li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li><li><a href="diagnostico.html">Diagnóstico</a></li></ul></div>
-    <div><h3>Redes</h3><ul><li><a href="https://www.instagram.com/somosdatika/" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/somosdatika" rel="noopener">LinkedIn</a></li></ul></div>
-    <div class="contact"><h3>Contacto</h3><ul><li><a href="https://wa.me/50371461498" data-track="whatsapp">WhatsApp +503 7146 1498</a></li><li><a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a></li><li>San Salvador, El Salvador</li></ul></div>
-  </div>
-    <div class="foot__last"><span>© 2026 Dátika</span><span>Hecho en El Salvador</span></div>
-  <p class="mark" aria-hidden="true">D<span>á</span>tika</p>
-</footer>
+<script>document.documentElement.classList.add('js')</script>
 <script src="site.js" defer></script>
 <script src="diagnostico.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<div class="permiso" hidden>
+  <p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p>
+  <button data-permiso="si">Sí</button>
+  <button data-permiso="no">No</button>
+</div>
+
+<header class="barra">
+  <a href="./"><img src="assets/logo.png" width="52" height="52" alt="Dátika, inicio"></a>
+  <button popovertarget="menu">Menú</button>
+  <nav id="menu" popover aria-label="Principal">
+    <button class="menu-cerrar" popovertarget="menu" popovertargetaction="hide">Cerrar</button>
+    <a href="./#sistemas">Lo que hacemos</a>
+    <a href="caso-turbomatic.html">Caso Turbomatic</a>
+    <a href="./#como">Cómo trabajamos</a>
+    <a href="./#preguntas">Preguntas</a>
+    <a href="acerca-de.html">Acerca de</a>
+    <a class="menu-wa" href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp_menu">Escribinos por WhatsApp</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="titular titular-pagina tercios">
+  <h1>¿Por dónde empezamos?</h1>
+  <div class="apoyo">
+    <p>Cinco preguntas, un minuto: ¿lo tuyo es un sistema, ordenar tus números o las dos cosas?</p>
+  </div>
+</section>
+
+<section class="diagnostico" aria-label="Diagnóstico">
+  <div class="paso" id="paso">
+    <noscript>
+      <h2>Escribinos y lo hacemos juntos.</h2>
+      <p>Para responderlo aquí hace falta JavaScript. También podés hacerlo por <a href="https://wa.me/50371461498">WhatsApp</a> o en <a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a>.</p>
+    </noscript>
+
+    <div data-paso="pregunta" class="con-js">
+      <h2 id="pregunta" tabindex="-1" aria-describedby="cuenta detalle"></h2>
+      <p id="detalle"></p>
+      <div class="opciones" id="opciones" role="group" aria-labelledby="pregunta"></div>
+      <div class="avance"><button class="enlace" id="atras" type="button">Atrás</button><p id="cuenta"></p></div>
+    </div>
+
+    <div data-paso="datos" hidden>
+      <h2 tabindex="-1">Ya vemos por dónde empezar.</h2>
+      <p id="perfil-a" hidden><b>Lo tuyo empieza por un sistema.</b> Tus números nacen en cuaderno, WhatsApp o papel. Antes de analizar, hay que ordenar cómo entra el dato: caja por turno, ventas e inventario en un sistema hecho para tu negocio.</p>
+      <p id="perfil-b" hidden><b>Lo tuyo empieza por tus números.</b> Ya tenés datos en un sistema o en Excel. El siguiente paso es saber qué te deja ganancia: un diagnóstico de rentabilidad de 2&nbsp;a&nbsp;3&nbsp;semanas.</p>
+      <p>Dejanos tu contexto y te escribimos en 48 horas para una llamada de 30&nbsp;minutos.</p>
+      <form class="datos" id="datos">
+        <div><label for="d-nombre">Tu nombre</label><input id="d-nombre" name="nombre" required maxlength="80" autocomplete="name"></div>
+        <div><label for="d-negocio">Tu negocio</label><input id="d-negocio" name="negocio" required maxlength="120" autocomplete="organization"></div>
+        <div><label for="d-rubro">¿Qué vende o hace?</label><input id="d-rubro" name="rubro" required maxlength="80" placeholder="Comedor, tienda, taller…"></div>
+        <div><label for="d-ventas">Ventas al año, más o menos</label><select id="d-ventas" name="facturacion" required><option value="">Elegí un rango</option><option>Menos de $20,000</option><option>$20,000 a $50,000</option><option>$50,000 a $100,000</option><option>$100,000 a $150,000</option><option>Más de $150,000</option></select></div>
+        <div><label for="d-empleados">Empleados</label><select id="d-empleados" name="empleados" required><option value="">Elegí un rango</option><option>1 a 5</option><option>6 a 20</option><option>21 a 50</option><option>Más de 50</option></select></div>
+        <div><span class="etiqueta" id="d-publicidad">¿Pagás publicidad en redes?</span><div class="elegir" role="radiogroup" aria-labelledby="d-publicidad"><label><input type="radio" name="publicidad" value="Sí" required> Sí</label><label><input type="radio" name="publicidad" value="No"> No</label></div></div>
+        <div class="ancho"><label for="d-dificil">Lo más difícil hoy (si querés contarlo)</label><textarea id="d-dificil" name="dificultad" maxlength="300"></textarea></div>
+      </form>
+      <p class="aviso" id="falta" role="alert" hidden>Falta completar algún dato. Solo «Lo más difícil hoy» es opcional.</p>
+      <div class="botones"><button class="boton" id="por-whatsapp" type="button">Enviar por WhatsApp</button><button class="boton boton-tinta" id="por-correo" type="button">Enviar por correo</button><button class="enlace" id="volver" type="button">Atrás</button></div>
+      <p class="nota-final">Usamos tus datos solo para coordinar la llamada.</p>
+    </div>
+
+    <div data-paso="listo" hidden>
+      <h2 tabindex="-1">Listo. Quedamos en contacto.</h2>
+      <p>Si el mensaje no se abrió solo, tocá «Reenviar». Te escribimos en 48 horas para coordinar la llamada.</p>
+      <div class="botones"><button class="boton" id="reenviar" type="button">Reenviar</button><a class="boton boton-tinta" href="./">Volver al inicio</a></div>
+    </div>
+  </div>
+
+  <div class="apuntes">
+    <table data-ui>
+      <caption>Tu hoja</caption>
+      <tbody id="hoja">
+        <tr><th scope="row">Lo que más te deja</th><td></td></tr>
+        <tr><th scope="row">Tus números</th><td></td></tr>
+        <tr><th scope="row">Cómo cobrás</th><td></td></tr>
+        <tr><th scope="row">Decidir a ciegas</th><td></td></tr>
+        <tr><th scope="row">El último año</th><td></td></tr>
+      </tbody>
+    </table>
+    <p class="resumen"><span id="resumen-que">Te faltan</span> <strong id="resumen">5</strong> <small id="resumen-frase">No es una venta. Al final te decimos por dónde empezaríamos.</small></p>
+    <table id="sigue" data-ui hidden>
+      <caption>Lo que sigue</caption>
+      <tbody>
+        <tr><th scope="row">En 48 horas</th><td>Te escribimos</td></tr>
+        <tr><th scope="row">En 30 minutos</th><td>Vemos tus números juntos</td></tr>
+        <tr><th scope="row">En unos días</th><td>Propuesta por escrito</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie tercios">
+  <p class="despedida">Nos vemos el jueves. Traé el cuaderno.</p>
+  <p class="contacto"><a href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp">WhatsApp +503&nbsp;7146&nbsp;1498</a> <a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a> San Salvador, El Salvador</p>
+  <ul>
+    <li><a href="acerca-de.html">Acerca de Dátika</a></li>
+    <li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li>
+    <li><a href="https://www.instagram.com/somosdatika/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.linkedin.com/company/somosdatika" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li>Hecho en El Salvador. © 2026 Dátika</li>
+  </ul>
+</footer>
 </body>
 </html>

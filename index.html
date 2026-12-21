@@ -1,23 +1,28 @@
 <!DOCTYPE html>
-<html lang="es" class="no-js">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dátika | Sistemas de caja y datos para emprendedores de El Salvador</title>
-<meta name="description" content="Sistemas a la medida para emprendedores salvadoreños: caja por turno, inventario y reportes, con el equipo instalado y una auditoría semanal de tus números.">
+<meta name="description" content="Sistemas a la medida para emprendedores salvadoreños: caja por turno, inventario y reportes, con el equipo instalado y una revisión semanal de tus números.">
 <link rel="canonical" href="https://somosdatika.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_LA">
-<meta property="og:title" content="Dátika · Del cuaderno al sistema">
-<meta property="og:description" content="Te armamos el sistema de caja, instalamos el equipo y cada semana vemos tus números con vos.">
+<meta property="og:title" content="¿Cuánto te quedó? | Dátika">
+<meta property="og:description" content="Te armamos el sistema de caja, te instalamos el equipo y cada semana vemos tus números con vos.">
 <meta property="og:url" content="https://somosdatika.com/">
-<meta property="og:image" content="https://somosdatika.com/og-image.jpg">
+<meta property="og:image" content="https://somosdatika.com/og-cuanto-te-quedo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
+<script src="portada.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,199 +40,216 @@
 </script>
 </head>
 <body>
-<div class="consent" hidden><p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p><span><button class="btn btn--small" data-consent="si">Sí</button> <button class="btn btn--small btn--ink" data-consent="no">No</button></span></div>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<div class="permiso" hidden>
+  <p>Usamos Google Analytics para contar visitas. ¿Lo permitís?</p>
+  <button data-permiso="si">Sí</button>
+  <button data-permiso="no">No</button>
+</div>
 
-<header class="hero">
-  <div class="hero__talk">
-    <div class="hero__top">
-      <a class="logo" href="./"><img src="assets/logo.png" alt="Dátika, inicio" width="56" height="56"></a>
-      <nav aria-label="Menú"><details class="menu">
-        <summary>Menú</summary>
-        <div class="menu__panel">
-          <a href="#sistemas">Sistemas</a>
-          <a href="caso-turbomatic.html">Caso Turbomatic</a>
-          <a href="#como">Cómo trabajamos</a>
-          <a href="acerca-de.html">Acerca de</a>
-          <a href="diagnostico.html">Diagnóstico</a>
-        </div>
-      </details></nav>
-    </div>
-    <p>Te armamos el sistema de caja, te instalamos el equipo y cada semana vemos tus números con vos.</p>
-    <a class="btn" href="diagnostico.html" data-track="cta_hero">Hacé tu diagnóstico</a>
-  </div>
-  <div class="hero__main">
-    <nav class="links" aria-label="Principal">
-      <a href="#sistemas">Sistemas</a>
-      <a href="caso-turbomatic.html">Caso Turbomatic</a>
-      <a href="#como">Cómo trabajamos</a>
-      <a href="acerca-de.html">Acerca de</a>
-    </nav>
-    <h1><span class="line"><span>Del cuaderno</span></span><span class="line"><span>al sistema.</span></span></h1>
-    <div class="hero__shot">
-      <div class="hero__fact"><strong>10 módulos</strong><span>en el sistema de Turbomatic: venta, caja, pista, inventario y reportes</span></div>
-      <span class="demo"><img src="assets/turbomatic/01-punto-de-venta.webp" width="1366" height="880" alt="Pantalla de cobro del sistema de Turbomatic: cliente, tipo de vehículo, servicios y total con IVA, con datos de demostración"><span class="demo-tag">Datos de ejemplo</span></span>
-    </div>
-  </div>
+<header class="barra">
+  <a href="./"><img src="assets/logo.png" width="52" height="52" alt="Dátika, inicio"></a>
+  <button popovertarget="menu">Menú</button>
+  <nav id="menu" popover aria-label="Principal">
+    <button class="menu-cerrar" popovertarget="menu" popovertargetaction="hide">Cerrar</button>
+    <a href="./#sistemas">Lo que hacemos</a>
+    <a href="caso-turbomatic.html">Caso Turbomatic</a>
+    <a href="./#como">Cómo trabajamos</a>
+    <a href="./#preguntas">Preguntas</a>
+    <a href="acerca-de.html">Acerca de</a>
+    <a class="menu-wa" href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp_menu">Escribinos por WhatsApp</a>
+  </nav>
 </header>
 
-<main>
-  <section class="stair" aria-label="El problema">
-    <p class="stair__text reveal"><span>Vendés todo el día,</span><span>cerrás caja en un cuaderno</span><span>y a fin de mes</span><span>no sabés</span><span>cuánto te quedó.</span></p>
-    <div class="stair__pics reveal">
-      <figure><img class="drift" src="assets/pupuseria-interior-in-el-salvador.jpg" width="1600" height="911" alt="Pupusería en El Salvador con su rótulo verde pintado y el menú escrito a mano en papel amarillo" loading="lazy"></figure>
-      <figure><img src="assets/el-salvador-pupuseria-en-la-noche.jpg" width="1600" height="1200" alt="Pupusería de noche en El Salvador, con mesas bajo un techo de palma" loading="lazy"></figure>
-    </div>
-    <p class="stair__note">El 67% de las micro y pequeñas empresas salvadoreñas se financia con ahorros propios: cada decisión a ciegas se paga con dinero propio (CONAMYPE).</p>
-  </section>
+<main id="contenido">
 
-  <section class="caja" id="caja" data-state="falta" aria-labelledby="caja-h">
-    <div class="reveal">
-      <h2 id="caja-h">Tu caja <span id="caja-word">descuadra</span>.</h2>
-      <p class="caja__lede">Así cierra turno el sistema de Turbomatic. Escribí cuánto efectivo contaste y mirá la diferencia: el sistema la calcula sola, turno por turno.</p>
+<section class="titular tercios">
+  <h1>¿Cuánto te&nbsp;quedó?</h1>
+  <div class="apoyo">
+    <p>Te armamos el sistema de caja, te instalamos el equipo y cada semana vemos tus números con vos.</p>
+    <a class="boton" href="diagnostico.html" data-track="cta_hero">Hacé tu diagnóstico</a>
+    <small>Para negocios de El Salvador con caja y empleados.</small>
+  </div>
+</section>
+
+<section class="mes" aria-label="La hoja del mes">
+  <div class="hoja" id="hoja">
+    <table data-ui>
+      <caption><b id="origen">Datos de ejemplo.</b> <span class="con-js"><span id="invita">Poné los tuyos:</span> no se guardan ni se envían.</span></caption>
+      <thead>
+        <tr><th scope="col">Este mes</th><th scope="col" class="entro">Entró</th><th scope="col" class="salio">Salió</th><th scope="col">Queda</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row"><label for="vendiste">Lo que vendiste</label></th>
+          <td class="entro"><input id="vendiste" value="4,800.00" inputmode="decimal" maxlength="10" autocomplete="off" readonly></td>
+          <td></td>
+          <td class="queda"><span class="cifra">4,800.00</span></td>
+        </tr>
+        <tr>
+          <th scope="row"><label for="compras">Mercadería y compras</label></th>
+          <td></td>
+          <td class="salio"><input id="compras" value="2,350.00" inputmode="decimal" maxlength="10" autocomplete="off" readonly></td>
+          <td class="queda"><span class="cifra">2,450.00</span></td>
+        </tr>
+        <tr>
+          <th scope="row"><label for="planilla">Planilla</label></th>
+          <td></td>
+          <td class="salio"><input id="planilla" value="1,100.00" inputmode="decimal" maxlength="10" autocomplete="off" readonly></td>
+          <td class="queda"><span class="cifra">1,350.00</span></td>
+        </tr>
+        <tr>
+          <th scope="row"><label for="local">Alquiler, luz y agua</label></th>
+          <td></td>
+          <td class="salio"><input id="local" value="480.00" inputmode="decimal" maxlength="10" autocomplete="off" readonly></td>
+          <td class="queda"><span class="cifra">870.00</span></td>
+        </tr>
+        <tr>
+          <th scope="row"><label for="casa">Lo que sacaste para la casa</label></th>
+          <td></td>
+          <td class="salio"><input id="casa" value="210.00" inputmode="decimal" maxlength="10" autocomplete="off" readonly></td>
+          <td class="queda"><span class="cifra">660.00</span></td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr><th scope="row">Te quedó</th><td colspan="3"><strong id="total" class="cifra">$660.00</strong></td></tr>
+        <tr><td colspan="4" id="respuesta" aria-live="polite">De cada dólar que vendiste, te quedaron 14 centavos.</td></tr>
+      </tfoot>
+    </table>
+  </div>
+  <figure class="respaldo">
+    <figcaption><b>Así lo anota el sistema por vos.</b> <span>Cobro en Turbomatic. Datos de ejemplo.</span></figcaption>
+    <img src="assets/turbomatic/01-punto-de-venta.webp" width="1366" height="880" fetchpriority="high"
+      alt="Pantalla de cobro del sistema de Turbomatic: a la izquierda, el cliente, el tipo de vehículo y los servicios; a la derecha, el ticket con un combo de $14.00 y un agua de $1.00, total $15.00 y vuelto de $5.00.">
+  </figure>
+</section>
+
+<section id="sistemas" aria-labelledby="hacemos-t">
+  <div class="tercios cabeza">
+    <h2 id="hacemos-t">Lo que hacemos</h2>
+    <p>Lo verde es lo tuyo.</p>
+  </div>
+  <div class="tercios columnas" aria-hidden="true"><span>Concepto</span><span>Qué hacemos</span><span>Te queda</span></div>
+  <article class="tercios asiento">
+    <h3>Tu sistema,<br> a la medida</h3>
+    <p>Ventas, caja por turno, inventario, clientes y reportes, sobre el mismo sistema que ya corre en Turbomatic. Se ajusta a tus productos, tus precios y tu gente; cada quien entra con su perfil y su clave.</p>
+    <p class="te-queda"><span>Te queda:</span> Cada venta<br> anotada.</p>
+  </article>
+  <article class="tercios asiento">
+    <h3>El equipo,<br> instalado</h3>
+    <p>Tablet, PC de caja, impresora de tickets de 80&nbsp;mm, gaveta de dinero y lector de códigos. Te lo conseguimos, lo instalamos y lo probamos con el sistema antes de que abrás.</p>
+    <p class="te-queda"><span>Te queda:</span> Una caja lista<br> para abrir.</p>
+  </article>
+  <article class="tercios asiento">
+    <h3>Tus números,<br> claros</h3>
+    <p>Qué producto te deja más, a dónde se va el efectivo y qué gasto sobra. Los reportes se arman solos. Y si ya tenés sistema, te hacemos un diagnóstico de rentabilidad de 2&nbsp;a&nbsp;3&nbsp;semanas.</p>
+    <p class="te-queda"><span>Te queda:</span> Saber qué<br> te deja ganancia.</p>
+  </article>
+  <article class="tercios asiento">
+    <h3>Cada semana,<br> con vos</h3>
+    <p>Cuarenta minutos a la misma hora: cuánto vendiste, cuánto gasta cada cliente, si cuadró la caja y en qué se fue el gasto. No te mandamos un reporte para que lo leás solo: lo vemos juntos.</p>
+    <p class="te-queda"><span>Te queda:</span> Una decisión para<br> la semana que viene.</p>
+  </article>
+</section>
+
+<section class="tercios porque" aria-labelledby="porque-t">
+  <div class="nota">
+    <div>
+      <h2 id="porque-t">Lo que no ves,<br> lo pagás vos.</h2>
+      <p>Vendés todo el día, cerrás caja en un cuaderno y a fin de mes no sabés cuánto te quedó.</p>
     </div>
-    <div class="caja__ui" data-ui role="group" aria-label="Cierre de caja con datos de demostración">
+    <p class="dato"><strong>67%</strong> de las micro y pequeñas empresas salvadoreñas se financia con ahorros propios (CONAMYPE). Cada decisión a ciegas se paga con dinero propio.</p>
+  </div>
+  <article class="comprobante" id="turbomatic">
+    <div class="papel">
+      <h2>Caso Turbomatic</h2>
+      <div>
+        <p>Un carwash de El Salvador que ya opera con su sistema. Cobra en tablet, ve la pista en vivo, cierra caja por turno, mide su ticket medio y controla inventario.</p>
+        <p>Son diez módulos: ventas, carros en pista, caja, flujo de dinero, tablero de ventas, comprobante, tickets, inventario, clientes y perfiles. Turbomatic es cliente externo y nos autorizó a mostrar su nombre y sus pantallas.</p>
+        <a class="boton boton-tinta" href="caso-turbomatic.html">Ver el caso completo</a>
+      </div>
+      <table class="turno" data-ui>
+        <caption><b>Cierre de turno</b> Datos de ejemplo</caption>
+        <tbody>
+          <tr><th scope="row">Fondo inicial</th><td><span class="cifra">$50.00</span></td></tr>
+          <tr><th scope="row">Ventas en efectivo</th><td><span class="cifra">$164.00</span></td></tr>
+          <tr><th scope="row">Salidas de caja chica</th><td><span class="cifra resta">$22.50</span></td></tr>
+          <tr><th scope="row">Anulaciones</th><td><span class="cifra resta">$5.00</span></td></tr>
+          <tr><th scope="row">Efectivo esperado</th><td><span class="cifra">$186.50</span></td></tr>
+          <tr><th scope="row">Efectivo contado</th><td><span class="cifra">$186.50</span></td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Diferencia</th><td><strong class="cifra">$0.00</strong></td></tr></tfoot>
+      </table>
+    </div>
+    <svg class="corte" width="100%" height="14" aria-hidden="true"><pattern id="dientes" width="24" height="14" patternUnits="userSpaceOnUse"><path d="M0 0h24L12 14z"/></pattern><rect width="100%" height="14" fill="url(#dientes)"/></svg>
+  </article>
+</section>
+
+<section id="como" aria-labelledby="trabajamos-t">
+  <div class="tercios cabeza"><h2 id="trabajamos-t">Cómo trabajamos</h2></div>
+  <ol class="tercios pasos">
+    <li><h3>30 minutos</h3><p>Una llamada para ver cómo cobrás y dónde están tus números.</p></li>
+    <li><h3>Unos días</h3><p>Propuesta por escrito, acuerdo de confidencialidad y contrato.</p></li>
+    <li><h3>Unas semanas</h3><p>Configuramos el sistema, instalamos el equipo y capacitamos a tu gente.</p></li>
+    <li class="semana">
+      <div class="tercios">
+        <h3>Cada semana</h3>
+        <p>Cuarenta minutos con tus números, y siempre salimos con una decisión. <small>Así se ve un jueves a las 4:00&nbsp;p.&nbsp;m. Datos de ejemplo, negocios inventados.</small></p>
+      </div>
       <dl>
-        <dt>Fondo inicial</dt><dd>$50.00</dd>
-        <dt>Ventas en efectivo</dt><dd>$164.00</dd>
-        <dt>Salidas de caja chica</dt><dd>−$22.50</dd>
-        <dt>Anulaciones</dt><dd>−$5.00</dd>
-        <dt class="big sep-top">Efectivo esperado</dt><dd class="big sep-top">$186.50</dd>
+        <div class="tercios"><dt><b>En un comedor</b> El martes casi no entra gente.</dt><dd>Descansar los martes.</dd></div>
+        <div class="tercios"><dt><b>En un carwash</b> El combo deja más que el lavado solo.</dt><dd>Ofrecer primero el combo.</dd></div>
+        <div class="tercios"><dt><b>En una tienda</b> Faltaron $6.50 en el turno de la tarde.</dt><dd>Contar la caja entre dos.</dd></div>
+        <div class="tercios"><dt><b>En un taller</b> El aceite por litro sale más caro.</dt><dd>Comprarlo por cubeta.</dd></div>
+        <div class="tercios"><dt><b>En tu negocio</b> Esta fila es tuya.</dt><dd><a class="boton boton-papel" href="diagnostico.html">Hacé tu diagnóstico</a></dd></div>
       </dl>
-      <div class="caja__count">
-        <label for="contado">Efectivo que contaste</label>
-        <button type="button" data-step="-1" aria-label="Restar un dólar">−</button>
-        <input id="contado" type="number" inputmode="decimal" step="0.5" min="0" value="180.00">
-        <button type="button" data-step="1" aria-label="Sumar un dólar">+</button>
-      </div>
-      <p class="caja__diff">Diferencia: <output id="dif" for="contado">−$6.50</output></p>
-      <p class="caja__demo">Datos de demostración del sistema de Turbomatic.</p>
-    </div>
-  </section>
+    </li>
+  </ol>
+</section>
 
-  <section id="sistemas" aria-labelledby="sistemas-h">
-    <div class="sheets-head reveal"><h2 id="sistemas-h">Lo que hacemos</h2></div>
-    <article class="sheet">
-      <h3>Tu sistema, a la medida</h3>
-      <p>Ventas, caja por turno, inventario, clientes y reportes, sobre el mismo sistema que ya corre en Turbomatic. Lo ajustamos a tus productos, tus precios y tu gente, cada quien con su perfil y su clave.</p>
-      <ul class="art-words" aria-hidden="true"><li>Ventas</li><li>Caja por turno</li><li>Inventario</li><li>Clientes</li><li>Reportes</li><li>Respaldo diario</li></ul>
-    </article>
-    <article class="sheet">
-      <h3>El equipo, instalado</h3>
-      <p>Tablet, PC de caja, impresora de tickets de 80 mm, gaveta de dinero y lector de códigos. Te lo conseguimos, lo instalamos y lo probamos con el sistema antes de que abrás.</p>
-      <div class="art-ticket" data-ui aria-label="Ticket de ejemplo de 80 mm">
-        <b>Pupusería La Esquina</b>
-        <span>Ticket de ejemplo · Caja 1</span>
-        <dl><dt>3 Pupusas revueltas</dt><dd>$3.00</dd><dt>2 Horchatas</dt><dd>$2.00</dd><dt class="t">Total</dt><dd class="t">$5.00</dd><dt>Efectivo</dt><dd>$10.00</dd><dt>Vuelto</dt><dd>$5.00</dd></dl>
-        <span>Comprobante interno, no sustituye factura</span>
-      </div>
-    </article>
-    <article class="sheet">
-      <h3>Tus números, claros</h3>
-      <p>Qué producto te deja más, a dónde se va el efectivo y qué gasto sobra. Reportes que se arman solos y, si ya tenés sistema, un diagnóstico de rentabilidad de 2 a 3 semanas.</p>
-      <div class="art-bars" data-ui aria-label="Lo que más vende, datos de demostración de Turbomatic">
-        <b>Lo que más vende esta semana</b>
-        <div><span>Combo Full + Cera</span><i style="--w:100%"></i><em>$294</em></div>
-        <div><span>Lavado completo, sedán</span><i style="--w:76%"></i><em>$224</em></div>
-        <div><span>Lavado completo, camioneta</span><i style="--w:54%"></i><em>$160</em></div>
-        <div><span>Aromatizante</span><i style="--w:16%"></i><em>$47.50</em></div>
-        <small>Datos de demostración del sistema de Turbomatic</small>
-      </div>
-    </article>
-    <article class="sheet">
-      <h3>Cada semana, con vos</h3>
-      <p>Cuarenta minutos a la misma hora cada semana: ventas, ticket medio, diferencias de caja y gastos. Salimos siempre con una decisión concreta para la semana que viene.</p>
-      <div class="art-week" data-ui aria-label="Una auditoría de 40 minutos por semana">
-        <span>Lun</span><span>Mar</span><span>Mié</span><span class="on">Jue<b>4:00 p. m.</b><small>40 min</small></span><span>Vie</span><span>Sáb</span><span>Dom</span>
-      </div>
-    </article>
-  </section>
+<section class="preguntas" id="preguntas" aria-labelledby="preguntas-t">
+  <div class="tercios">
+    <div>
+      <h2 id="preguntas-t">Preguntas</h2>
+      <p>¿Te quedó otra? Escribinos por WhatsApp al <a href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp_preguntas">+503&nbsp;7146&nbsp;1498</a> y te contestamos.</p>
+    </div>
+    <div><h3>¿Cuánto cuesta?</h3><p>Depende de los módulos, del equipo que necesités y de tu rubro. Lo vemos en la llamada de diagnóstico y te mandamos una propuesta por escrito, sin compromiso.</p></div>
+    <div><h3>¿De quién son mis datos?</h3><p>Tuyos, siempre. Firmamos un acuerdo de confidencialidad antes de tocar nada, y si un día te vas, te entregamos todo en Excel.</p></div>
+  </div>
+  <div class="tercios">
+    <div><h3>¿Tengo que comprar equipo?</h3><p>Si ya tenés tablet, computadora o impresora compatibles, se usan. Si no, te conseguimos el equipo, lo instalamos y lo probamos con el sistema.</p></div>
+    <div><h3>¿Qué pasa si se va el internet?</h3><p>El sistema tiene una opción para registrar después las ventas hechas durante la caída, y cada noche guarda una copia de respaldo en Google Drive.</p></div>
+    <div><h3>¿Emite factura electrónica?</h3><p>Todavía no. Da un comprobante interno, impreso o por WhatsApp, que no sustituye la factura. Si necesitás DTE, lo vemos aparte antes de firmar.</p></div>
+  </div>
+  <div class="tercios">
+    <div><h3>¿Para qué negocios sirve?</h3><p>Para cualquier negocio con caja y empleados: comedores, tiendas, talleres, carwash, salones, clínicas, iglesias. Lo que cambia de un rubro a otro se ajusta.</p></div>
+    <div><h3>¿Qué es la auditoría semanal?</h3><p>Cuarenta minutos a la misma hora cada semana. Vemos ventas, ticket medio (lo que gasta cada cliente), diferencias de caja y gastos, y salimos con una decisión concreta.</p></div>
+    <div><h3>¿Manejan mis redes o mi publicidad?</h3><p>No. Te decimos qué canal te deja ganancia de verdad; la ejecución la hace tu equipo o tu agencia.</p></div>
+  </div>
+</section>
 
-  <section class="work" id="caso" aria-labelledby="caso-h">
-    <div class="work__head reveal">
-      <h2 id="caso-h">Caso Turbomatic</h2>
-      <p>Un carwash de El Salvador, cliente externo, ya opera con su sistema. Esto es lo que hace:</p>
-    </div>
-    <ul class="work__list reveal">
-      <li><a href="caso-turbomatic.html"><span class="n">Cobra en tablet</span></a></li>
-      <li><a href="caso-turbomatic.html#bahia"><span class="n">Ve la pista en vivo</span></a></li>
-      <li><a href="caso-turbomatic.html#caja"><span class="n">Cierra caja por turno</span></a></li>
-      <li><a href="caso-turbomatic.html#dashboard"><span class="n">Mide su ticket medio</span></a></li>
-      <li><a href="caso-turbomatic.html"><span class="n">Controla inventario</span></a></li>
-    </ul>
-    <p class="work__more"><a class="btn btn--ink" href="caso-turbomatic.html">Ver el caso completo</a></p>
-  </section>
+<section class="cierre tercios" id="empezar" aria-labelledby="empezar-t">
+  <h2 id="empezar-t">Cerremos el mes&nbsp;juntos.</h2>
+  <p class="frase">
+    <span><label for="negocio">Mi negocio se llama</label> <input id="negocio" type="text" maxlength="60" autocomplete="organization" placeholder="Pupusería La Esquina"></span>
+    <span><label for="numeros">y hoy llevo mis números en</label> <select id="numeros"><option value="papel">un cuaderno o WhatsApp</option><option value="sistema">un sistema</option></select></span>
+  </p>
+  <p class="promesa">Cinco preguntas, un minuto. Te escribimos en 48 horas para una llamada de 30&nbsp;minutos. No es una venta: es ver tus números.</p>
+  <a class="boton boton-papel" id="diagnostico" href="diagnostico.html" data-track="cta_form">Empezar el diagnóstico</a>
+</section>
 
-  <section class="stages" id="como" aria-labelledby="como-h">
-    <div class="reveal"><h2 id="como-h">Así trabajamos</h2></div>
-    <div class="bar-stages" data-ui aria-hidden="true">
-      <div class="s1"><h3>30 minutos</h3></div>
-      <div class="s2"><h3>Unos días</h3></div>
-      <div class="s3"><h3>Unas semanas</h3></div>
-      <div class="s4"><h3>Cada semana</h3></div>
-    </div>
-    <div class="stage-notes">
-      <p class="s1n">Primero, una llamada para ver cómo cobrás y dónde están tus números.</p>
-      <p class="s2n">Después, propuesta por escrito, NDA y contrato.</p>
-      <p class="s3n">Luego, configuramos el sistema, instalamos el equipo y capacitamos a tu gente.</p>
-      <p class="s4n">Desde ahí, cuarenta minutos cada semana con tus números.</p>
-    </div>
-    <div class="bar-v">
-      <div class="s1"><h3>30 minutos</h3><p>Primero, una llamada para ver cómo cobrás y dónde están tus números.</p></div>
-      <div class="s2"><h3>Unos días</h3><p>Después, propuesta por escrito, NDA y contrato.</p></div>
-      <div class="s3" style="min-height:160px"><h3>Unas semanas</h3><p>Luego, configuramos el sistema, instalamos el equipo y capacitamos a tu gente.</p></div>
-      <div class="s4" style="min-height:220px"><h3>Cada semana</h3><p>Desde ahí, cuarenta minutos cada semana con tus números.</p></div>
-    </div>
-  </section>
-
-  <section class="faq" id="preguntas" aria-labelledby="faq-h">
-    <h2 id="faq-h">Preguntas</h2>
-    <div class="faq__list">
-      <details name="faq"><summary>¿Cuánto cuesta?</summary><p>Depende de los módulos, del equipo que necesités y de tu rubro. Lo vemos en la llamada de diagnóstico y te mandamos una propuesta por escrito, sin compromiso.</p></details>
-      <details name="faq"><summary>¿De quién son mis datos?</summary><p>Tuyos, siempre. Firmamos un acuerdo de confidencialidad antes de tocar nada, y si un día te vas, te entregamos todo en Excel.</p></details>
-      <details name="faq"><summary>¿Tengo que comprar equipo?</summary><p>Si ya tenés tablet, computadora o impresora compatibles, se usan. Si no, te conseguimos el equipo, lo instalamos y lo probamos con el sistema.</p></details>
-      <details name="faq"><summary>¿Qué pasa si se va el internet?</summary><p>El sistema tiene una opción para registrar después las ventas hechas durante la caída, y cada noche guarda una copia de respaldo en Google Drive.</p></details>
-      <details name="faq"><summary>¿Emite factura electrónica?</summary><p>Todavía no. Da un comprobante interno, impreso o por WhatsApp, que no sustituye la factura. Si necesitás DTE, lo vemos aparte antes de firmar.</p></details>
-      <details name="faq"><summary>¿Para qué negocios sirve?</summary><p>Para cualquier negocio con caja y empleados: comedores, tiendas, talleres, carwash, salones, servicios. Lo que cambia de un rubro a otro se ajusta.</p></details>
-      <details name="faq"><summary>¿Qué es la auditoría semanal?</summary><p>Cuarenta minutos a la misma hora cada semana. Vemos ventas, ticket medio, diferencias de caja y gastos, y salimos con una decisión concreta.</p></details>
-      <details name="faq"><summary>¿Manejan mis redes o mi publicidad?</summary><p>No. Te decimos qué canal te deja ganancia de verdad; la ejecución la hace tu equipo o tu agencia.</p></details>
-    </div>
-  </section>
-
-  <section class="start" id="empezar" aria-labelledby="empezar-h">
-    <div class="start__close reveal">
-      <h2 id="empezar-h">Empecemos hoy.</h2>
-      <p>Respondés cinco preguntas en un minuto y te escribimos en 48 horas para una llamada de 30 minutos. No es una venta: es ver tus números.</p>
-    </div>
-    <form class="start__dialog" data-ui action="diagnostico.html" method="get">
-      <h3>Empezá tu diagnóstico</h3>
-      <label for="negocio">Nombre de tu negocio</label>
-      <input id="negocio" name="negocio" type="text" value="Pupusería La Esquina" autocomplete="organization">
-      <label id="numeros-l">¿Dónde están hoy tus números?</label>
-      <div class="seg" role="radiogroup" aria-labelledby="numeros-l">
-        <label><input type="radio" name="numeros" value="papel" checked><span>Cuaderno o WhatsApp</span></label>
-        <label><input type="radio" name="numeros" value="sistema"><span>En un sistema</span></label>
-      </div>
-      <button class="go" type="submit" data-track="cta_form">Seguir con el diagnóstico</button>
-    </form>
-  </section>
 </main>
 
-<footer class="foot">
-  <div class="foot__top">
-    <p class="foot__ask">¿Hablamos de tu negocio?</p>
-    <div class="foot__actions"><a class="btn" href="https://wa.me/50371461498" data-track="whatsapp_pie">Escribinos por WhatsApp</a><a class="btn btn--ink" href="diagnostico.html">Hacé tu diagnóstico</a></div>
-  </div>
-  <div class="foot__cols">
-    <div><h3>Sitio</h3><ul><li><a href="#sistemas">Sistemas</a></li><li><a href="caso-turbomatic.html">Caso Turbomatic</a></li><li><a href="#como">Cómo trabajamos</a></li><li><a href="#preguntas">Preguntas</a></li></ul></div>
-    <div><h3>Dátika</h3><ul><li><a href="acerca-de.html">Acerca de</a></li><li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li><li><a href="diagnostico.html">Diagnóstico</a></li></ul></div>
-    <div><h3>Redes</h3><ul><li><a href="https://www.instagram.com/somosdatika/" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/company/somosdatika" rel="noopener">LinkedIn</a></li></ul></div>
-    <div class="contact"><h3>Contacto</h3><ul><li><a href="https://wa.me/50371461498" data-track="whatsapp">WhatsApp +503 7146 1498</a></li><li><a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a></li><li>San Salvador, El Salvador</li></ul></div>
-  </div>
-  <p class="foot__credits">Fotos libres (CC0, Wikimedia Commons): «Pupuseria interior in El Salvador» y «El Salvador Pupuseria en la noche». Pantalla: sistema de Turbomatic, con datos de demostración y su autorización.</p>
-  <div class="foot__last"><span>© 2026 Dátika</span><span>Hecho en El Salvador</span></div>
-  <p class="mark" aria-hidden="true">D<span>á</span>tika</p>
+<footer class="pie tercios">
+  <p class="despedida">Nos vemos el jueves. Traé el cuaderno.</p>
+  <p class="contacto"><a href="https://wa.me/50371461498" target="_blank" rel="noopener" data-track="whatsapp">WhatsApp +503&nbsp;7146&nbsp;1498</a> <a href="mailto:datika.sv@gmail.com">datika.sv@gmail.com</a> San Salvador, El Salvador</p>
+  <ul>
+    <li><a href="acerca-de.html">Acerca de Dátika</a></li>
+    <li><a href="trabaja-con-nosotros.html">Trabajá con nosotros</a></li>
+    <li><a href="https://www.instagram.com/somosdatika/" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.linkedin.com/company/somosdatika" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li>Hecho en El Salvador. © 2026 Dátika</li>
+  </ul>
 </footer>
-
-<script src="site.js" defer></script>
 </body>
 </html>
