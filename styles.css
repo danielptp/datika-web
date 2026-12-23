@@ -246,7 +246,7 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
     .barra button { display: block; }
     html:has(#menu:popover-open) { overflow: hidden; }
     #menu:not(:popover-open) { display: none; }
-    #menu:popover-open { position: fixed; inset: 0; flex-flow: column; align-items: stretch; gap: 0; background: var(--papel); }
+    #menu:popover-open { position: fixed; inset: 0; overflow-y: auto; flex-flow: column; align-items: stretch; gap: 0; background: var(--papel); }
     #menu .menu-cerrar { align-self: end; height: 4.25rem; margin-right: var(--borde); }
     #menu a { display: flex; flex: 1; align-items: center; padding-inline: var(--borde); font: 600 var(--t-titulo)/1.1 var(--titulos); letter-spacing: -0.02em; text-decoration: none; }
     #menu a:nth-of-type(odd) { background: var(--franja); }
