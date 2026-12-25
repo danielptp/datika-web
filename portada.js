@@ -113,12 +113,13 @@ async function ponerMapa() {
   });
 
   // Sale cuando su lugar queda más abajo de lo que se ve, para no empujar lo que alguien está leyendo.
+  // Y con la página quieta: si todavía va bajando sola a una sección, se quedaría corta.
   const asomar = () => {
     if (scrollY && pais.nextElementSibling.getBoundingClientRect().top < innerHeight) return;
-    removeEventListener('scroll', asomar);
+    removeEventListener('scrollend', asomar);
     pais.hidden = false;
   };
-  addEventListener('scroll', asomar);
-  asomar();
+  addEventListener('scrollend', asomar);
+  if (!scrollY && !location.hash) asomar();
 }
 ponerMapa().catch(() => {});
