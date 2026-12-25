@@ -591,6 +591,31 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
 .para-iglesias > div a:last-child { padding-block: 0.625rem; font-weight: 600; }
 .para-iglesias :focus-visible { outline-color: var(--encabezado); }
 
+/* El mapa del país: 61 por 32 cuadros. --x y --y son el cuadro escogido, y los pone portada.js. */
+.pais { align-items: end; row-gap: 1.5rem; padding-block: calc(var(--fila) * 1.25) calc(var(--fila) * 0.75); background: var(--franja); }
+.pais .cuenta { display: block; margin-bottom: 1.25rem; font-size: var(--t-dato); font-variant-numeric: lining-nums; line-height: 0.8; letter-spacing: -0.02em; }
+.pais p { margin-top: 1rem; font-size: var(--t-guia); line-height: 1.35; }
+.pais small { display: block; margin-top: 1.25rem; }
+.pais figure { grid-column: span 2; position: relative; }
+.pais svg { width: 100%; }
+.tierra-toda { position: relative; }
+.marcas { position: absolute; inset: 0; cursor: pointer; } /* encima de los nombres, para que no tapen ninguna */
+.tierra { fill: #b9d6c0; }
+.hay { fill: var(--verde); }
+.elegida { fill: var(--tinta); }
+.ciudad { position: absolute; transform: translateX(-50%); font-size: var(--t-nota); line-height: 1.2; white-space: nowrap; text-shadow: 0 0 2px var(--franja), 0 0 2px var(--franja), 0 0 3px var(--franja), 0 0 4px var(--franja); }
+.santa-ana { left: 23.7%; top: 35%; }
+.san-salvador { left: 38.4%; top: 60%; }
+.san-miguel { left: 79.4%; top: 75.6%; }
+.globo { position: absolute; left: clamp(0px, calc((var(--x) - 0.56) / 61 * 100% - 2.5rem), calc(100% - 17rem)); bottom: calc((34 - var(--y)) / 32 * 100%); width: 17rem; padding: 0.75rem 1rem; background: var(--tinta); color: var(--papel); font-size: var(--t-nota); line-height: 1.35; overflow-wrap: anywhere; pointer-events: none; } /* lo que tapa también se puede tocar */
+.globo.abajo { top: calc((var(--y) + 0.88) / 32 * 100%); bottom: auto; }
+.globo > * + * { margin-top: 0.5rem; }
+.globo b, .pais li b { display: block; font: 600 1.1875rem/1.2 var(--titulos); }
+.pais details { grid-column: 1 / -1; }
+.pais summary { width: fit-content; padding-block: 0.625rem; font-weight: 600; cursor: pointer; }
+.pais ul { columns: 3 15rem; column-gap: var(--canal); }
+.pais li { padding-block: 0.5rem; break-inside: avoid; overflow-wrap: anywhere; }
+
 .titular .aparte { grid-row: auto; font-size: var(--t-texto); }
 .enlace-entrar { padding-block: 0.625rem; font-weight: 600; }
 
@@ -619,6 +644,9 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
 .precio p { grid-column: span 2; font-size: var(--t-guia); line-height: 1.35; }
 
 @media (max-width: 1159px) {
+  .pais { grid-template-columns: minmax(0, 1fr); }
+  .pais figure { grid-area: 1 / 1; }
+  .pais .cuenta { font-size: 5rem; }
   .del-domingo, .reglas { grid-template-columns: minmax(0, 1fr); }
   .del-domingo figure:last-child, .reglas > div { grid-column: auto; }
   .del-domingo figure:first-child > div { flex: none; width: min(100%, 26rem); height: 35.5rem; }
@@ -627,6 +655,7 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
   .reglas img { width: min(100%, 26rem); }
 }
 @media (max-width: 699px) {
+  .globo { position: static; width: auto; margin-top: 0.75rem; } /* sobre un mapa tan chico lo taparía */
   .del-domingo figure:last-child > div { overflow-x: auto; }
   .del-domingo figure:last-child img { width: 47rem; max-width: none; }
   .deslice { display: inline; }

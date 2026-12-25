@@ -72,3 +72,53 @@ const armarEnlace = () => {
 negocio.addEventListener('input', armarEnlace);
 negocio.addEventListener('keydown', (e) => { if (e.key === 'Enter') enlace.click(); }); // no hay <form>: Enter hace lo del botón
 numeros.addEventListener('change', armarEnlace);
+
+/* ---------- El mapa del país. Si nadie ha aceptado salir o el servidor no contesta, la portada queda como si no existiera. ---------- */
+const pais = $('#pais');
+const cuadro = (x, y) => `M${x} ${y}h.88v.88h-.88z`;
+const renglon = (etiqueta, { nombre, pueblo, departamento }) => {
+  const quien = document.createElement('b');
+  quien.textContent = nombre;
+  const donde = document.createElement(etiqueta);
+  donde.append(quien, ' ', pueblo === departamento ? pueblo : `${pueblo}, ${departamento}`);
+  return donde;
+};
+
+async function ponerMapa() {
+  const { tierra, iglesias } = await (await fetch(pais.dataset.de, { signal: AbortSignal.timeout(5000) })).json();
+  if (!iglesias.length) return;
+  $('.cuenta').textContent = iglesias.length;
+  if (iglesias.length === 1) $('.cuenta + span').textContent = 'iglesia lleva sus cuentas así.';
+  $('.tierra').setAttribute('d', tierra.map((fila, y) => [...fila].map((c, x) => (c === '#' ? cuadro(x, y) : '')).join('')).join(''));
+  $('.hay').setAttribute('d', iglesias.map(({ x, y }) => cuadro(x, y)).join(''));
+  $('#pais ul').append(...iglesias.map((ig) => renglon('li', ig)));
+
+  const globo = $('.globo');
+  const escoger = ({ x, y }) => {
+    const ahi = iglesias.filter((ig) => ig.x === x && ig.y === y);
+    globo.replaceChildren(...ahi.slice(0, 3).map((ig) => renglon('div', ig)));
+    if (ahi.length > 3) globo.append(Object.assign(document.createElement('div'), { textContent: `y ${ahi.length - 3} más en la lista` }));
+    const abajo = y < 8; // más al norte, arriba ya no cabe
+    globo.classList.toggle('abajo', abajo);
+    globo.style.setProperty('--x', x);
+    globo.style.setProperty('--y', y);
+    $('.elegida').setAttribute('d', `${cuadro(x, y)}M${x + 0.44} ${abajo ? y + 1.03 : y - 0.15}l-.5 ${abajo ? 0.95 : -0.95}h1z`);
+  };
+  escoger(iglesias[0]);
+  // En el teléfono un cuadro mide 5 píxeles: vale tocar cerca.
+  $('.marcas').addEventListener('click', (e) => {
+    const { left, top, width } = e.currentTarget.getBoundingClientRect();
+    const lejos = ({ x, y }) => Math.hypot(x - 0.56 - ((e.clientX - left) / width) * 61, y - 0.56 - ((e.clientY - top) / width) * 61);
+    escoger(iglesias.reduce((a, b) => (lejos(b) < lejos(a) ? b : a)));
+  });
+
+  // Sale cuando su lugar queda más abajo de lo que se ve, para no empujar lo que alguien está leyendo.
+  const asomar = () => {
+    if (scrollY && pais.nextElementSibling.getBoundingClientRect().top < innerHeight) return;
+    removeEventListener('scroll', asomar);
+    pais.hidden = false;
+  };
+  addEventListener('scroll', asomar);
+  asomar();
+}
+ponerMapa().catch(() => {});

@@ -19,10 +19,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 <script>document.documentElement.classList.add('js')</script>
 <script src="site.js?v=2" defer></script>
-<script src="portada.js?v=2" defer></script>
+<script src="portada.js?v=3" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -129,6 +129,26 @@
   <h2 id="para-iglesias-t">¿Llevás las cuentas de una iglesia?</h2>
   <p>Hay un sistema aparte para iglesias pequeñas de las Asambleas de Dios: se anota desde el teléfono, con testigos y recibos, y a fin de mes salen los informes.</p>
   <div><a class="boton boton-papel" href="iglesias.html" data-track="franja_iglesias">Ver el sistema</a> <a href="https://tesoreria.somosdatika.com">Ya tengo el código de mi iglesia</a></div>
+</section>
+
+<section class="pais tercios" id="pais" aria-labelledby="pais-t" data-de="https://iglesias.somosdatika.com/api/portal/mapa" hidden>
+  <div>
+    <h2 id="pais-t"><span class="cuenta"></span> <span>iglesias llevan sus cuentas así.</span></h2>
+    <p>Cada cuadro marcado es un lugar donde hay al menos una. Tocá uno para ver el nombre.</p>
+    <small>Solo salen las que aceptaron, con su nombre y su pueblo. La dirección, nunca.</small>
+  </div>
+  <figure aria-hidden="true">
+    <div class="tierra-toda">
+      <svg viewBox="1 1 61 32"><path class="tierra"/></svg>
+      <span class="ciudad santa-ana">Santa Ana</span> <span class="ciudad san-salvador">San Salvador</span> <span class="ciudad san-miguel">San Miguel</span>
+      <svg viewBox="1 1 61 32" class="marcas"><path class="hay"/><path class="elegida"/></svg>
+    </div>
+    <div class="globo"></div>
+  </figure>
+  <details>
+    <summary>Ver la lista</summary>
+    <ul></ul>
+  </details>
 </section>
 
 <section id="sistemas" aria-labelledby="hacemos-t">
