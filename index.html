@@ -19,9 +19,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 <script>document.documentElement.classList.add('js')</script>
-<script src="site.js?v=2" defer></script>
+<script src="site.js?v=3" defer></script>
 <script src="portada.js?v=3" defer></script>
 <script type="application/ld+json">
 {
@@ -53,7 +53,7 @@
   <nav id="menu" popover aria-label="Principal">
     <button class="menu-cerrar" popovertarget="menu" popovertargetaction="hide">Cerrar</button>
     <a href="./#sistemas">Lo que hacemos</a>
-    <a href="caso-turbomatic.html">Caso Turbomatic</a>
+    <a href="./#casos">Casos</a>
     <a href="./#como">Cómo trabajamos</a>
     <a href="./#preguntas">Preguntas</a>
     <a href="acerca-de.html">Acerca de</a>
@@ -125,30 +125,12 @@
   </figure>
 </section>
 
-<section class="para-iglesias tercios" aria-labelledby="para-iglesias-t">
-  <h2 id="para-iglesias-t">¿Llevás las cuentas de una iglesia?</h2>
-  <p>Hay un sistema aparte para iglesias pequeñas de las Asambleas de Dios: se anota desde el teléfono, con testigos y recibos, y a fin de mes salen los informes.</p>
-  <div><a class="boton boton-papel" href="iglesias.html" data-track="franja_iglesias">Ver el sistema</a> <a href="https://tesoreria.somosdatika.com">Ya tengo el código de mi iglesia</a></div>
-</section>
-
-<section class="pais tercios" id="pais" aria-labelledby="pais-t" data-de="https://iglesias.somosdatika.com/api/portal/mapa" hidden>
+<section class="nota tercios" aria-labelledby="porque-t">
   <div>
-    <h2 id="pais-t"><span class="cuenta"></span> <span>iglesias llevan sus cuentas así.</span></h2>
-    <p>Cada cuadro marcado es un lugar donde hay al menos una. Tocá uno para ver el nombre.</p>
-    <small>Solo salen las que aceptaron, con su nombre y su pueblo. La dirección, nunca.</small>
+    <h2 id="porque-t">Lo que no ves,<br> lo pagás vos.</h2>
+    <p>Vendés todo el día, cerrás caja en un cuaderno y a fin de mes no sabés cuánto te quedó.</p>
   </div>
-  <figure aria-hidden="true">
-    <div class="tierra-toda">
-      <svg viewBox="1 1 61 32"><path class="tierra"/></svg>
-      <span class="ciudad santa-ana">Santa Ana</span> <span class="ciudad san-salvador">San Salvador</span> <span class="ciudad san-miguel">San Miguel</span>
-      <svg viewBox="1 1 61 32" class="marcas"><path class="hay"/><path class="elegida"/></svg>
-    </div>
-    <div class="globo"></div>
-  </figure>
-  <details>
-    <summary>Ver la lista</summary>
-    <ul></ul>
-  </details>
+  <p class="dato"><strong>67%</strong> de las micro y pequeñas empresas salvadoreñas se financia con ahorros propios (CONAMYPE). Cada decisión a ciegas se paga con dinero propio.</p>
 </section>
 
 <section id="sistemas" aria-labelledby="hacemos-t">
@@ -179,37 +161,63 @@
   </article>
 </section>
 
-<section class="tercios porque" aria-labelledby="porque-t">
-  <div class="nota">
-    <div>
-      <h2 id="porque-t">Lo que no ves,<br> lo pagás vos.</h2>
-      <p>Vendés todo el día, cerrás caja en un cuaderno y a fin de mes no sabés cuánto te quedó.</p>
-    </div>
-    <p class="dato"><strong>67%</strong> de las micro y pequeñas empresas salvadoreñas se financia con ahorros propios (CONAMYPE). Cada decisión a ciegas se paga con dinero propio.</p>
+<section class="casos" id="casos" aria-labelledby="casos-t">
+  <div class="tercios cabeza">
+    <h2 id="casos-t">Lo que ya hicimos</h2>
+    <p>Uno para un carwash, otro para iglesias.</p>
   </div>
-  <article class="comprobante" id="turbomatic">
-    <div class="papel">
-      <h2>Caso Turbomatic</h2>
-      <div>
-        <p>Un carwash de El Salvador que ya opera con su sistema. Cobra en tablet, ve la pista en vivo, cierra caja por turno, mide su ticket medio y controla inventario.</p>
-        <p>Son diez módulos: ventas, carros en pista, caja, flujo de dinero, tablero de ventas, comprobante, tickets, inventario, clientes y perfiles. Turbomatic es cliente externo y nos autorizó a mostrar su nombre y sus pantallas.</p>
-        <a class="boton boton-tinta" href="caso-turbomatic.html">Ver el caso completo</a>
+  <div class="tercios hojas">
+    <article class="comprobante" id="turbomatic">
+      <div class="papel">
+        <h3>Caso Turbomatic</h3>
+        <div>
+          <p>Un carwash de El Salvador que ya opera con su sistema. Cobra en tablet, ve la pista en vivo, cierra caja por turno, mide su ticket medio y controla inventario.</p>
+          <p>Son diez módulos: ventas, carros en pista, caja, flujo de dinero, tablero de ventas, comprobante, tickets, inventario, clientes y perfiles. Turbomatic es cliente externo y nos autorizó a mostrar su nombre y sus pantallas.</p>
+          <a class="boton boton-tinta" href="caso-turbomatic.html">Ver el caso completo</a>
+        </div>
+        <table class="turno" data-ui>
+          <caption><b>Cierre de turno</b> Datos de ejemplo</caption>
+          <tbody>
+            <tr><th scope="row">Fondo inicial</th><td><span class="cifra">$50.00</span></td></tr>
+            <tr><th scope="row">Ventas en efectivo</th><td><span class="cifra">$164.00</span></td></tr>
+            <tr><th scope="row">Salidas de caja chica</th><td><span class="cifra resta">$22.50</span></td></tr>
+            <tr><th scope="row">Anulaciones</th><td><span class="cifra resta">$5.00</span></td></tr>
+            <tr><th scope="row">Efectivo esperado</th><td><span class="cifra">$186.50</span></td></tr>
+            <tr><th scope="row">Efectivo contado</th><td><span class="cifra">$186.50</span></td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Diferencia</th><td><strong class="cifra">$0.00</strong></td></tr></tfoot>
+        </table>
       </div>
-      <table class="turno" data-ui>
-        <caption><b>Cierre de turno</b> Datos de ejemplo</caption>
-        <tbody>
-          <tr><th scope="row">Fondo inicial</th><td><span class="cifra">$50.00</span></td></tr>
-          <tr><th scope="row">Ventas en efectivo</th><td><span class="cifra">$164.00</span></td></tr>
-          <tr><th scope="row">Salidas de caja chica</th><td><span class="cifra resta">$22.50</span></td></tr>
-          <tr><th scope="row">Anulaciones</th><td><span class="cifra resta">$5.00</span></td></tr>
-          <tr><th scope="row">Efectivo esperado</th><td><span class="cifra">$186.50</span></td></tr>
-          <tr><th scope="row">Efectivo contado</th><td><span class="cifra">$186.50</span></td></tr>
-        </tbody>
-        <tfoot><tr><th scope="row">Diferencia</th><td><strong class="cifra">$0.00</strong></td></tr></tfoot>
-      </table>
+      <svg class="corte" width="100%" height="14" aria-hidden="true"><pattern id="dientes" width="24" height="14" patternUnits="userSpaceOnUse"><path d="M0 0h24L12 14z"/></pattern><rect width="100%" height="14" fill="url(#dientes)"/></svg>
+    </article>
+    <article class="para-iglesias" aria-labelledby="para-iglesias-t">
+      <div>
+        <h3 id="para-iglesias-t">¿Llevás las cuentas de una iglesia?</h3>
+        <p>Hay un sistema aparte para iglesias pequeñas de las Asambleas de Dios: se anota desde el teléfono, con testigos y recibos, y a fin de mes salen los informes.</p>
+      </div>
+      <div><a class="boton boton-papel" href="iglesias.html" data-track="franja_iglesias">Ver el sistema</a> <a href="https://tesoreria.somosdatika.com">Ya tengo el código de mi iglesia</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="pais tercios" id="pais" aria-labelledby="pais-t" data-de="https://iglesias.somosdatika.com/api/portal/mapa" hidden>
+  <div>
+    <h2 id="pais-t"><span class="cuenta"></span> <span>iglesias llevan sus cuentas así.</span></h2>
+    <p>Cada cuadro marcado es un lugar donde hay al menos una. Tocá uno para ver el nombre.</p>
+    <small>Solo salen las que aceptaron, con su nombre y su pueblo. La dirección, nunca.</small>
+  </div>
+  <figure aria-hidden="true">
+    <div class="tierra-toda">
+      <svg viewBox="1 1 61 32"><path class="tierra"/></svg>
+      <span class="ciudad santa-ana">Santa Ana</span> <span class="ciudad san-salvador">San Salvador</span> <span class="ciudad san-miguel">San Miguel</span>
+      <svg viewBox="1 1 61 32" class="marcas"><path class="hay"/><path class="elegida"/></svg>
     </div>
-    <svg class="corte" width="100%" height="14" aria-hidden="true"><pattern id="dientes" width="24" height="14" patternUnits="userSpaceOnUse"><path d="M0 0h24L12 14z"/></pattern><rect width="100%" height="14" fill="url(#dientes)"/></svg>
-  </article>
+    <div class="globo"></div>
+  </figure>
+  <details>
+    <summary>Ver la lista</summary>
+    <ul></ul>
+  </details>
 </section>
 
 <section id="como" aria-labelledby="trabajamos-t">

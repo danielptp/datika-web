@@ -54,7 +54,7 @@ const seAcerca = new IntersectionObserver((vistas) => {
   }
 }, { rootMargin: '0px 0px 60% 0px' });
 addEventListener('scroll', () => {
-  document.querySelectorAll(`.cabeza > *, .asiento > *, .nota > *, .comprobante, .turno tr, .pasos h3, .pasos p, .semana dt, .semana dd,
+  document.querySelectorAll(`.cabeza > *, .asiento > *, .nota > *, .comprobante, .para-iglesias, .turno tr, .pasos h3, .pasos p, .semana dt, .semana dd,
     .preguntas .tercios > div, .cierre > *, .pie > *, .falto, .quedo, .renglon figure, .pista tr, .en-blanco > div, .por-medir tr, .promesas dt, .promesas dd, .firma > *`)
     .forEach((pieza) => seAcerca.observe(pieza));
 }, { once: true });
