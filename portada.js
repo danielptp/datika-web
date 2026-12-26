@@ -121,5 +121,8 @@ async function ponerMapa() {
   };
   addEventListener('scrollend', asomar);
   if (!scrollY && !location.hash) asomar();
+  // Al recargar o volver atrás, el navegador recuerda el lugar contando el mapa: si estaba puesto, se pone y se vuelve ahí.
+  if (history.state) { pais.hidden = false; scrollTo({ top: history.state, behavior: 'instant' }); }
+  addEventListener('scrollend', () => history.replaceState(pais.hidden ? null : scrollY, ''));
 }
 ponerMapa().catch(() => {});
