@@ -130,6 +130,7 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
 .cabeza { align-items: baseline; padding-block: calc(var(--fila) * 1.5) calc(var(--fila) / 2); }
 .cabeza h2 { grid-column: span 2; }
 .cabeza p { font-size: var(--t-guia); line-height: 1.2; }
+.cabeza p a { padding-block: 0.7rem; white-space: nowrap; }
 .columnas { align-items: center; min-height: var(--fila); background: var(--encabezado); font: 600 var(--t-guia)/1 var(--titulos); }
 .asiento:nth-of-type(odd) { background: var(--franja); }
 .asiento > * { padding-block: calc(var(--fila) * 0.625); }
@@ -138,7 +139,7 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
 .asiento .te-queda, .columnas span:last-child { align-self: stretch; margin: 0 calc(var(--borde) * -1) 0 calc(var(--canal) * -1); padding-inline: var(--canal) var(--borde); background: var(--verde); color: var(--papel); }
 .columnas span:last-child { display: flex; align-items: center; background: var(--verde-hondo); }
 .te-queda { font: 600 var(--t-asiento)/1.05 var(--titulos); letter-spacing: -0.01em; text-wrap: balance; }
-.te-queda span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+:is(.te-queda, .de) span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .asiento:nth-of-type(even) .te-queda { background: var(--verde-claro); }
 
 /* ---------- El porqué: la cifra llena su tercio ---------- */
@@ -279,7 +280,7 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
   .asiento > * { grid-column: 1; padding-block: 0 2rem; }
   .asiento h3 { padding-block: 2rem 0.5rem; }
   .asiento .te-queda { grid-area: 1 / 2 / span 2; padding-block: 2rem; }
-  .te-queda span { position: static; display: block; width: auto; height: auto; clip-path: none; font-size: var(--t-texto); line-height: 1.5; letter-spacing: 0; }
+  :is(.te-queda, .de) span { position: static; display: block; width: auto; height: auto; clip-path: none; font-size: var(--t-texto); line-height: 1.5; letter-spacing: 0; }
 
   .nota { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dato { grid-column: auto; grid-template-columns: minmax(0, 1fr); }
@@ -591,7 +592,7 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
   .oficio > * { padding-block: 0 1rem; }
   .oficio h3 { padding-block: 1.25rem 0.25rem; }
   .oficio .te-queda { padding: 0.75rem var(--borde) 1rem; font-size: var(--t-texto); }
-  .oficio .te-queda span { font-size: var(--t-nota); font-weight: 600; }
+  .oficio :is(.te-queda, .de) span { font-size: var(--t-nota); font-weight: 600; }
 }
 
 /* ---------- Iglesias: el mapa de la portada y su página ---------- */
@@ -666,4 +667,38 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
   .para-quien { row-gap: 1rem; }
   .para-quien > :first-child, .precio p { grid-column: auto; }
   .precio { row-gap: 0.375rem; padding-block: 1.25rem 1.75rem; }
+}
+
+/* ---------- Casos de éxito: el libro abierto, con un caso en cada página ---------- */
+.abierto { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.abierto article { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: calc(var(--canal) * 1.5); padding-inline: var(--borde) calc(var(--canal) * 1.5); background: var(--encabezado); }
+.abierto article:nth-child(even) { padding-inline: calc(var(--canal) * 1.5) var(--borde); background: var(--verde); color: var(--papel); }
+.abierto article:nth-child(even) figure { order: -1; } /* las dos pantallas quedan juntas, una a cada lado del lomo */
+.abierto article:nth-child(even) :focus-visible { outline-color: var(--encabezado); }
+.abierto article > div { align-self: start; padding-block: var(--fila) 1.75rem; }
+.abierto h2 { font-size: var(--t-asiento); }
+.abierto p { margin-block: 1rem 1.5rem; font-size: var(--t-guia); line-height: 1.35; }
+.abierto .boton { font-size: var(--t-texto); }
+.abierto figcaption { padding-block: 1rem; }
+.abierto figure { display: flex; flex-direction: column; }
+.abierto figure > div { flex: 1 0 auto; aspect-ratio: 0.853; overflow: hidden; } /* corta bajo el vuelto; si el texto es más alto, la pantalla crece con él */
+.abierto img { width: 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .abierto figure > div { animation: imprimir 900ms var(--sale) 150ms backwards; }
+  .abierto article:nth-child(even) figure > div { animation-delay: 300ms; }
+}
+@media (max-width: 1159px) {
+  .abierto article { grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; grid-row: span 2; }
+  .abierto article:nth-child(even) figure { order: 0; }
+  .abierto article > div { align-self: stretch; display: flex; flex-direction: column; align-items: start; padding-block: 1.75rem 0; }
+  .abierto .boton { margin-top: auto; }
+  .dos .asiento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 699px) {
+  .abierto { grid-template-columns: minmax(0, 1fr); }
+  .abierto article, .abierto article:nth-child(even) { padding-inline: var(--borde); }
+  .abierto figure > div { aspect-ratio: 5 / 4; } /* el ticket, hasta el total */
+  .abierto article:nth-child(even) figure > div { aspect-ratio: 780 / 734; } /* el conteo, con sus tres cantidades */
+  .dos .asiento { grid-template-columns: minmax(0, 1fr); }
+  .dos .te-queda { font-size: var(--t-guia); }
 }
