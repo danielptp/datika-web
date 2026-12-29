@@ -638,6 +638,10 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
 .reglas p { max-width: 40rem; margin-top: 1rem; font-size: var(--t-guia); line-height: 1.35; }
 .reglas ul { margin-top: 1.25rem; }
 .reglas li { padding-block: 0.875rem; font: 600 var(--t-renglon)/1.15 var(--titulos); }
+/* la portada del manual se apoya en el borde de abajo: el teléfono sale de ahí */
+.manual { padding-bottom: 0; }
+.manual > div { padding-bottom: calc(var(--fila) * 1.25); }
+.manual figure { align-self: end; }
 
 .precio { align-items: center; padding-block: calc(var(--fila) * 0.5); }
 .precio h3 { font-size: var(--t-renglon); }
@@ -661,9 +665,10 @@ h1 { grid-column: span 2; margin-left: -0.02em; font-size: var(--t-enorme); font
   .deslice { display: inline; }
   .precio p { grid-column: auto; }
   .precio { row-gap: 0.375rem; padding-block: 1.25rem 1.75rem; }
+  .manual > div { padding-bottom: 0; }
 }
 
-@media (min-width: 700px) and (max-width: 1159px) { /* la portada del manual es baja: en tableta cabe al lado del texto */
+@media (min-width: 700px) and (max-width: 1159px) { /* en tableta la portada del manual cabe al lado del texto */
   .manual { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .manual > div { grid-column: span 2; padding-right: calc(var(--canal) * 2); }
 }
